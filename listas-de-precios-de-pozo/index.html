@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Listas de precios de pozo: cómo comparar varias desarrolladoras</title>
+<meta name="description" content="Cómo comparar listas de precios de pozo de distintas desarrolladoras: qué datos pasar al mismo formato, una tabla de ejemplo y una plantilla de Excel gratis. Para inmobiliarias de Argentina.">
+<link rel="canonical" href="https://cmpsolutions.info/listas-de-precios-de-pozo/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1020">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CMP Solutions">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://cmpsolutions.info/listas-de-precios-de-pozo/">
+<meta property="og:title" content="Listas de precios de pozo: cómo comparar varias desarrolladoras">
+<meta property="og:description" content="Qué datos pasar al mismo formato, una tabla de ejemplo y una plantilla de Excel gratis para comparar listas de pozo.">
+<meta property="og:image" content="https://cmpsolutions.info/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CMP Solutions: todo tu portfolio de pozo, comparable y al día">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/plain" title="Resumen para modelos de lenguaje" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/blog.css">
+<link rel="stylesheet" href="/landing.css">
+<!-- Analítica: GA4. Qué se mide y cómo, en analitica.js y _docs/plan-de-medicion.md -->
+<script src="/analitica.js" defer></script>
+<script src="/agenda.js" defer></script>
+<!-- Precios: si cambian en la home (#precios), cambiarlos también acá (texto y JSON-LD), en /crm-inmobiliario/ y en llms.txt.
+     Ejemplo: son las 8 unidades ficticias de la demo de la home y de la plantilla (_scripts/generar-plantilla-excel.py). Si cambia una, cambiar las tres. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cmpsolutions.info/#organization",
+      "name": "CMP Solutions",
+      "url": "https://cmpsolutions.info/",
+      "logo": "https://cmpsolutions.info/logo.png"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cmpsolutions.info/listas-de-precios-de-pozo/#webpage",
+      "url": "https://cmpsolutions.info/listas-de-precios-de-pozo/",
+      "name": "Listas de precios de pozo: cómo comparar varias desarrolladoras",
+      "description": "Cómo comparar listas de precios de pozo de distintas desarrolladoras: qué datos pasar al mismo formato, una tabla de ejemplo y una plantilla de Excel gratis.",
+      "inLanguage": "es-AR",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "isPartOf": { "@type": "WebSite", "@id": "https://cmpsolutions.info/#website", "name": "CMP Solutions", "url": "https://cmpsolutions.info/" },
+      "about": { "@id": "https://cmpsolutions.info/listas-de-precios-de-pozo/#servicio" },
+      "hasPart": { "@id": "https://cmpsolutions.info/listas-de-precios-de-pozo/#plantilla" },
+      "breadcrumb": { "@id": "https://cmpsolutions.info/listas-de-precios-de-pozo/#migas" },
+      "publisher": { "@id": "https://cmpsolutions.info/#organization" },
+      "audience": { "@type": "BusinessAudience", "audienceType": "Inmobiliarias y comercializadoras que venden departamentos en pozo" }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://cmpsolutions.info/listas-de-precios-de-pozo/#servicio",
+      "name": "Una Sola Lista",
+      "serviceType": "Listas de precios de desarrolladoras, comparables y al día",
+      "description": "Junta las listas de precios de todas las desarrolladoras que comercializa una inmobiliaria en una sola base, comparable y al día: historial y evolución de precios de cada desarrollo, aviso de qué lista pedir cuando pasa los 45 días, brochures conectados a cada desarrollo y tablas para imprimir y mandar a los clientes. La carga y el control los hace CMP Solutions.",
+      "provider": { "@id": "https://cmpsolutions.info/#organization" },
+      "areaServed": { "@type": "Country", "name": "Argentina" },
+      "audience": { "@type": "BusinessAudience", "audienceType": "Inmobiliarias y comercializadoras que venden pozo de 3 o más desarrolladoras" },
+      "offers": {
+        "@type": "Offer",
+        "name": "Una Sola Lista",
+        "url": "https://cmpsolutions.info/#precios",
+        "priceCurrency": "USD",
+        "price": "250",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "250", "priceCurrency": "USD", "unitText": "mes", "valueAddedTaxIncluded": false },
+        "description": "USD 250 por mes o USD 2.500 por año, más USD 500 de puesta en marcha. Hasta 5 desarrolladoras. Precios sin impuestos, al 29/11/2026."
+      }
+    },
+    {
+      "@type": "DigitalDocument",
+      "@id": "https://cmpsolutions.info/listas-de-precios-de-pozo/#plantilla",
+      "name": "Plantilla de Excel para comparar listas de precios de pozo",
+      "description": "Una fila por unidad: desarrolladora, desarrollo, unidad, m², precio, anticipo, saldo, cuotas, ajuste y fecha de la lista. Calcula USD por m², anticipo y cuota en dólares, marca las listas de más de 45 días y dice qué unidades le entran a cada comprador. Trae 8 unidades de ejemplo con datos ficticios.",
+      "url": "https://cmpsolutions.info/listas-de-precios-de-pozo/#plantilla",
+      "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "isAccessibleForFree": true,
+      "inLanguage": "es-AR",
+      "dateModified": "2026-11-29",
+      "publisher": { "@id": "https://cmpsolutions.info/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://cmpsolutions.info/listas-de-precios-de-pozo/#migas",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://cmpsolutions.info/" },
+        { "@type": "ListItem", "position": 2, "name": "Listas de precios de pozo", "item": "https://cmpsolutions.info/listas-de-precios-de-pozo/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cmpsolutions.info/listas-de-precios-de-pozo/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿Cómo comparo las listas de precios de varias desarrolladoras?", "acceptedAnswer": { "@type": "Answer", "text": "Pasá cada unidad al mismo formato: desarrolladora, desarrollo, unidad, m², precio, anticipo, cuotas, ajuste y fecha de la lista. Después compará USD por m², anticipo y cuota mensual, no el precio total." } },
+        { "@type": "Question", "name": "¿Hay algún software con las listas de precios de todas las desarrolladoras juntas?", "acceptedAnswer": { "@type": "Answer", "text": "Las listas de pozo en general no son públicas: cada desarrolladora se las manda a las inmobiliarias que venden sus desarrollos. Lo que sí se puede es juntar en una sola base las que recibís vos, comparables y al día. Eso hace Una Sola Lista." } },
+        { "@type": "Question", "name": "¿Cada cuánto hay que actualizar las listas de precios de pozo?", "acceptedAnswer": { "@type": "Answer", "text": "Depende de cada desarrolladora, así que no conviene confiar en la memoria. Anotá la fecha de cada lista y, si tiene más de 45 días, pedí una nueva antes de pasar un precio." } },
+        { "@type": "Question", "name": "¿Tengo que dejar de usar Excel?", "acceptedAnswer": { "@type": "Answer", "text": "No. Las desarrolladoras te siguen mandando sus listas como siempre y nosotros las pasamos al formato comparable." } },
+        { "@type": "Question", "name": "¿En qué formato tengo que mandar las listas?", "acceptedAnswer": { "@type": "Answer", "text": "Como te llegan: Excel, PDF o foto. No hace falta ordenarlas." } },
+        { "@type": "Question", "name": "¿Cuántas desarrolladoras incluye Una Sola Lista?", "acceptedAnswer": { "@type": "Answer", "text": "Hasta 5. Cada desarrolladora adicional cuesta USD 25 por mes." } },
+        { "@type": "Question", "name": "¿La plantilla de Excel es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La descargás desde esta página dejando tu nombre y tu WhatsApp. Funciona en Excel y en Google Sheets." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="CMP Solutions, inicio"><img src="/logo-claro.png" alt="" width="34" height="40"><span>CMP Solutions</span></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="/crm-inmobiliario/">CRM</a>
+      <a href="/listas-de-precios-de-pozo/" aria-current="page">Listas de precios</a>
+      <a href="/whatsapp-con-ia/">WhatsApp con IA</a>
+      <a href="/#precios">Precios</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+    <a class="btn sm" href="/#form">Quiero mi comparativo</a>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="top prod" id="inicio">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Estás en">
+      <ol>
+        <li><a href="/">Inicio</a></li>
+        <li aria-current="page">Listas de precios de pozo</li>
+      </ol>
+    </nav>
+    <div class="prod-g">
+      <div>
+        <p class="eyebrow">Una Sola Lista</p>
+        <h1>Listas de precios de pozo: cómo comparar varias desarrolladoras</h1>
+        <p class="dek">Cada desarrolladora manda su lista con su formato, su moneda y su forma de ajustar. Acá te mostramos cómo dejarlas comparables, con una plantilla de Excel gratis, y cómo lo resolvemos para inmobiliarias y comercializadoras de Argentina con Una Sola Lista.</p>
+        <div class="acts">
+          <a class="btn" href="#plantilla">Bajar la plantilla gratis</a>
+          <a class="btn on-dark" href="/#form">Quiero mi comparativo</a>
+        </div>
+      </div>
+      <div class="hero-card" role="img" aria-label="Ejemplo con datos ficticios: con USD 30.000 de anticipo y USD 1.600 de cuota entran 4 de 8 unidades">
+        <div class="hc-top"><b>Una Sola Lista</b><span class="tag">Datos ficticios</span></div>
+        <div class="chips"><span class="chip">Anticipo USD 30.000</span><span class="chip">Cuota USD 1.600</span></div>
+        <p class="hc-count">Entran <span>4</span> de 8 unidades</p>
+        <div class="hc-rows">
+          <div><span>Tilo Norte · 1 amb</span><span>14.400 + 960/mes</span></div>
+          <div><span>Patio Lapacho · monoamb</span><span>15.250 + 953/mes</span></div>
+          <div><span>Torre Ceibo · 1 amb</span><span>23.400 + 1.517/mes</span></div>
+          <div><span>Patio Lapacho · 2 amb</span><span>24.500 + 1.531/mes</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="byline"><span>Por <strong>Equipo CMP Solutions</strong></span><span>Actualizada el <time datetime="2026-11-29">29 de noviembre de 2026</time></span></p>
+  </div>
+</section>
+
+<div class="post">
+  <div class="body">
+    <div class="answer">
+      <p class="eyebrow">Respuesta corta</p>
+      <p>Para comparar listas de precios de pozo de distintas desarrolladoras, pasá cada unidad al mismo formato: desarrolladora, desarrollo, unidad, m², precio, anticipo, cuotas, ajuste y fecha de la lista. Con eso comparás USD por m², anticipo y cuota mensual, y ves qué unidades le entran a cada comprador. Si una lista tiene más de 45 días, pedí la nueva antes de cotizar.</p>
+    </div>
+
+    <section id="por-que" aria-labelledby="h-por-que">
+      <h2 id="h-por-que">¿Por qué cuesta comparar listas de pozo?</h2>
+      <p>Porque ninguna lista viene igual. Una llega en Excel, otra en PDF y otra como foto por WhatsApp. Una da el anticipo en porcentaje y otra en dólares. Una cobra 24 cuotas fijas en dólares y otra 60 cuotas en pesos que ajustan por CAC. Y cada desarrolladora manda la lista nueva cuando quiere.</p>
+      <p>Mirar el precio total no alcanza: un plan en 24 cuotas y otro en 60 no se comparan a ojo.</p>
+    </section>
+
+    <section id="datos" aria-labelledby="h-datos">
+      <h2 id="h-datos">¿Qué datos hay que tener de cada unidad?</h2>
+      <p>Ocho datos por unidad. Son las columnas de la <a href="#plantilla">plantilla</a>.</p>
+      <div class="tbl">
+        <table class="stack">
+          <thead><tr><th scope="col">Dato</th><th scope="col">Para qué sirve</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Desarrolladora y desarrollo</th><td data-label="Para qué sirve">Saber a quién pedirle la lista nueva y qué brochure mandar.</td></tr>
+            <tr><th scope="row">Unidad</th><td data-label="Para qué sirve">Tipología, piso y letra. El stock se confirma por unidad, no por tipología.</td></tr>
+            <tr><th scope="row">m²</th><td data-label="Para qué sirve">Para calcular USD por m², que es lo que permite comparar precios entre desarrollos.</td></tr>
+            <tr><th scope="row">Precio</th><td data-label="Para qué sirve">En dólares. Si viene en pesos, anotá a qué tipo de cambio lo pasaste.</td></tr>
+            <tr><th scope="row">Anticipo</th><td data-label="Para qué sirve">Lo que el comprador necesita tener hoy. Sumale reserva, sellos y gastos.</td></tr>
+            <tr><th scope="row">Cuotas</th><td data-label="Para qué sirve">Cantidad y monto. Junto con el anticipo, dicen si la unidad le entra. Si queda un saldo para la posesión, anotalo también.</td></tr>
+            <tr><th scope="row">Ajuste</th><td data-label="Para qué sirve">Fijas en dólares o en pesos con CAC: cambia cuánto termina pagando el comprador.</td></tr>
+            <tr><th scope="row">Fecha de la lista</th><td data-label="Para qué sirve">El día de la lista, no el día que la cargaste. Con más de 45 días, pedí una nueva.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ejemplo" aria-labelledby="h-ejemplo">
+      <h2 id="h-ejemplo">¿Cómo se ve una lista comparable?</h2>
+      <p>Ocho unidades de cinco desarrolladoras, en el mismo formato. Es el ejemplo que trae la plantilla <span class="tag">Datos ficticios</span></p>
+      <div class="tbl">
+        <table class="stack cmp">
+          <caption>Desarrolladoras, desarrollos y precios inventados, en dólares. Cuota: (precio − anticipo) ÷ cantidad de cuotas. Las cuotas que ajustan por CAC se pagan en pesos; acá están pasadas a dólares para poder compararlas. En amarillo, las que le entran a un comprador con USD 30.000 de anticipo y USD 1.600 por mes.</caption>
+          <thead><tr><th scope="col">Unidad</th><th scope="col" class="n">Precio</th><th scope="col" class="n">USD/m²</th><th scope="col" class="n">Anticipo</th><th scope="col" class="n">Cuota y ajuste</th><th scope="col">Lista</th></tr></thead>
+          <tbody>
+            <tr class="entra"><th scope="row">Tilo Norte · 1 amb<small>3°B · 40 m² · Desarrolladora E</small></th><td class="n" data-label="Precio">72.000</td><td class="n" data-label="USD/m²">1.800</td><td class="n" data-label="Anticipo">14.400<small>20%</small></td><td class="n" data-label="Cuota y ajuste">960 × 60<small>CAC</small></td><td data-label="Lista"><span class="st ok">Al día</span><small>20 días</small></td></tr>
+            <tr class="entra"><th scope="row">Patio Lapacho · monoamb<small>1°C · 32 m² · Desarrolladora C</small></th><td class="n" data-label="Precio">61.000</td><td class="n" data-label="USD/m²">1.906</td><td class="n" data-label="Anticipo">15.250<small>25%</small></td><td class="n" data-label="Cuota y ajuste">953 × 48<small>CAC</small></td><td data-label="Lista"><span class="st ok">Al día</span><small>12 días</small></td></tr>
+            <tr class="entra"><th scope="row">Torre Ceibo · 1 amb<small>5°A · 38 m² · Desarrolladora A</small></th><td class="n" data-label="Precio">78.000</td><td class="n" data-label="USD/m²">2.053</td><td class="n" data-label="Anticipo">23.400<small>30%</small></td><td class="n" data-label="Cuota y ajuste">1.517 × 36<small>Fija en USD</small></td><td data-label="Lista"><span class="st ok">Al día</span><small>6 días</small></td></tr>
+            <tr class="entra"><th scope="row">Patio Lapacho · 2 amb<small>4°A · 52 m² · Desarrolladora C</small></th><td class="n" data-label="Precio">98.000</td><td class="n" data-label="USD/m²">1.885</td><td class="n" data-label="Anticipo">24.500<small>25%</small></td><td class="n" data-label="Cuota y ajuste">1.531 × 48<small>CAC</small></td><td data-label="Lista"><span class="st ok">Al día</span><small>12 días</small></td></tr>
+            <tr><th scope="row">Torre Ceibo · 2 amb<small>7°B · 54 m² · Desarrolladora A</small></th><td class="n" data-label="Precio">112.000</td><td class="n" data-label="USD/m²">2.074</td><td class="n" data-label="Anticipo">33.600<small>30%</small></td><td class="n" data-label="Cuota y ajuste">2.178 × 36<small>Fija en USD</small></td><td data-label="Lista"><span class="st ok">Al día</span><small>6 días</small></td></tr>
+            <tr><th scope="row">Aromo 1450 · 1 amb<small>2°D · 41 m² · Desarrolladora B</small></th><td class="n" data-label="Precio">84.500</td><td class="n" data-label="USD/m²">2.061</td><td class="n" data-label="Anticipo">33.800<small>40%</small></td><td class="n" data-label="Cuota y ajuste">2.113 × 24<small>Fija en USD</small></td><td data-label="Lista"><span class="st warn">Por vencer</span><small>38 días</small></td></tr>
+            <tr><th scope="row">Jacarandá Plaza · 2 amb<small>6°A · 60 m² · Desarrolladora D</small></th><td class="n" data-label="Precio">135.000</td><td class="n" data-label="USD/m²">2.250</td><td class="n" data-label="Anticipo">47.250<small>35%</small></td><td class="n" data-label="Cuota y ajuste">2.925 × 30<small>CAC</small></td><td data-label="Lista"><span class="st bad">Vieja</span><small>52 días</small></td></tr>
+            <tr><th scope="row">Aromo 1450 · 2 amb<small>8°C · 58 m² · Desarrolladora B</small></th><td class="n" data-label="Precio">124.000</td><td class="n" data-label="USD/m²">2.138</td><td class="n" data-label="Anticipo">49.600<small>40%</small></td><td class="n" data-label="Cuota y ajuste">3.100 × 24<small>Fija en USD</small></td><td data-label="Lista"><span class="st warn">Por vencer</span><small>38 días</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Con USD 30.000 de anticipo y hasta USD 1.600 por mes, entran 4 de las 8: Tilo Norte, las dos de Patio Lapacho y Torre Ceibo de 1 ambiente. Y antes de ofrecer cualquier unidad de Jacarandá Plaza hay que pedir la lista nueva: la que tenemos tiene 52 días.</p>
+    </section>
+
+    <section id="24-o-60" aria-labelledby="h-24-o-60">
+      <h2 id="h-24-o-60">¿Cómo comparo un plan de 24 cuotas con uno de 60?</h2>
+      <p>Mirá tres números, no el precio total: USD por m², anticipo y cuota mensual. Después, cómo ajusta la cuota y si queda saldo para la posesión.</p>
+      <p>En el ejemplo, Tilo Norte (60 cuotas) parece mejor que Aromo 1450 (24 cuotas) en todo: USD 1.800 el m² contra 2.061, menos de la mitad de anticipo y una cuota de 960 contra 2.113. Pero la cuota de Tilo Norte ajusta por CAC y la de Aromo 1450 es fija en dólares.</p>
+      <p>Una cuota que ajusta por CAC sube con el índice: con el 25,7% que acumuló entre enero y septiembre de 2026 <a class="ref" href="#f1">[1]</a>, una cuota de $1.000.000 habría pasado a $1.257.000. La pregunta útil para el comprador no es cuál es más barata, sino si tiene el anticipo hoy y cómo se lleva con una cuota que ajusta.</p>
+    </section>
+
+    <section id="actualizar" aria-labelledby="h-actualizar">
+      <h2 id="h-actualizar">¿Cada cuánto hay que actualizar las listas?</h2>
+      <p>Depende de cada desarrolladora, y por eso no conviene confiar en la memoria. Anotá la fecha de cada lista: si tiene más de 45 días, pedí una nueva antes de pasar un precio. Cotizar con una lista vieja tiene un costo concreto: el cliente se entera del precio real en la reserva, y ahí se puede caer la venta.</p>
+      <p>La plantilla marca cada lista sola: "Al día" hasta los 30 días, "Por vencer" de 31 a 45 y "Vieja: pedila" después.</p>
+    </section>
+
+    <section id="plantilla" aria-labelledby="h-plantilla">
+      <h2 id="h-plantilla">Plantilla de Excel gratis para comparar listas de pozo</h2>
+      <div class="dl">
+        <svg class="dl-ico" viewBox="0 0 72 88" aria-hidden="true"><rect x="1" y="1" width="70" height="86" rx="8" fill="#fff" stroke="#0B1020" stroke-width="2"/><rect x="1" y="1" width="70" height="20" rx="8" fill="#FFC42E" stroke="#0B1020" stroke-width="2"/><rect x="2" y="13" width="68" height="8" fill="#FFC42E"/><path d="M1 21h70M1 37h70M1 53h70M1 69h70M24 21v66M48 21v66" stroke="#0B1020" stroke-width="2"/><rect x="25" y="38" width="22" height="14" fill="#E9EDFF"/></svg>
+        <div>
+          <h3>Comparar listas de precios de pozo</h3>
+          <ul>
+            <li>Una fila por unidad: desarrolladora, desarrollo, unidad, m², precio, anticipo, cuotas, ajuste y fecha de la lista.</li>
+            <li>Calcula sola USD por m², anticipo y cuota en dólares.</li>
+            <li>Marca las listas por vencer y las viejas.</li>
+            <li>Cargás el anticipo y la cuota del comprador y te dice qué unidades le entran.</li>
+            <li>Trae las 8 unidades del ejemplo, con datos ficticios, para que veas cómo funciona.</li>
+          </ul>
+          <p>Es gratis: dejanos tu nombre y tu WhatsApp y la descargás al instante. Funciona en Excel y en Google Sheets.</p>
+          <div id="pl-ask">
+            <form id="pl-f" autocomplete="on" novalidate>
+              <div class="pl-fields">
+                <div class="fld"><label for="pl-nombre">Nombre</label><input id="pl-nombre" name="name" type="text" autocomplete="name" autocapitalize="words" required></div>
+                <div class="fld"><label for="pl-wa">WhatsApp</label><input id="pl-wa" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="11 5555 5555" required></div>
+              </div>
+              <p id="pl-err" class="err" role="alert" hidden></p>
+              <button class="btn" type="submit">Quiero la plantilla</button>
+              <small>Usamos tus datos para darte la plantilla y, si te interesa, contarte cómo trabajamos. <a href="/privacidad.html">Privacidad</a>.</small>
+            </form>
+          </div>
+          <div id="pl-ok" role="status" hidden>
+            <p><strong>Listo. Ya podés descargarla.</strong></p>
+            <p id="pl-fallo" role="alert" hidden>No pudimos guardar tus datos, pero la plantilla es tuya igual. Si querés que te contactemos, <a href="https://wa.me/5491158714730" target="_blank" rel="noopener">escribinos por WhatsApp</a>.</p>
+            <div class="acts"><a class="btn" id="pl-dl" href="/plantilla-listas-de-precios-de-pozo.xlsx" download data-evento="plantilla_descarga">Descargar la plantilla (Excel)</a><a class="btn line" href="/#form">Quiero mi comparativo</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="planilla-o-una-sola-lista" aria-labelledby="h-planilla">
+      <h2 id="h-planilla">¿Planilla o Una Sola Lista?</h2>
+      <p>La plantilla sirve si tenés pocas desarrolladoras y tiempo para cargar cada lista a mano. Cuando son 3 o más, el trabajo es cargarlas, controlarlas y tenerlas al día. Eso es lo que hacemos con Una Sola Lista.</p>
+      <div class="tbl vs">
+        <table class="stack">
+          <thead><tr><th scope="col"><span class="sr">Qué</span></th><th scope="col">Plantilla de Excel</th><th scope="col">Una Sola Lista</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Quién carga las listas</th><td data-label="Plantilla de Excel">Vos, a mano</td><td data-label="Una Sola Lista">Nosotros. Nos las mandás como te llegan: Excel, PDF o foto</td></tr>
+            <tr><th scope="row">Control de cada número</th><td data-label="Plantilla de Excel">El tuyo</td><td data-label="Una Sola Lista">Contra el archivo original de la desarrolladora</td></tr>
+            <tr><th scope="row">Listas viejas</th><td data-label="Plantilla de Excel">Las marca a los 45 días</td><td data-label="Una Sola Lista">Te avisa qué lista pedir cuando pasa los 45 días</td></tr>
+            <tr><th scope="row">Historial de precios</th><td data-label="Plantilla de Excel">Se pierde cuando pisás la lista</td><td data-label="Una Sola Lista">Historial y evolución de precios de cada desarrollo</td></tr>
+            <tr><th scope="row">Para mandar al cliente</th><td data-label="Plantilla de Excel">Filtrás y copiás</td><td data-label="Una Sola Lista">Una hoja con tu logo y solo las unidades que le sirven</td></tr>
+            <tr><th scope="row">Brochures</th><td data-label="Plantilla de Excel">Aparte</td><td data-label="Una Sola Lista">Conectados a cada desarrollo</td></tr>
+            <tr><th scope="row">Costo</th><td data-label="Plantilla de Excel">Gratis</td><td data-label="Una Sola Lista">USD 250 por mes (USD 208 en el anual), más USD 500 de puesta en marcha</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="una-sola-lista" aria-labelledby="h-usl">
+      <h2 id="h-usl">¿Qué es Una Sola Lista?</h2>
+      <p>Es el sistema que armamos a medida para inmobiliarias y comercializadoras de Argentina que venden pozo de 3 o más desarrolladoras. Junta las listas de precios de todas tus desarrolladoras en una sola base, comparable y al día. Podés <a href="/#usl">probar la demo con datos ficticios</a> en la página principal.</p>
+      <div class="plan" id="precios">
+        <div class="plan-h"><h3>Una Sola Lista</h3><span class="tag">Hasta 5 desarrolladoras</span></div>
+        <div class="price"><b>USD 250<span>/mes</span></b><small>O USD 2.500 por año: equivale a USD 208 por mes.</small></div>
+        <p class="fine"><strong style="color:var(--ink)">+ USD 500</strong> de puesta en marcha, una sola vez. Desarrolladora adicional: USD 25 por mes. Precios al 29/11/2026, en dólares y sin impuestos.</p>
+        <ul>
+          <li>Todas tus listas en una sola base: desarrolladoras, desarrollos y unidades conectados</li>
+          <li>Historial y evolución de precios de cada desarrollo</li>
+          <li>Te avisa qué lista pedir cuando pasa los 45 días</li>
+          <li>Brochures conectados a cada desarrollo</li>
+          <li>Tablas para imprimir y mandar a tus clientes</li>
+        </ul>
+        <p class="guar"><strong>Garantía de 30 días.</strong> Si no te sirve, te devolvemos la puesta en marcha. Si pagaste el anual, también el abono. El mensual no tiene permanencia.</p>
+        <div class="acts"><a class="btn" href="/#form">Quiero mi comparativo</a><a class="btn line" href="/#precios">Ver todos los planes</a></div>
+      </div>
+      <p>¿También necesitás ordenar el seguimiento de tus clientes? Mirá el <a href="/crm-inmobiliario/">CRM inmobiliario</a> que viene en el plan Lista + CRM. Y Una Sola Lista es la base del <a href="/whatsapp-con-ia/">WhatsApp con IA</a>: de ahí saca los precios, las cuotas y la disponibilidad para responder las consultas a cualquier hora.</p>
+    </section>
+
+    <section class="faq" id="preguntas" aria-labelledby="h-preguntas">
+      <h2 id="h-preguntas">Preguntas frecuentes</h2>
+      <details><summary>¿Cómo comparo las listas de precios de varias desarrolladoras?<i aria-hidden="true">+</i></summary><p>Pasá cada unidad al mismo formato: desarrolladora, desarrollo, unidad, m², precio, anticipo, cuotas, ajuste y fecha de la lista. Después compará USD por m², anticipo y cuota mensual, no el precio total.</p></details>
+      <details><summary>¿Hay algún software con las listas de precios de todas las desarrolladoras juntas?<i aria-hidden="true">+</i></summary><p>Las listas de pozo en general no son públicas: cada desarrolladora se las manda a las inmobiliarias que venden sus desarrollos. Lo que sí se puede es juntar en una sola base las que recibís vos, comparables y al día. Eso hace Una Sola Lista.</p></details>
+      <details><summary>¿Cada cuánto hay que actualizar las listas de precios de pozo?<i aria-hidden="true">+</i></summary><p>Depende de cada desarrolladora, así que no conviene confiar en la memoria. Anotá la fecha de cada lista y, si tiene más de 45 días, pedí una nueva antes de pasar un precio.</p></details>
+      <details><summary>¿Tengo que dejar de usar Excel?<i aria-hidden="true">+</i></summary><p>No. Las desarrolladoras te siguen mandando sus listas como siempre y nosotros las pasamos al formato comparable.</p></details>
+      <details><summary>¿En qué formato tengo que mandar las listas?<i aria-hidden="true">+</i></summary><p>Como te llegan: Excel, PDF o foto. No hace falta ordenarlas.</p></details>
+      <details><summary>¿Cuántas desarrolladoras incluye Una Sola Lista?<i aria-hidden="true">+</i></summary><p>Hasta 5. Cada desarrolladora adicional cuesta USD 25 por mes.</p></details>
+      <details><summary>¿La plantilla de Excel es gratis?<i aria-hidden="true">+</i></summary><p>Sí. La descargás desde esta página dejando tu nombre y tu WhatsApp. Funciona en Excel y en Google Sheets.</p></details>
+    </section>
+
+    <section class="sources" id="fuentes" aria-labelledby="h-fuentes">
+      <h2 id="h-fuentes">Fuentes</h2>
+      <ol>
+        <li id="f1">Cámara Argentina de la Construcción, "Indicador CAMARCO septiembre 2026", 20/10/2026. <a href="https://www.camarco.org.ar/2026/10/20/indicador-camarco-septiembre-2026/" rel="noopener">camarco.org.ar</a></li>
+      </ol>
+      <p class="method">Los desarrollos, las desarrolladoras y los precios de esta página y de la plantilla son inventados. Si querés sumar algo, escribinos por <a href="https://wa.me/5491158714730" rel="noopener">WhatsApp</a>.</p>
+    </section>
+
+    <section class="cta" id="comparativo" aria-label="Comparativo sin costo">
+      <p class="eyebrow">Sin costo</p>
+      <h2>Mirá 3 de tus listas en una sola</h2>
+      <p>Nos pasás 3 listas como te llegan y te devolvemos el comparativo armado, como la tabla de esta página pero con tus desarrollos.</p>
+      <a class="btn" href="/#form">Quiero mi comparativo</a>
+      <small>Garantía de 30 días si después contratás.</small>
+    </section>
+  </div>
+
+  <nav class="toc" aria-label="En esta página">
+    <p>En esta página</p>
+    <ol>
+      <li><a href="#por-que">Por qué cuesta comparar</a></li>
+      <li><a href="#datos">Qué datos hacen falta</a></li>
+      <li><a href="#ejemplo">Una lista comparable</a></li>
+      <li><a href="#24-o-60">24 cuotas contra 60</a></li>
+      <li><a href="#actualizar">Cada cuánto actualizar</a></li>
+      <li><a href="#plantilla">Plantilla de Excel gratis</a></li>
+      <li><a href="#planilla-o-una-sola-lista">Planilla o Una Sola Lista</a></li>
+      <li><a href="#una-sola-lista">Qué es Una Sola Lista</a></li>
+      <li><a href="#preguntas">Preguntas frecuentes</a></li>
+    </ol>
+  </nav>
+</div>
+
+<section class="more" id="segui-leyendo" aria-labelledby="segui">
+  <div class="wrap">
+    <h2 id="segui">Seguí leyendo</h2>
+    <ul class="cards">
+      <li class="card">
+        <p class="eyebrow">Próximo Paso</p>
+        <h3><a href="/crm-inmobiliario/">CRM inmobiliario para vender pozo, con WhatsApp</a></h3>
+        <p>Pantalla Hoy, plantillas de WhatsApp, panel del dueño y referidos con link propio.</p>
+      </li>
+      <li class="card">
+        <p class="eyebrow">Para tu equipo</p>
+        <h3><a href="/blog/como-vender-departamentos-en-pozo/">Cómo vender departamentos en pozo</a></h3>
+        <p>Los 7 controles antes de cotizar, cómo comparar planes y cómo hacer el seguimiento.</p>
+      </li>
+      <li class="card">
+        <p class="eyebrow">WhatsApp con IA</p>
+        <h3><a href="/whatsapp-con-ia/">WhatsApp con IA para inmobiliarias: responde, califica y agenda</a></h3>
+        <p>Contesta a cualquier hora con los precios y cuotas de esta lista, y deja el lead en el CRM.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="CMP Solutions, inicio"><img src="/logo-claro.png" alt="" width="27" height="32"><span>CMP Solutions</span></a>
+    <nav aria-label="Pie">
+      <a href="/blog/">Blog</a>
+      <a href="/#precios">Precios</a>
+      <a href="/crm-inmobiliario/">CRM inmobiliario</a>
+      <a href="/listas-de-precios-de-pozo/">Listas de precios de pozo</a>
+      <a href="/whatsapp-con-ia/">WhatsApp con IA</a>
+      <a href="/alternativa-a-tokko-broker/">CMP o Tokko Broker</a>
+      <a href="https://wa.me/5491158714730" target="_blank" rel="noopener">WhatsApp: +54 9 11 5871-4730</a>
+      <a href="/privacidad.html">Privacidad</a>
+    </nav>
+  </div>
+</footer>
+<script>
+/* Plantilla a cambio de nombre y WhatsApp (decisión de Pedro del 29/11/2026), igual que el checklist de la home:
+   el lead va a la pestaña "Leads web" de la planilla con origen "Plantilla". Si no se guarda, la plantilla se entrega igual
+   y se pide escribir por WhatsApp. ENDPOINT es el mismo de index.html: si cambia allá, cambiarlo acá. En la compu no se manda nada. */
+(function(){
+  'use strict';
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwxHFPy4kbrZypfUxl2ynjeTWDVKrcgYju6WHmqFJ604AeGfcdYDQlXFc9CDo_ESKAI/exec';
+  if (!/^https?:$/.test(location.protocol) || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) ENDPOINT = '';
+  var $ = function(s){ return document.querySelector(s); };
+  var form = $('#pl-f'); if (!form) return;
+  var store = { get: function(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set: function(k,v){ try { localStorage.setItem(k,v); } catch(e){} } };
+  var vid = store.get('v_id');
+  if (!vid) { vid = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); store.set('v_id', vid); }
+  var fuente = (function(){
+    try { var u = new URLSearchParams(location.search).get('utm_source'); if (u) return u.slice(0, 60); } catch(e){}
+    try { return document.referrer ? new URL(document.referrer).hostname : 'directo'; } catch(e){ return 'directo'; }
+  })();
+  function track(ev, params){ if (window.cmpTrack) window.cmpTrack(ev, params || {}); }
+  /* Igual que send() de index.html: la planilla contesta "ok"; si no, se reintenta una vez y después avisa. */
+  function send(data, alFallar){
+    if (!ENDPOINT) return;
+    data.vid = vid; data.fuente = fuente; data.dispositivo = window.innerWidth < 760 ? 'celular' : 'compu';
+    var o = window.cmpOrigen ? window.cmpOrigen() : null;
+    data.llegada = o ? o.visita : fuente; data.primera_visita = o ? o.primera : '';
+    data.whatsapp = String(data.whatsapp || '').replace(/\D/g, '');
+    ['nombre', 'mail', 'fuente', 'llegada', 'primera_visita'].forEach(function(k){ data[k] = String(data[k] || '').replace(/^[\s=+\-@]+/, ''); });
+    var body = JSON.stringify(data);
+    function mandar(){
+      return fetch(ENDPOINT, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: body })
+        .then(function(r){ if (!r.ok) throw new Error('http ' + r.status); return r.text(); })
+        .then(function(t){ if (t.trim() !== 'ok') throw new Error('respuesta inesperada'); });
+    }
+    function fallo(){ track('lead_error', { origen: data.origen }); if (alFallar) alFallar(); }
+    if (!window.fetch || !window.Promise) { fallo(); return; }
+    mandar().catch(function(){ return new Promise(function(ok){ setTimeout(ok, 2000); }).then(mandar); }).catch(fallo);
+  }
+  function listo(){ $('#pl-ask').hidden = true; $('#pl-ok').hidden = false; }
+  if (store.get('plantilla_ok')) listo();
+  var empezo = false;
+  form.addEventListener('focusin', function(){ if (!empezo) { empezo = true; track('plantilla_inicio'); } });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = $('#pl-nombre').value.trim(), w = $('#pl-wa').value.trim();
+    var falla = !n ? ['#pl-nombre', 'Escribí tu nombre.', 'nombre']
+      : w.replace(/\D/g, '').length < 8 ? ['#pl-wa', 'Escribí tu WhatsApp con código de área.', 'whatsapp'] : null;
+    if (falla) { $('#pl-err').textContent = falla[1]; $('#pl-err').hidden = false; $(falla[0]).focus(); track('plantilla_error', { campo: falla[2] }); return; }
+    $('#pl-err').hidden = true;
+    send({ type: 'lead', origen: 'Plantilla', nombre: n, mail: '', whatsapp: w, desarrolladoras: '' }, function(){ $('#pl-fallo').hidden = false; });
+    track('plantilla_enviado');
+    store.set('plantilla_ok', '1'); listo(); $('#pl-dl').focus();
+  });
+})();
+</script>
+</body>
+</html>

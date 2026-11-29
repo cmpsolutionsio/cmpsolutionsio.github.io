@@ -32,6 +32,15 @@
   var vid = store.get('v_id');
   if (!vid) { vid = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); store.set('v_id', vid); }
 
+  /* Visitas del equipo: entrar una vez con ?interno=1 marca este navegador y desde ahí sus eventos van como tráfico interno
+     (traffic_type=internal), que el filtro de datos "Internal Traffic" de GA4 descarta. ?interno=0 lo desmarca. */
+  var equipo = store.get('interno') === '1';
+  try {
+    var marca = new URLSearchParams(location.search).get('interno');
+    if (marca === '1' && !equipo) { store.set('interno', '1'); equipo = true; alert('Listo: este navegador quedó marcado como del equipo. Google Analytics no va a contar estas visitas.'); }
+    if (marca === '0' && equipo) { localStorage.removeItem('interno'); equipo = false; alert('Listo: este navegador ya no está marcado como del equipo.'); }
+  } catch(e){}
+
   function track(ev, params){
     params = params || {};
     if (local) { try { console.info('[analítica]', ev, JSON.stringify(params)); } catch(e){} }
@@ -48,6 +57,7 @@
     gtag('set', 'user_properties', { visitante: vid });
     var cfg = {};
     if (local) cfg.debug_mode = true; /* debug_mode: false también activa el modo debug; por eso solo se agrega en local */
+    if (equipo) cfg.traffic_type = 'internal';
     gtag('config', GA_ID, cfg);
   }
 
@@ -71,8 +81,9 @@
     return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 40);
   }
   function seccion(el){
-    var s = el && el.closest ? el.closest('dialog, header.bar, footer, .mob, section, article') : null;
+    var s = el && el.closest ? el.closest('dialog, header.bar, footer, .mob, .wa-flot, section, article') : null;
     if (!s) return '';
+    if (s.classList.contains('wa-flot')) return 'boton_whatsapp';
     if (s.tagName === 'DIALOG') return s.id === 'pop' ? 'checklist' : (slug(s.id) || 'dialogo');
     if (s.tagName === 'HEADER') return 'barra';
     if (s.tagName === 'FOOTER') return 'pie';

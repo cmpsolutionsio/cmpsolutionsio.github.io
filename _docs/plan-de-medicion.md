@@ -15,6 +15,7 @@ Esta carpeta empieza con `_`, así que GitHub Pages no la publica: queda solo en
 | Archivo | Qué tiene |
 |---|---|
 | `analitica.js` | El ID de GA4 (`GA_ID`) y lo que se mide en cualquier página: vista de página, secciones vistas, scroll, tiempo activo, clics a CTA, WhatsApp y links internos, preguntas frecuentes y origen de la visita. |
+| `agenda.js` | La agenda de reuniones (Calendly) que abre cada "Quiero mi comparativo" en cualquier página, y sus eventos `agenda_*` y `reunion_agendada`. |
 | `index.html`, `<script>` | Los eventos propios de la home: demo, precios, checklist y formulario. Usan `window.cmpTrack`. |
 | `privacidad.html` | La política de privacidad. |
 
@@ -25,6 +26,8 @@ Esta carpeta empieza con `_`, así que GitHub Pages no la publica: queda solo en
 ```
 
 Con eso ya mide la vista de página, las secciones, el scroll, el tiempo, los clics a CTA, WhatsApp y links internos, y los `<details>` como preguntas frecuentes.
+
+**Agenda:** `agenda.js` tiene el link (`AGENDA_URL`) y lo cargan todas las páginas con botones de comparativo (`<script src="/agenda.js" defer></script>`, después de `analitica.js`). Los links a `#form` o `/#form` abren la agenda en un diálogo dentro de la página, sin salir. Con Calendly, la reunión guarda las UTM de la visita y la página recibe los eventos de horario elegido y reunión agendada. Con Google Calendar se abre igual, pero no avisa cuándo agendan.
 
 **Para que un link mande su propio evento,** agregale `data-evento="nombre"`. Por ejemplo, `<a href="https://wa.me/?text=…" data-evento="compartir_nota">`.
 - El nombre va en minúsculas, con letras, números y `_`, y empieza con una letra.
@@ -38,6 +41,16 @@ Con eso ya mide la vista de página, las secciones, el scroll, el tiempo, los cl
 3. La consola del navegador muestra cada evento como `[analítica] nombre {parámetros}`.
 
 En archivo local (`file://`) no se manda nada. La planilla tampoco recibe nada desde localhost.
+
+## Visitas del equipo
+
+Las visitas de los socios no tienen que contar en los informes. Cada uno marca cada navegador que usa (compu y celular) una sola vez:
+
+1. Entrar a https://cmpsolutions.info/?interno=1. Aparece un aviso que confirma la marca.
+2. Desde ahí, `analitica.js` manda todos los eventos de ese navegador con `traffic_type=internal`, y el filtro de datos **"Internal Traffic"** de GA4 los descarta.
+3. Para desmarcar el navegador: https://cmpsolutions.info/?interno=0.
+
+La marca vive en el navegador: si se borran los datos del sitio o se usa una ventana privada, hay que volver a entrar con `?interno=1`. Los leads de prueba sí llegan a la planilla.
 
 ## Eventos
 
@@ -59,9 +72,9 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `scroll_profundidad` | Llega al 25, 50, 75, 90 y 100 % de la página. Una vez cada uno. | `porcentaje` |
 | `tiempo_activo` | Cumple 15 s, 30 s, 1, 2 y 5 min con la pestaña visible y algún movimiento en el último minuto. | `segundos` |
 | `clic_cta` | Clic en cualquier link al formulario ("Quiero mi comparativo"). | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
-| `clic_whatsapp` | Clic en un link a WhatsApp **con número**, es decir, un contacto a CMP: plan Integral, pie o el botón que aparece después del formulario. | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
+| `clic_whatsapp` | Clic en un link a WhatsApp **con número**, es decir, un contacto a CMP: botón flotante, plan Integral, pie o el botón que aparece después del formulario. | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `compartir_whatsapp` | Clic en un link a WhatsApp **sin número** (`wa.me/?text=…`): alguien comparte algo con un tercero. | `seccion` |
-| *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog. | `seccion` |
+| *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog, y `plantilla_descarga`, el botón "Descargar la plantilla (Excel)" de `/listas-de-precios-de-pozo/` (aparece después de dejar los datos). | `seccion` |
 | `clic_nav` | Clic en el menú, el logo, "Garantía de 30 días" o un link a otra página del sitio. | `seccion`, `destino` |
 | `faq_abierta` | Abre una pregunta frecuente. Una vez por pregunta y por página. | `pregunta`, `seccion` |
 
@@ -73,15 +86,22 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `demo_pestana` | Cambia de pestaña en la demo de Una Sola Lista. | `pestana` (`filtrar`, `aldia`, `historial`, `compartir`, `mercado`) |
 | `demo_slider` | Suelta un slider de la demo, no en cada paso. | `control` (`anticipo` o `cuota`), `valor` (USD), `resultado` ("Entran 4 de 8") |
 | `demo_boton` | Clic en "Imprimir" o "Compartir por WhatsApp" de la demo. Esos botones no hacen nada todavía: miden interés. | `destino` (`imprimir` o `compartir_por_whatsapp`) |
-| `checklist_visto` | Se abre el popup del checklist. | `motivo` (`mitad_pagina`: se abrió solo al pasar la mitad de la página; `pestana_lateral`: clic en la pestaña del costado) |
-| `checklist_error` | Intenta enviar el checklist con un dato mal. | `campo` (`nombre`, `mail` o `whatsapp`) |
+| `checklist_visto` | Se abre el popup del checklist. | `motivo` (`mitad_pagina`: se abrió solo al pasar la mitad de la página, solo en la compu; `pestana_lateral`: clic en la pestaña del costado. En el celular no se abre solo: al pasar la mitad aparece la pestaña) |
+| `checklist_error` | Intenta enviar el checklist con un dato mal. | `campo` (`whatsapp`: es el único dato que pide) |
 | `checklist_enviado` | Deja sus datos en el checklist. **Conversión.** | — |
 | `checklist_descarga` | Clic en "Descargar el checklist (PDF)". | — |
+| `plantilla_inicio` | Primer foco en el formulario de la plantilla de Excel (`/listas-de-precios-de-pozo/`). Una vez por página. | — |
+| `plantilla_error` | Intenta pedir la plantilla con un dato mal. | `campo` (`nombre` o `whatsapp`) |
+| `plantilla_enviado` | Deja nombre y WhatsApp para la plantilla. El lead llega a "Leads web" con origen `Plantilla`. | — |
 | `checklist_cerrado` | Cierra el popup. | `motivo` (`con_datos` o `sin_datos`) |
 | `form_inicio` | Entra por primera vez a un campo del formulario final. | — |
 | `form_error` | Intenta enviar el formulario con un dato faltante. | `campo` (`nombre` o `whatsapp`) |
 | `form_enviado` | Envía el formulario. **Conversión principal.** | `desarrolladoras`, y `plan` y `periodo` si antes hizo clic en un plan |
 | `lead_error` | La planilla no confirmó un lead, ni en el reintento. La persona ve un aviso para escribir por WhatsApp. **Si aparece, revisar el Apps Script.** | `origen` (`Formulario` o `Checklist`) |
+| `agenda_abierta` | Se abre la agenda (Calendly o Google) desde cualquier "Quiero mi comparativo". Solo si `AGENDA_URL` tiene link. | `seccion` (`link` si llegó con `/#form`, por ejemplo desde el blog), y `plan` y `periodo` si está en una tarjeta de plan |
+| `agenda_horario` | Elige día y horario en Calendly. Una vez por página. | — |
+| `reunion_agendada` | Confirma la reunión en Calendly. **Conversión principal** junto con `form_enviado`. | — |
+| `agenda_cerrada` | Cierra la agenda. | `motivo` (`con_reunion` o `sin_reunion`) |
 
 ### Valores de `seccion`
 
@@ -92,13 +112,16 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `el_problema` | El problema |
 | `como_funciona` | Cómo funciona |
 | `una_sola_lista` | Demo de Una Sola Lista |
+| `que_hacemos` | Resumen de las tres partes (CRM, listas y WhatsApp con IA) |
 | `crm` | CRM |
+| `whatsapp_ia` | WhatsApp con IA |
 | `confianza` | Confianza |
 | `precios` | Planes y garantía |
 | `preguntas_frecuentes` | Preguntas frecuentes |
 | `formulario` | Cierre y formulario |
 | `pie` | Pie |
 | `barra_movil` | Botón fijo en el celular |
+| `boton_whatsapp` | Botón flotante de WhatsApp, abajo a la derecha |
 | `checklist` | Popup del checklist |
 
 Las secciones sin `id` toman el nombre de su texto chico de arriba (`.eyebrow`). Si ese texto cambia, cambia el nombre en GA4.
@@ -127,6 +150,19 @@ https://cmpsolutions.info/?utm_source=whatsapp&utm_medium=mensaje&utm_campaign=p
 https://cmpsolutions.info/?utm_source=linkedin&utm_medium=social&utm_campaign=lanzamiento
 ```
 
+**Links listos para prospección.** Cambiá `juan` por quien lo manda (`juan`, `lucas` o `pedro`), así se ve qué socio trae cada visita:
+
+| Dónde va | Link |
+|---|---|
+| LinkedIn: mensaje o InMail a un prospecto | `https://cmpsolutions.info/?utm_source=linkedin&utm_medium=mensaje&utm_campaign=prospeccion&utm_content=juan` |
+| LinkedIn: perfil o publicación | `https://cmpsolutions.info/?utm_source=linkedin&utm_medium=social&utm_campaign=perfil&utm_content=juan` |
+| WhatsApp: mensaje a un prospecto | `https://cmpsolutions.info/?utm_source=whatsapp&utm_medium=mensaje&utm_campaign=prospeccion&utm_content=juan` |
+| Mail a un prospecto (también los de Clay) | `https://cmpsolutions.info/?utm_source=mail&utm_medium=mensaje&utm_campaign=prospeccion&utm_content=juan` |
+| Firma de mail | `https://cmpsolutions.info/?utm_source=mail&utm_medium=firma&utm_campaign=firma&utm_content=juan` |
+
+- Para una acción puntual (una lista de Sales Navigator, un evento), cambiá solo `utm_campaign`, por ejemplo `prospeccion-cordoba`.
+- En GA4: Adquisición de tráfico, por "Fuente / medio de la sesión" y "Campaña de la sesión". El socio está en "Contenido manual de la sesión".
+
 **UTM que ya usa el sitio:**
 
 | Link | `utm_source` | `utm_medium` | `utm_campaign` |
@@ -145,7 +181,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 
 ## Configuración de GA4 (una sola vez)
 
-**Hecho el 25/11/2026:** pasos 1 a 5, y el 6 en modo prueba. Falta vincular Search Console (paso 7) y dar acceso a Juan y a `equipo@cmpsolutions.info`.
+**Hecho el 25/11/2026:** pasos 1 a 5, y el 6 en modo prueba. **29/11/2026:** filtro "Internal Traffic" activo. Falta vincular Search Console (paso 7) y dar acceso a Juan y a `equipo@cmpsolutions.info`.
 
 1. **Propiedad:** "CMP Solutions web", creada el 24/11/2026, con zona horaria Argentina, moneda USD y flujo web `https://cmpsolutions.info`. El ID de medición va en `GA_ID`, en `analitica.js`.
 2. **Medición mejorada** (Flujos de datos → el flujo → Medición mejorada):
@@ -153,7 +189,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
    - apagar **Clics de salida** (ver "Automáticos de GA4");
    - dejar prendido el resto.
 3. **Retención de datos:** Administrar → Recopilación y modificación de datos → Retención de datos → **14 meses**. Viene en 2, y las exploraciones más viejas se pierden.
-4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado` y `clic_whatsapp`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos).
+4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado`, `plantilla_enviado`, `clic_whatsapp` y `reunion_agendada`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos). `plantilla_enviado` y `reunion_agendada` se marcan con la estrella cuando llegue el primero: GA4 no deja marcar un evento que todavía no recibió.
 5. **Dimensiones personalizadas** (Administrar → Definiciones personalizadas → Crear dimensión). Sin esto, los parámetros no aparecen en los informes. Cada una con su nombre exacto:
 
 | Nombre a mostrar | Alcance | Parámetro |
@@ -175,7 +211,9 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 | Origen del lead | Evento | `origen` |
 | Visitante | Usuario | `visitante` |
 
-6. **Filtros de datos:** "Pruebas locales" (tráfico de desarrolladores) está en **modo prueba**: marca los eventos de localhost, pero todavía los cuenta. Activarlo los descarta y no se recuperan; conviene hacerlo después de mirar unos días que solo marque pruebas.
+6. **Filtros de datos** (Administrar → Recopilación y modificación de datos → Filtros de datos):
+   - "Pruebas locales" (tráfico de desarrolladores) está en **modo prueba**: marca los eventos de localhost, pero todavía los cuenta. Activarlo los descarta y no se recuperan; conviene hacerlo después de mirar unos días que solo marque pruebas.
+   - **"Internal Traffic"** descarta las visitas del equipo (ver "Visitas del equipo"). GA4 lo crea solo, en modo prueba: hay que **activarlo**. Si no aparece, crearlo con tipo "Tráfico interno", operación "Excluir" y valor de `traffic_type` igual a `internal`.
 7. **Search Console:** vincularla desde Administrar → Vínculos de productos, cuando esté verificada.
 
 ## Dónde mirar cada cosa en GA4
