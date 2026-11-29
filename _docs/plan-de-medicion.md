@@ -175,7 +175,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 
 ## Configuración de GA4 (una sola vez)
 
-**Hecho el 25/11/2026:** pasos 1 a 5, y el 6 en modo prueba. Falta vincular Search Console (paso 7) y dar acceso a Juan y a `equipo@cmpsolutions.info`.
+**Hecho el 25/11/2026:** pasos 1 a 5, y el 6 en modo prueba. **29/11/2026:** filtro "Internal Traffic" activo. Falta vincular Search Console (paso 7) y dar acceso a Juan y a `equipo@cmpsolutions.info`.
 
 1. **Propiedad:** "CMP Solutions web", creada el 24/11/2026, con zona horaria Argentina, moneda USD y flujo web `https://cmpsolutions.info`. El ID de medición va en `GA_ID`, en `analitica.js`.
 2. **Medición mejorada** (Flujos de datos → el flujo → Medición mejorada):
@@ -183,7 +183,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
    - apagar **Clics de salida** (ver "Automáticos de GA4");
    - dejar prendido el resto.
 3. **Retención de datos:** Administrar → Recopilación y modificación de datos → Retención de datos → **14 meses**. Viene en 2, y las exploraciones más viejas se pierden.
-4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado`, `clic_whatsapp` y `reunion_agendada`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos).
+4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado`, `clic_whatsapp` y `reunion_agendada` (este último se marca con la estrella cuando llegue el primero: GA4 no deja marcar un evento que todavía no recibió), sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos).
 5. **Dimensiones personalizadas** (Administrar → Definiciones personalizadas → Crear dimensión). Sin esto, los parámetros no aparecen en los informes. Cada una con su nombre exacto:
 
 | Nombre a mostrar | Alcance | Parámetro |
