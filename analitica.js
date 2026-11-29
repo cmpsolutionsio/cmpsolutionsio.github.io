@@ -81,8 +81,9 @@
     return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 40);
   }
   function seccion(el){
-    var s = el && el.closest ? el.closest('dialog, header.bar, footer, .mob, section, article') : null;
+    var s = el && el.closest ? el.closest('dialog, header.bar, footer, .mob, .wa-flot, section, article') : null;
     if (!s) return '';
+    if (s.classList.contains('wa-flot')) return 'boton_whatsapp';
     if (s.tagName === 'DIALOG') return s.id === 'pop' ? 'checklist' : (slug(s.id) || 'dialogo');
     if (s.tagName === 'HEADER') return 'barra';
     if (s.tagName === 'FOOTER') return 'pie';

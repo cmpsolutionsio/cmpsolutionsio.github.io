@@ -69,7 +69,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `scroll_profundidad` | Llega al 25, 50, 75, 90 y 100 % de la página. Una vez cada uno. | `porcentaje` |
 | `tiempo_activo` | Cumple 15 s, 30 s, 1, 2 y 5 min con la pestaña visible y algún movimiento en el último minuto. | `segundos` |
 | `clic_cta` | Clic en cualquier link al formulario ("Quiero mi comparativo"). | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
-| `clic_whatsapp` | Clic en un link a WhatsApp **con número**, es decir, un contacto a CMP: plan Integral, pie o el botón que aparece después del formulario. | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
+| `clic_whatsapp` | Clic en un link a WhatsApp **con número**, es decir, un contacto a CMP: botón flotante, plan Integral, pie o el botón que aparece después del formulario. | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `compartir_whatsapp` | Clic en un link a WhatsApp **sin número** (`wa.me/?text=…`): alguien comparte algo con un tercero. | `seccion` |
 | *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog. | `seccion` |
 | `clic_nav` | Clic en el menú, el logo, "Garantía de 30 días" o un link a otra página del sitio. | `seccion`, `destino` |
@@ -109,6 +109,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `formulario` | Cierre y formulario |
 | `pie` | Pie |
 | `barra_movil` | Botón fijo en el celular |
+| `boton_whatsapp` | Botón flotante de WhatsApp, abajo a la izquierda |
 | `checklist` | Popup del checklist |
 
 Las secciones sin `id` toman el nombre de su texto chico de arriba (`.eyebrow`). Si ese texto cambia, cambia el nombre en GA4.
