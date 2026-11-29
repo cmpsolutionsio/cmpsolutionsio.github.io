@@ -83,8 +83,8 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `demo_pestana` | Cambia de pestaña en la demo de Una Sola Lista. | `pestana` (`filtrar`, `aldia`, `historial`, `compartir`, `mercado`) |
 | `demo_slider` | Suelta un slider de la demo, no en cada paso. | `control` (`anticipo` o `cuota`), `valor` (USD), `resultado` ("Entran 4 de 8") |
 | `demo_boton` | Clic en "Imprimir" o "Compartir por WhatsApp" de la demo. Esos botones no hacen nada todavía: miden interés. | `destino` (`imprimir` o `compartir_por_whatsapp`) |
-| `checklist_visto` | Se abre el popup del checklist. | `motivo` (`mitad_pagina`: se abrió solo al pasar la mitad de la página; `pestana_lateral`: clic en la pestaña del costado) |
-| `checklist_error` | Intenta enviar el checklist con un dato mal. | `campo` (`nombre`, `mail` o `whatsapp`) |
+| `checklist_visto` | Se abre el popup del checklist. | `motivo` (`mitad_pagina`: se abrió solo al pasar la mitad de la página, solo en la compu; `pestana_lateral`: clic en la pestaña del costado. En el celular no se abre solo: al pasar la mitad aparece la pestaña) |
+| `checklist_error` | Intenta enviar el checklist con un dato mal. | `campo` (`whatsapp`: es el único dato que pide) |
 | `checklist_enviado` | Deja sus datos en el checklist. **Conversión.** | — |
 | `checklist_descarga` | Clic en "Descargar el checklist (PDF)". | — |
 | `checklist_cerrado` | Cierra el popup. | `motivo` (`con_datos` o `sin_datos`) |

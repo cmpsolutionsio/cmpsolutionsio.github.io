@@ -711,9 +711,7 @@ dialog#pop[open]{animation:popin .35s cubic-bezier(.2,.7,.2,1)}
       <div id="pop-ask">
         <p style="margin-bottom:14px">Dos minutos por unidad. Te evitan pasar un precio viejo u ofrecer algo que ya se vendió.</p>
         <form id="pop-f" autocomplete="on" novalidate>
-          <div class="fld"><label for="pop-nombre">Nombre</label><input id="pop-nombre" name="name" type="text" autocomplete="name" autocapitalize="words" required></div>
-          <div class="fld"><label for="pop-mail">Mail</label><input id="pop-mail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="nombre@inmobiliaria.com" required></div>
-          <div class="fld"><label for="pop-wa">WhatsApp</label><input id="pop-wa" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="11 5555 5555" required></div>
+          <div class="fld"><label for="pop-wa">Tu WhatsApp</label><input id="pop-wa" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="11 5555 5555" required></div>
           <p id="pop-err" role="alert" style="color:var(--bad);font-size:15px" hidden></p>
           <button class="btn blue" type="submit">Quiero el checklist</button>
           <small>Lo descargás al instante.</small>
@@ -939,7 +937,7 @@ dialog#pop[open]{animation:popin .35s cubic-bezier(.2,.7,.2,1)}
     b.addEventListener('click', function(){ track('demo_boton', { destino: b.textContent.trim().toLowerCase().replace(/\s+/g, '_') }); });
   });
 
-  /* Aviso del checklist: salta una sola vez, cuando el visitante pasó la mitad de la página. Después queda la pestaña del costado. */
+  /* Aviso del checklist: en la compu salta una sola vez, cuando el visitante pasó la mitad de la página. Después queda la pestaña del costado. */
   (function(){
     var pop = $('#pop'), tab = $('#pop-tab'); if (!pop || !pop.showModal) return;
     function inView(el){ var r = el.getBoundingClientRect(); return r.top < window.innerHeight && r.bottom > 0; }
@@ -948,10 +946,13 @@ dialog#pop[open]{animation:popin .35s cubic-bezier(.2,.7,.2,1)}
       if (pop.open) return;
       if (store.get('pop_ok')) listo();
       store.set('pop', '1'); tab.hidden = true;
-      try { pop.showModal(); track('checklist_visto', { motivo: why }); setTimeout(function(){ ($('#pop-ok').hidden ? $('#pop-nombre') : $('#pop-dl')).focus(); }, 60); } catch(e){ tab.hidden = false; }
+      try { pop.showModal(); track('checklist_visto', { motivo: why }); setTimeout(function(){ ($('#pop-ok').hidden ? $('#pop-wa') : $('#pop-dl')).focus(); }, 60); } catch(e){ tab.hidden = false; }
     }
+    /* En el celular no salta solo (tapa toda la pantalla): al pasar la mitad de la página aparece la pestaña del costado. */
+    var celular = window.matchMedia && window.matchMedia('(max-width:760px)').matches;
     function auto(){
       if (store.get('pop') || store.get('lead')) return;
+      if (celular) { tab.hidden = false; return; }
       if (inView($('#form'))) { setTimeout(auto, 5000); return; }
       open('mitad_pagina');
     }
@@ -969,13 +970,11 @@ dialog#pop[open]{animation:popin .35s cubic-bezier(.2,.7,.2,1)}
     pop.addEventListener('close', function(){ tab.hidden = false; track('checklist_cerrado', { motivo: $('#pop-ok').hidden ? 'sin_datos' : 'con_datos' }); });
     $('#pop-f').addEventListener('submit', function(e){
       e.preventDefault();
-      var n = $('#pop-nombre').value.trim(), m = $('#pop-mail').value.trim(), w = $('#pop-wa').value.trim();
-      var falla = !n ? ['#pop-nombre', 'Escribí tu nombre.', 'nombre']
-        : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m) ? ['#pop-mail', 'Revisá el mail: tiene que tener el formato nombre@dominio.com.', 'mail']
-        : w.replace(/\D/g, '').length < 8 ? ['#pop-wa', 'Escribí tu WhatsApp con código de área.', 'whatsapp'] : null;
-      if (falla) { $('#pop-err').textContent = falla[1]; $('#pop-err').hidden = false; $(falla[0]).focus(); track('checklist_error', { campo: falla[2] }); return; }
+      /* Se pide solo el WhatsApp: nombre y mail viajan vacíos para que la planilla reciba las mismas columnas de siempre. */
+      var w = $('#pop-wa').value.trim();
+      if (w.replace(/\D/g, '').length < 8) { $('#pop-err').textContent = 'Escribí tu WhatsApp con código de área.'; $('#pop-err').hidden = false; $('#pop-wa').focus(); track('checklist_error', { campo: 'whatsapp' }); return; }
       $('#pop-err').hidden = true;
-      send({ type: 'lead', origen: 'Checklist', nombre: n, mail: m, whatsapp: w, desarrolladoras: '' }, function(){ $('#pop-fallo').hidden = false; }); track('checklist_enviado');
+      send({ type: 'lead', origen: 'Checklist', nombre: '', mail: '', whatsapp: w, desarrolladoras: '' }, function(){ $('#pop-fallo').hidden = false; }); track('checklist_enviado');
       store.set('pop_ok', '1'); listo(); $('#pop-dl').focus();
     });
     $('#pop-dl').addEventListener('click', function(){ track('checklist_descarga'); });
