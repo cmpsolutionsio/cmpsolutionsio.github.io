@@ -39,6 +39,16 @@ Con eso ya mide la vista de página, las secciones, el scroll, el tiempo, los cl
 
 En archivo local (`file://`) no se manda nada. La planilla tampoco recibe nada desde localhost.
 
+## Visitas del equipo
+
+Las visitas de los socios no tienen que contar en los informes. Cada uno marca cada navegador que usa (compu y celular) una sola vez:
+
+1. Entrar a https://cmpsolutions.info/?interno=1. Aparece un aviso que confirma la marca.
+2. Desde ahí, `analitica.js` manda todos los eventos de ese navegador con `traffic_type=internal`, y el filtro de datos **"Internal Traffic"** de GA4 los descarta.
+3. Para desmarcar el navegador: https://cmpsolutions.info/?interno=0.
+
+La marca vive en el navegador: si se borran los datos del sitio o se usa una ventana privada, hay que volver a entrar con `?interno=1`. Los leads de prueba sí llegan a la planilla.
+
 ## Eventos
 
 Los nombres van en castellano y en snake_case. Los parámetros vacíos no se mandan.
@@ -127,6 +137,19 @@ https://cmpsolutions.info/?utm_source=whatsapp&utm_medium=mensaje&utm_campaign=p
 https://cmpsolutions.info/?utm_source=linkedin&utm_medium=social&utm_campaign=lanzamiento
 ```
 
+**Links listos para prospección.** Cambiá `juan` por quien lo manda (`juan`, `lucas` o `pedro`), así se ve qué socio trae cada visita:
+
+| Dónde va | Link |
+|---|---|
+| LinkedIn: mensaje o InMail a un prospecto | `https://cmpsolutions.info/?utm_source=linkedin&utm_medium=mensaje&utm_campaign=prospeccion&utm_content=juan` |
+| LinkedIn: perfil o publicación | `https://cmpsolutions.info/?utm_source=linkedin&utm_medium=social&utm_campaign=perfil&utm_content=juan` |
+| WhatsApp: mensaje a un prospecto | `https://cmpsolutions.info/?utm_source=whatsapp&utm_medium=mensaje&utm_campaign=prospeccion&utm_content=juan` |
+| Mail a un prospecto (también los de Clay) | `https://cmpsolutions.info/?utm_source=mail&utm_medium=mensaje&utm_campaign=prospeccion&utm_content=juan` |
+| Firma de mail | `https://cmpsolutions.info/?utm_source=mail&utm_medium=firma&utm_campaign=firma&utm_content=juan` |
+
+- Para una acción puntual (una lista de Sales Navigator, un evento), cambiá solo `utm_campaign`, por ejemplo `prospeccion-cordoba`.
+- En GA4: Adquisición de tráfico, por "Fuente / medio de la sesión" y "Campaña de la sesión". El socio está en "Contenido manual de la sesión".
+
 **UTM que ya usa el sitio:**
 
 | Link | `utm_source` | `utm_medium` | `utm_campaign` |
@@ -175,7 +198,9 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 | Origen del lead | Evento | `origen` |
 | Visitante | Usuario | `visitante` |
 
-6. **Filtros de datos:** "Pruebas locales" (tráfico de desarrolladores) está en **modo prueba**: marca los eventos de localhost, pero todavía los cuenta. Activarlo los descarta y no se recuperan; conviene hacerlo después de mirar unos días que solo marque pruebas.
+6. **Filtros de datos** (Administrar → Recopilación y modificación de datos → Filtros de datos):
+   - "Pruebas locales" (tráfico de desarrolladores) está en **modo prueba**: marca los eventos de localhost, pero todavía los cuenta. Activarlo los descarta y no se recuperan; conviene hacerlo después de mirar unos días que solo marque pruebas.
+   - **"Internal Traffic"** descarta las visitas del equipo (ver "Visitas del equipo"). GA4 lo crea solo, en modo prueba: hay que **activarlo**. Si no aparece, crearlo con tipo "Tráfico interno", operación "Excluir" y valor de `traffic_type` igual a `internal`.
 7. **Search Console:** vincularla desde Administrar → Vínculos de productos, cuando esté verificada.
 
 ## Dónde mirar cada cosa en GA4
