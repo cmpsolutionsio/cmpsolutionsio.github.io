@@ -335,9 +335,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:
 footer a{color:var(--muted-d);padding:12px 0;display:inline-block}
 footer nav{display:flex;gap:20px}
 .mob{display:none}
-/* Botón flotante de WhatsApp: abajo a la izquierda (la pestaña del checklist va a la derecha). Texto oscuro: el blanco sobre el verde no se lee bien. */
-.wa-flot{position:fixed;left:20px;bottom:20px;z-index:38;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 16px;border-radius:28px;background:#25D366;color:var(--ink);font:600 16px var(--body);text-decoration:none;box-shadow:0 10px 28px rgba(11,16,32,.3);transition:transform .18s ease,box-shadow .18s ease}
-.wa-flot:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(11,16,32,.36)}
+/* Botón flotante de WhatsApp: abajo a la izquierda (la pestaña del checklist va a la derecha). Texto oscuro: el blanco sobre el verde no se lee bien.
+   Aparece cuando el botón principal del inicio sale de la pantalla, para no competir con él (lo maneja el script). */
+.wa-flot{position:fixed;left:20px;bottom:20px;z-index:38;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 16px;border-radius:28px;background:#25D366;color:var(--ink);font:600 16px var(--body);text-decoration:none;box-shadow:0 10px 28px rgba(11,16,32,.3);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s ease,visibility .2s ease,transform .2s ease,box-shadow .18s ease}
+.wa-flot.on{opacity:1;visibility:visible;transform:none}
+.wa-flot.on:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(11,16,32,.36)}
 .wa-flot:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .wa-flot svg{width:26px;height:26px;flex:none}
 
@@ -979,6 +981,14 @@ dialog#pop[open]{animation:popin .35s cubic-bezier(.2,.7,.2,1)}
     });
     $('#pop-dl').addEventListener('click', function(){ track('checklist_descarga'); });
     $('#pop-cta').addEventListener('click', function(){ pop.close(); });
+  })();
+
+  /* Botón flotante de WhatsApp: se muestra cuando el botón principal del inicio ya no está en pantalla. */
+  (function(){
+    var wa = $('.wa-flot'), cta = $('.hero-cta');
+    if (!wa) return;
+    if (!cta || !('IntersectionObserver' in window)) { wa.classList.add('on'); return; }
+    new IntersectionObserver(function(es){ wa.classList.toggle('on', !es[0].isIntersecting); }).observe(cta);
   })();
 
   /* Formulario */
