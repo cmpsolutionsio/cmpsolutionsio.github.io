@@ -1,8 +1,16 @@
-# SEO: qué tiene que dar de alta Pedro
+# SEO: altas en buscadores
 
-Todo lo técnico ya está en el sitio (metas, canonical, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt`). Lo que sigue necesita las cuentas de CMP y no lo puede hacer Claude.
+Todo lo técnico ya está en el sitio (metas, canonical, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt`).
 
-**Estado al 24/11/2026:** el dominio `cmpsolutions.info` ya está comprado y conectado a GitHub Pages, con HTTPS (pasos 1 y 2). Sigue: 3) Search Console, 4) Bing.
+**Estado al 29/11/2026:** pasos 1 a 4 hechos.
+- Dominio `cmpsolutions.info` conectado a GitHub Pages, con HTTPS (24/11).
+- **Search Console:** propiedad `https://cmpsolutions.info/` (prefijo de URL) verificada con el archivo `google25f2aedae9548bcd.html` de la raíz. **No borrar ese archivo.** Propietarios: Pedro, Lucas y Juan, cada uno con su cuenta personal de Google (nunca la de Extendeal). Usuario completo: la cuenta de servicio `gsc-cmp` del MCP. Sitemap enviado. Las 6 URLs del sitemap ya estaban indexadas (Google las rastreó el 25 y 26/11).
+- **GA4:** vinculado con Search Console. Los informes están en GA4 → Informes → Search Console.
+- **Bing Webmaster Tools:** importado desde Search Console con la cuenta de Pedro. Tiene el informe AI Performance (citas en Copilot).
+- **IndexNow:** clave en `ce54badb6277c0c6db5e9484b505a407.txt` (raíz). **No borrarlo.**
+- **Desde Claude:** MCP `search-console-cmp` (repo `cmpsolutionsio/search-console-mcp`): rendimiento, inspección de URLs, sitemaps e IndexNow.
+
+Pendiente: verificar el dominio completo por DNS (paso 3, opción Dominio) cuando Juan pueda cargar el TXT en Porkbun. No es urgente: `www` y `http` ya redirigen a `https://cmpsolutions.info/`.
 
 Usar una cuenta de Google de CMP o la personal, **nunca la de Extendeal**.
 
@@ -30,20 +38,19 @@ Por qué: la autoridad que gane el blog (links, historial en Google, citas de la
 ## 3. Google Search Console
 
 1. Entrar a https://search.google.com/search-console.
-2. **Agregar propiedad:**
-   - Tipo **Dominio**, con `cmpsolutions.info`. Se verifica con un registro **TXT** en el DNS (Porkbun). Cubre www, sin www, http y https.
-3. **Sitemaps:** enviar `sitemap.xml`.
-4. **Inspección de URL:** después de mergear el blog, pedir indexación de la home, `/blog/` y las tres notas.
-5. A las 2 o 3 semanas, mirar **Rendimiento**: qué búsquedas traen impresiones. Con eso se ajusta `keywords.md`.
-6. Si ya se dio de alta con `github.io` y después llega el dominio: verificar también el dominio nuevo y usar **Configuración → Cambio de dirección**.
+2. **Agregar propiedad:** hecho el 29/11/2026 con **Prefijo de la URL** (`https://cmpsolutions.info/`) y archivo HTML.
+   - Pendiente opcional: sumar la propiedad tipo **Dominio** (`cmpsolutions.info`) con un registro **TXT** en Porkbun (cuenta de Juan). Cubre www, sin www, http y https. Si se hace, cambiar `GSC_SITE` del MCP a `sc-domain:cmpsolutions.info` y darle acceso a `gsc-cmp` también ahí.
+3. **Sitemaps:** enviado el 29/11/2026. Después de cada nota nueva, reenviarlo (MCP: `enviar_sitemap`).
+4. **Inspección de URL:** las notas nuevas se piden a mano en Search Console → Inspección de URLs → Solicitar indexación (la API no lo permite). El MCP (`inspeccionar_url`, `estado_indexacion`) dice cuáles faltan.
+5. A las 2 o 3 semanas, mirar **Rendimiento** (MCP: `rendimiento`): qué búsquedas traen impresiones. Con eso se ajustan `keywords.md` y `keywords-producto-y-aeo.md`.
 
 ## 4. Bing Webmaster Tools
 
 Bing alimenta a Copilot y a parte de las búsquedas de ChatGPT, así que importa para AEO.
 
-1. Entrar a https://www.bing.com/webmasters.
-2. Elegir **Importar desde Google Search Console**: trae el sitio y el sitemap en un paso (hay que tener hecho el paso 3).
-3. Opcional: activar **IndexNow** para avisarle a Bing al instante cuando se publica una nota. Necesita un archivo de clave en la raíz del repo; Claude lo arma cuando quieras.
+1. Hecho el 29/11/2026: importado desde Search Console (sitio y sitemap) con la cuenta de Google de Pedro.
+2. **IndexNow** activo: después de publicar o cambiar una nota, avisar con el MCP (`avisar_indexnow`). Google no usa IndexNow; Bing, Yandex, Seznam y Naver sí.
+3. Para que Lucas o Juan entren a Bing Webmaster: Configuración → User management → Add user (lo hace Pedro).
 
 ## 5. Controles después de mergear
 
@@ -54,10 +61,4 @@ Bing alimenta a Copilot y a parte de las búsquedas de ChatGPT, así que importa
 
 ## 6. Seguimiento de AEO (una vez por mes)
 
-Preguntarle a ChatGPT (con búsqueda), Perplexity, Gemini y Copilot cosas como:
-
-- "¿Se puede comprar en pozo con crédito hipotecario?"
-- "¿Qué riesgos tiene comprar un departamento en pozo?"
-- "¿Cómo comparo planes de pago de distintas desarrolladoras?"
-
-Anotar si citan a CMP y a quién citan en su lugar. Eso dice qué notas reforzar.
+Hacerle a ChatGPT (con búsqueda), Perplexity, Gemini y Copilot las preguntas del banco de [keywords-producto-y-aeo.md](keywords-producto-y-aeo.md) y anotar si citan a CMP y a quién citan en su lugar. Mirar también Bing Webmaster → AI Performance. Eso dice qué páginas reforzar.

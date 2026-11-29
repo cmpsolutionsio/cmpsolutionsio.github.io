@@ -4,6 +4,8 @@ Investigación del 19/11/2026 para el blog de CMP Solutions, en español de Arge
 
 Esta carpeta empieza con `_`, así que GitHub Pages no la publica: queda solo en el repo.
 
+Las búsquedas del producto (CRM inmobiliario, listas de precios, plantillas) y el banco de preguntas para AEO están en [keywords-producto-y-aeo.md](keywords-producto-y-aeo.md).
+
 ## Cómo leer los volúmenes
 
 No hay herramienta paga de keywords conectada (DataForSEO, Ahrefs, Semrush). El volumen es una **estimación relativa** a partir de cuánta cobertura tiene cada tema en medios y portales, cuántos resultados pelean por él y cuánto se repite en notas de los últimos meses. No son números de búsquedas.
