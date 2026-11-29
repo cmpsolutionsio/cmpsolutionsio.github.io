@@ -109,7 +109,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `formulario` | Cierre y formulario |
 | `pie` | Pie |
 | `barra_movil` | Botón fijo en el celular |
-| `boton_whatsapp` | Botón flotante de WhatsApp, abajo a la izquierda |
+| `boton_whatsapp` | Botón flotante de WhatsApp, abajo a la derecha |
 | `checklist` | Popup del checklist |
 
 Las secciones sin `id` toman el nombre de su texto chico de arriba (`.eyebrow`). Si ese texto cambia, cambia el nombre en GA4.
