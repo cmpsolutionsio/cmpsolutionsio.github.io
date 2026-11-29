@@ -61,7 +61,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `clic_cta` | Clic en cualquier link al formulario ("Quiero mi comparativo"). | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `clic_whatsapp` | Clic en un link a WhatsApp **con número**, es decir, un contacto a CMP: plan Integral, pie o el botón que aparece después del formulario. | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `compartir_whatsapp` | Clic en un link a WhatsApp **sin número** (`wa.me/?text=…`): alguien comparte algo con un tercero. | `seccion` |
-| *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog. | `seccion` |
+| *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog, y `plantilla_descarga`, el botón "Descargar la plantilla (Excel)" de `/listas-de-precios-de-pozo/`. | `seccion` |
 | `clic_nav` | Clic en el menú, el logo, "Garantía de 30 días" o un link a otra página del sitio. | `seccion`, `destino` |
 | `faq_abierta` | Abre una pregunta frecuente. Una vez por pregunta y por página. | `pregunta`, `seccion` |
 

@@ -41,7 +41,9 @@ Sitio estático de una sola página. No necesita compilación: todo está en `in
 - Nota nueva: copiar `_docs/plantilla-nota.html` y seguir las instrucciones de su comentario. Después sumarla a `blog/index.html`, `sitemap.xml`, `llms.txt` y a "Seguí leyendo" de su nota pilar.
 - `_docs/` tiene la investigación de keywords, el plan editorial y lo que hay que dar de alta (Search Console, Bing, dominio). GitHub Pages no publica carpetas que empiezan con `_`.
 - `robots.txt` deja pasar a todos los buscadores y bots de IA. `llms.txt` es el resumen del sitio para modelos de lenguaje.
-- Si cambia el dominio, reemplazar `https://cmpsolutions.info` en `index.html`, `blog/`, `_docs/plantilla-nota.html`, `sitemap.xml`, `robots.txt` y `llms.txt`.
+- **Landings de producto:** `crm-inmobiliario/` (Próximo Paso) y `listas-de-precios-de-pozo/` (Una Sola Lista), con los estilos del blog más `landing.css`. Tienen precios y funciones copiados de la home: si cambian en `#precios` o en las secciones `#usl` y `#crm`, cambiarlos también ahí (texto y JSON-LD) y en `llms.txt`.
+- **Plantilla de Excel gratis:** `plantilla-listas-de-precios-de-pozo.xlsx`, se descarga desde la landing de listas. Se genera con `uv run --with xlsxwriter python _scripts/generar-plantilla-excel.py`: no editarla a mano. Sus 8 unidades de ejemplo son las de la demo de la home y de la tabla de la landing.
+- Si cambia el dominio, reemplazar `https://cmpsolutions.info` en `index.html`, `blog/`, `crm-inmobiliario/`, `listas-de-precios-de-pozo/`, `_docs/plantilla-nota.html`, `_scripts/generar-plantilla-excel.py` (y volver a generar la plantilla), `sitemap.xml`, `robots.txt` y `llms.txt`.
 
 ## Fotos
 
