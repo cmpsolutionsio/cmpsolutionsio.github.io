@@ -82,7 +82,7 @@
       "@id": "https://cmpsolutions.info/listas-de-precios-de-pozo/#plantilla",
       "name": "Plantilla de Excel para comparar listas de precios de pozo",
       "description": "Una fila por unidad: desarrolladora, desarrollo, unidad, m², precio, anticipo, saldo, cuotas, ajuste y fecha de la lista. Calcula USD por m², anticipo y cuota en dólares, marca las listas de más de 45 días y dice qué unidades le entran a cada comprador. Trae 8 unidades de ejemplo con datos ficticios.",
-      "url": "https://cmpsolutions.info/plantilla-listas-de-precios-de-pozo.xlsx",
+      "url": "https://cmpsolutions.info/listas-de-precios-de-pozo/#plantilla",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "isAccessibleForFree": true,
       "inLanguage": "es-AR",
@@ -107,7 +107,7 @@
         { "@type": "Question", "name": "¿Tengo que dejar de usar Excel?", "acceptedAnswer": { "@type": "Answer", "text": "No. Las desarrolladoras te siguen mandando sus listas como siempre y nosotros las pasamos al formato comparable." } },
         { "@type": "Question", "name": "¿En qué formato tengo que mandar las listas?", "acceptedAnswer": { "@type": "Answer", "text": "Como te llegan: Excel, PDF o foto. No hace falta ordenarlas." } },
         { "@type": "Question", "name": "¿Cuántas desarrolladoras incluye Una Sola Lista?", "acceptedAnswer": { "@type": "Answer", "text": "Hasta 5. Cada desarrolladora adicional cuesta USD 25 por mes." } },
-        { "@type": "Question", "name": "¿La plantilla de Excel es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La descargás desde esta página, sin dejar tus datos. Funciona en Excel y en Google Sheets." } }
+        { "@type": "Question", "name": "¿La plantilla de Excel es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La descargás desde esta página dejando tu nombre y tu WhatsApp. Funciona en Excel y en Google Sheets." } }
       ]
     }
   ]
@@ -247,8 +247,23 @@
             <li>Cargás el anticipo y la cuota del comprador y te dice qué unidades le entran.</li>
             <li>Trae las 8 unidades del ejemplo, con datos ficticios, para que veas cómo funciona.</li>
           </ul>
-          <a class="btn" href="/plantilla-listas-de-precios-de-pozo.xlsx" download data-evento="plantilla_descarga">Descargar la plantilla (Excel)</a>
-          <small>Gratis y sin dejar tus datos. Funciona en Excel y en Google Sheets.</small>
+          <p>Es gratis: dejanos tu nombre y tu WhatsApp y la descargás al instante. Funciona en Excel y en Google Sheets.</p>
+          <div id="pl-ask">
+            <form id="pl-f" autocomplete="on" novalidate>
+              <div class="pl-fields">
+                <div class="fld"><label for="pl-nombre">Nombre</label><input id="pl-nombre" name="name" type="text" autocomplete="name" autocapitalize="words" required></div>
+                <div class="fld"><label for="pl-wa">WhatsApp</label><input id="pl-wa" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="11 5555 5555" required></div>
+              </div>
+              <p id="pl-err" class="err" role="alert" hidden></p>
+              <button class="btn" type="submit">Quiero la plantilla</button>
+              <small>Usamos tus datos para darte la plantilla y, si te interesa, contarte cómo trabajamos. <a href="/privacidad.html">Privacidad</a>.</small>
+            </form>
+          </div>
+          <div id="pl-ok" role="status" hidden>
+            <p><strong>Listo. Ya podés descargarla.</strong></p>
+            <p id="pl-fallo" role="alert" hidden>No pudimos guardar tus datos, pero la plantilla es tuya igual. Si querés que te contactemos, <a href="https://wa.me/5491158714730" target="_blank" rel="noopener">escribinos por WhatsApp</a>.</p>
+            <div class="acts"><a class="btn" id="pl-dl" href="/plantilla-listas-de-precios-de-pozo.xlsx" download data-evento="plantilla_descarga">Descargar la plantilla (Excel)</a><a class="btn line" href="/#form">Quiero mi comparativo</a></div>
+          </div>
         </div>
       </div>
     </section>
@@ -300,7 +315,7 @@
       <details><summary>¿Tengo que dejar de usar Excel?<i aria-hidden="true">+</i></summary><p>No. Las desarrolladoras te siguen mandando sus listas como siempre y nosotros las pasamos al formato comparable.</p></details>
       <details><summary>¿En qué formato tengo que mandar las listas?<i aria-hidden="true">+</i></summary><p>Como te llegan: Excel, PDF o foto. No hace falta ordenarlas.</p></details>
       <details><summary>¿Cuántas desarrolladoras incluye Una Sola Lista?<i aria-hidden="true">+</i></summary><p>Hasta 5. Cada desarrolladora adicional cuesta USD 25 por mes.</p></details>
-      <details><summary>¿La plantilla de Excel es gratis?<i aria-hidden="true">+</i></summary><p>Sí. La descargás desde esta página, sin dejar tus datos. Funciona en Excel y en Google Sheets.</p></details>
+      <details><summary>¿La plantilla de Excel es gratis?<i aria-hidden="true">+</i></summary><p>Sí. La descargás desde esta página dejando tu nombre y tu WhatsApp. Funciona en Excel y en Google Sheets.</p></details>
     </section>
 
     <section class="sources" id="fuentes" aria-labelledby="h-fuentes">
@@ -375,5 +390,58 @@
     </nav>
   </div>
 </footer>
+<script>
+/* Plantilla a cambio de nombre y WhatsApp (decisión de Pedro del 29/11/2026), igual que el checklist de la home:
+   el lead va a la pestaña "Leads web" de la planilla con origen "Plantilla". Si no se guarda, la plantilla se entrega igual
+   y se pide escribir por WhatsApp. ENDPOINT es el mismo de index.html: si cambia allá, cambiarlo acá. En la compu no se manda nada. */
+(function(){
+  'use strict';
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwxHFPy4kbrZypfUxl2ynjeTWDVKrcgYju6WHmqFJ604AeGfcdYDQlXFc9CDo_ESKAI/exec';
+  if (!/^https?:$/.test(location.protocol) || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) ENDPOINT = '';
+  var $ = function(s){ return document.querySelector(s); };
+  var form = $('#pl-f'); if (!form) return;
+  var store = { get: function(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set: function(k,v){ try { localStorage.setItem(k,v); } catch(e){} } };
+  var vid = store.get('v_id');
+  if (!vid) { vid = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); store.set('v_id', vid); }
+  var fuente = (function(){
+    try { var u = new URLSearchParams(location.search).get('utm_source'); if (u) return u.slice(0, 60); } catch(e){}
+    try { return document.referrer ? new URL(document.referrer).hostname : 'directo'; } catch(e){ return 'directo'; }
+  })();
+  function track(ev, params){ if (window.cmpTrack) window.cmpTrack(ev, params || {}); }
+  /* Igual que send() de index.html: la planilla contesta "ok"; si no, se reintenta una vez y después avisa. */
+  function send(data, alFallar){
+    if (!ENDPOINT) return;
+    data.vid = vid; data.fuente = fuente; data.dispositivo = window.innerWidth < 760 ? 'celular' : 'compu';
+    var o = window.cmpOrigen ? window.cmpOrigen() : null;
+    data.llegada = o ? o.visita : fuente; data.primera_visita = o ? o.primera : '';
+    data.whatsapp = String(data.whatsapp || '').replace(/\D/g, '');
+    ['nombre', 'mail', 'fuente', 'llegada', 'primera_visita'].forEach(function(k){ data[k] = String(data[k] || '').replace(/^[\s=+\-@]+/, ''); });
+    var body = JSON.stringify(data);
+    function mandar(){
+      return fetch(ENDPOINT, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: body })
+        .then(function(r){ if (!r.ok) throw new Error('http ' + r.status); return r.text(); })
+        .then(function(t){ if (t.trim() !== 'ok') throw new Error('respuesta inesperada'); });
+    }
+    function fallo(){ track('lead_error', { origen: data.origen }); if (alFallar) alFallar(); }
+    if (!window.fetch || !window.Promise) { fallo(); return; }
+    mandar().catch(function(){ return new Promise(function(ok){ setTimeout(ok, 2000); }).then(mandar); }).catch(fallo);
+  }
+  function listo(){ $('#pl-ask').hidden = true; $('#pl-ok').hidden = false; }
+  if (store.get('plantilla_ok')) listo();
+  var empezo = false;
+  form.addEventListener('focusin', function(){ if (!empezo) { empezo = true; track('plantilla_inicio'); } });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = $('#pl-nombre').value.trim(), w = $('#pl-wa').value.trim();
+    var falla = !n ? ['#pl-nombre', 'Escribí tu nombre.', 'nombre']
+      : w.replace(/\D/g, '').length < 8 ? ['#pl-wa', 'Escribí tu WhatsApp con código de área.', 'whatsapp'] : null;
+    if (falla) { $('#pl-err').textContent = falla[1]; $('#pl-err').hidden = false; $(falla[0]).focus(); track('plantilla_error', { campo: falla[2] }); return; }
+    $('#pl-err').hidden = true;
+    send({ type: 'lead', origen: 'Plantilla', nombre: n, mail: '', whatsapp: w, desarrolladoras: '' }, function(){ $('#pl-fallo').hidden = false; });
+    track('plantilla_enviado');
+    store.set('plantilla_ok', '1'); listo(); $('#pl-dl').focus();
+  });
+})();
+</script>
 </body>
 </html>

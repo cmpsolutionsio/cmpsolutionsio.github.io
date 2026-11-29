@@ -156,3 +156,17 @@ td small{display:block;font-size:13.5px;color:var(--muted)}
 .vs-card b{display:block;font:800 17px var(--font);margin-bottom:6px}
 .vs-card small{display:block;color:var(--muted);font-size:13.5px}
 .vs-card p{grid-column:1/-1;font-size:13px;color:var(--muted)}
+
+/* Formulario de la plantilla (mismos campos y estilo que el checklist de la home) */
+.pl-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-weight:600;font-size:15px}
+.fld input{min-height:50px;padding:0 14px;border:1.5px solid #6B7487;border-radius:10px;font:400 17px var(--font);color:var(--ink);background:#fff}
+.fld input:focus{border-color:var(--blue);outline:3px solid var(--blue-soft)}
+#pl-f{display:flex;flex-direction:column;gap:14px;margin-top:18px}
+#pl-f .btn{align-self:flex-start}
+.body .err{color:var(--bad);font-size:15px}
+#pl-ok{margin-top:18px}
+#pl-ok > *+*{margin-top:12px}
+@media (max-width:600px){#pl-f .btn{align-self:stretch}}
+@media (max-width:600px){table.stack.cmp.c2 tr{grid-template-columns:repeat(2,minmax(0,1fr))}}

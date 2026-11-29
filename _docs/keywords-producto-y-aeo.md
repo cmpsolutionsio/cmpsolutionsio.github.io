@@ -22,25 +22,25 @@ Quien llega por acá está buscando una herramienta. Son las búsquedas que más
 
 | Keyword | Intención | Autocompletado AR | Volumen estimado | Página que la responde |
 |---|---|---|---|---|
-| crm inmobiliario | B2B / comparativa | Sí, muchas variantes | Medio (la pelean SaaS grandes) | Falta: landing `/crm-inmobiliario/` |
-| crm inmobiliario argentina | B2B | Sí | Bajo-medio | Falta: landing `/crm-inmobiliario/` |
-| crm para inmobiliarias argentina | B2B | Sí | Bajo-medio | Falta: landing `/crm-inmobiliario/` |
-| crm inmobiliario con whatsapp | B2B | Sí | Bajo | Falta: landing `/crm-inmobiliario/` (es lo que nos diferencia) |
-| crm con whatsapp argentina / crm whatsapp argentina | B2B | Sí | Bajo | Landing CRM + nota de WhatsApp |
-| crm inmobiliario con ia | B2B | Sí | Bajo (subiendo) | Solo si se describe con las frases acordadas |
+| crm inmobiliario | B2B / comparativa | Sí, muchas variantes | Medio (la pelean SaaS grandes) | Landing `/crm-inmobiliario/` (hecha) |
+| crm inmobiliario argentina | B2B | Sí | Bajo-medio | Landing `/crm-inmobiliario/` (hecha) |
+| crm para inmobiliarias argentina | B2B | Sí | Bajo-medio | Landing `/crm-inmobiliario/` (hecha) |
+| crm inmobiliario con whatsapp | B2B | Sí | Bajo | Landing `/crm-inmobiliario/` y `/whatsapp-con-ia/` (hechas) |
+| crm con whatsapp argentina / crm whatsapp argentina | B2B | Sí | Bajo | `/whatsapp-con-ia/` (hecha) + landing CRM + nota de WhatsApp |
+| crm inmobiliario con ia / crm con whatsapp ia | B2B | Sí | Bajo (subiendo) | `/whatsapp-con-ia/` (hecha; el WhatsApp con IA se presenta como disponible, decisión de Pedro del 29/11/2026) |
 | crm inmobiliario precios | B2B / transaccional | Sí | Bajo | Home `#precios` + landing CRM |
 | crm inmobiliario qué es / qué significa | Informacional | Sí | Medio | Falta: nota "Qué es un CRM inmobiliario" |
 | mejor crm para inmobiliarias | Comparativa | Sí | Medio | Nota #15 del plan editorial |
 | software para inmobiliarias argentina | B2B | Sí | Bajo-medio | Landing CRM (mencionarlo en el texto) |
 | sistema / software de gestión para inmobiliarias | B2B | Sí | Bajo-medio | Landing CRM (mencionarlo en el texto) |
 | crm para ventas inmobiliarias | B2B | Sí | Bajo | Landing CRM |
-| precios de departamentos en pozo (para la inmobiliaria) | B2B / informacional | Sí | Medio (la mayoría es de compradores) | Falta: landing `/listas-de-precios-de-pozo/` |
+| precios de departamentos en pozo (para la inmobiliaria) | B2B / informacional | Sí | Medio (la mayoría es de compradores) | Landing `/listas-de-precios-de-pozo/` (hecha) |
 | lista de precios de desarrolladoras | B2B | No | Muy bajo | Landing listas (se gana por AEO) |
 | comparar planes de pago en pozo | B2B / comparativa | No | Muy bajo | Nota #5 del plan editorial |
-| plantilla excel para inmobiliarias (gratis) | B2B / transaccional | Sí, varias | Bajo-medio | Falta: plantilla descargable (ver abajo) |
+| plantilla excel para inmobiliarias (gratis) | B2B / transaccional | Sí, varias | Bajo-medio | Plantilla en `/listas-de-precios-de-pozo/#plantilla` (hecha; pide nombre y WhatsApp) |
 | excel para inmobiliarias | B2B | Sí | Bajo-medio | Plantilla descargable |
 
-**Marcas de otros CRM** ("tokko broker precios", "tokko broker qué es", "adinco", "pulpo crm", "kiteprop"): se buscan mucho por nombre. Tokko Broker es el más buscado en Argentina. No apuntamos a esas búsquedas hasta decidir si nombramos competidores (nota #15 del plan editorial, decisión pendiente de Pedro). Ojo: la mayoría de esos CRM manejan propiedades usadas y alquileres, no listas de varias desarrolladoras; si alguna vez se compara, ese es el ángulo.
+**Marcas de otros CRM** ("tokko broker precios", "tokko broker qué es", "adinco", "pulpo crm", "kiteprop"): se buscan mucho por nombre. Tokko Broker es el más buscado en Argentina. Desde el 29/11/2026 apuntamos a Tokko Broker ("tokko broker precios", "tokko broker qué es", "alternativa a tokko broker") con `/alternativa-a-tokko-broker/` (decisión de Pedro: se nombran competidores, solo con hechos con fuente y fecha). El ángulo: Tokko está pensado para gestionar y difundir propiedades; CMP, para vender pozo de varias desarrolladoras. Las otras marcas quedan para más adelante.
 
 ## Cluster D+ · Trabajo diario del vendedor de pozo (prioridad 2)
 
@@ -48,7 +48,7 @@ Suma a lo que ya tiene el cluster D de `keywords.md`.
 
 | Keyword | Intención | Autocompletado AR | Volumen estimado | Dónde va |
 |---|---|---|---|---|
-| whatsapp business para inmobiliarias | B2B | Sí | Bajo-medio | Nota #9 (plantillas de WhatsApp): usar esta como keyword principal |
+| whatsapp business para inmobiliarias | B2B | Sí | Bajo-medio | `/whatsapp-con-ia/` (sección "¿Alcanza con WhatsApp Business?") y nota #9 (plantillas de WhatsApp) |
 | cómo conseguir clientes para mi inmobiliaria | B2B | Sí | Bajo-medio | Nota nueva (banco de ideas) |
 | leads inmobiliarios / conseguir leads inmobiliarios | B2B | Sí | Bajo | Nota #12 o nueva |
 | broker inmobiliario qué hace / cuánto gana / argentina | Informacional | Sí | Medio | Nota nueva: "Qué hace un broker de pozo" (trae brokers, que son usuarios del CRM) |
@@ -76,9 +76,9 @@ Variantes que el autocompletado muestra y que conviene meter en las notas que ya
 
 En orden de impacto:
 
-1. **Landing `/crm-inmobiliario/`**: "CRM para inmobiliarias que venden pozo, con WhatsApp". Título, H1 y primer párrafo con "CRM inmobiliario" y "Argentina"; qué hace (con las frases acordadas), captura con datos ficticios, precios, preguntas frecuentes y CTA al comparativo. Hoy el CRM es una sección de la home (`#crm`) y Google no rankea secciones: necesita su propia URL.
-2. **Landing `/listas-de-precios-de-pozo/`**: lo mismo para Una Sola Lista. Va a traer poco tráfico de Google, pero es la página que las IA van a citar cuando alguien pregunte cómo comparar listas.
-3. **Plantilla de Excel gratis para comparar listas de pozo**: responde a "plantilla excel para inmobiliarias gratis", es útil de verdad y lleva naturalmente a Una Sola Lista. Puede reemplazar o sumarse al checklist como lead magnet.
+1. **Hecho (PR #12).** **Landing `/crm-inmobiliario/`**: "CRM para inmobiliarias que venden pozo, con WhatsApp". Título, H1 y primer párrafo con "CRM inmobiliario" y "Argentina"; qué hace (con las frases acordadas), captura con datos ficticios, precios, preguntas frecuentes y CTA al comparativo. Hoy el CRM es una sección de la home (`#crm`) y Google no rankea secciones: necesita su propia URL.
+2. **Hecho (PR #12).** **Landing `/listas-de-precios-de-pozo/`**: lo mismo para Una Sola Lista. Va a traer poco tráfico de Google, pero es la página que las IA van a citar cuando alguien pregunte cómo comparar listas.
+3. **Hecho (PR #12): pide nombre y WhatsApp, como el checklist.** **Plantilla de Excel gratis para comparar listas de pozo**: responde a "plantilla excel para inmobiliarias gratis", es útil de verdad y lleva naturalmente a Una Sola Lista. Puede reemplazar o sumarse al checklist como lead magnet.
 4. **Nota "Qué es un CRM inmobiliario y qué tiene que tener si vendés pozo"**: adelantar la #15 o partirla en dos.
 5. **Ajustar las notas planeadas** con las keywords de la tabla de arriba (#4, #7, #9, #10).
 6. **Menciones fuera del sitio** (pesan mucho para AEO): página de empresa en LinkedIn con link a la web, ficha gratis en directorios de software (Capterra, GetApp), y que cada socio comparta las notas del blog. Las IA citan lo que aparece en varios lugares.

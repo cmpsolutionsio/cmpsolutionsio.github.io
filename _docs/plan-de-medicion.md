@@ -61,7 +61,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `clic_cta` | Clic en cualquier link al formulario ("Quiero mi comparativo"). | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `clic_whatsapp` | Clic en un link a WhatsApp **con número**, es decir, un contacto a CMP: plan Integral, pie o el botón que aparece después del formulario. | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `compartir_whatsapp` | Clic en un link a WhatsApp **sin número** (`wa.me/?text=…`): alguien comparte algo con un tercero. | `seccion` |
-| *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog, y `plantilla_descarga`, el botón "Descargar la plantilla (Excel)" de `/listas-de-precios-de-pozo/`. | `seccion` |
+| *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog, y `plantilla_descarga`, el botón "Descargar la plantilla (Excel)" de `/listas-de-precios-de-pozo/` (aparece después de dejar los datos). | `seccion` |
 | `clic_nav` | Clic en el menú, el logo, "Garantía de 30 días" o un link a otra página del sitio. | `seccion`, `destino` |
 | `faq_abierta` | Abre una pregunta frecuente. Una vez por pregunta y por página. | `pregunta`, `seccion` |
 
@@ -77,6 +77,9 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `checklist_error` | Intenta enviar el checklist con un dato mal. | `campo` (`nombre`, `mail` o `whatsapp`) |
 | `checklist_enviado` | Deja sus datos en el checklist. **Conversión.** | — |
 | `checklist_descarga` | Clic en "Descargar el checklist (PDF)". | — |
+| `plantilla_inicio` | Primer foco en el formulario de la plantilla de Excel (`/listas-de-precios-de-pozo/`). Una vez por página. | — |
+| `plantilla_error` | Intenta pedir la plantilla con un dato mal. | `campo` (`nombre` o `whatsapp`) |
+| `plantilla_enviado` | Deja nombre y WhatsApp para la plantilla. El lead llega a "Leads web" con origen `Plantilla`. | — |
 | `checklist_cerrado` | Cierra el popup. | `motivo` (`con_datos` o `sin_datos`) |
 | `form_inicio` | Entra por primera vez a un campo del formulario final. | — |
 | `form_error` | Intenta enviar el formulario con un dato faltante. | `campo` (`nombre` o `whatsapp`) |
@@ -92,7 +95,9 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `el_problema` | El problema |
 | `como_funciona` | Cómo funciona |
 | `una_sola_lista` | Demo de Una Sola Lista |
+| `que_hacemos` | Resumen de las tres partes (CRM, listas y WhatsApp con IA) |
 | `crm` | CRM |
+| `whatsapp_ia` | WhatsApp con IA |
 | `confianza` | Confianza |
 | `precios` | Planes y garantía |
 | `preguntas_frecuentes` | Preguntas frecuentes |
@@ -153,7 +158,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
    - apagar **Clics de salida** (ver "Automáticos de GA4");
    - dejar prendido el resto.
 3. **Retención de datos:** Administrar → Recopilación y modificación de datos → Retención de datos → **14 meses**. Viene en 2, y las exploraciones más viejas se pierden.
-4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado` y `clic_whatsapp`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos).
+4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado`, `plantilla_enviado` y `clic_whatsapp`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos).
 5. **Dimensiones personalizadas** (Administrar → Definiciones personalizadas → Crear dimensión). Sin esto, los parámetros no aparecen en los informes. Cada una con su nombre exacto:
 
 | Nombre a mostrar | Alcance | Parámetro |

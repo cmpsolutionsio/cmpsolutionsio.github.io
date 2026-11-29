@@ -41,7 +41,7 @@ El cliente de CMP es quien **vende** pozo: inmobiliarias, comercializadoras y de
 | 12 | 01/02/2027 | Qué medir en un equipo de brokers de pozo | Vendedores | D | métricas equipo comercial inmobiliario | Pendiente |
 | 13 | 08/02/2027 | Qué revisar en el contrato antes de comprar en pozo | Para mandar al cliente | A | contrato compra en pozo | Pendiente |
 | 14 | 15/02/2027 | Cómo presentar un desarrollo en pozo: brochure, tabla y visita | Vendedores | D | cómo presentar un emprendimiento en pozo | Pendiente |
-| 15 | 22/02/2027 | CRM para inmobiliarias que venden pozo: qué tiene que tener | Vendedores | D | CRM inmobiliario pozo | Pendiente |
+| 15 | 22/02/2027 | CRM para inmobiliarias que venden pozo: qué tiene que tener | Vendedores | D | CRM inmobiliario pozo | Pendiente (se nombran competidores; base: `/alternativa-a-tokko-broker/`) |
 
 **Banco de ideas para mandar al cliente** (entran si una noticia las vuelve urgentes): Fideicomiso al costo o precio cerrado; Créditos hipotecarios UVA: tasas y requisitos del mes; Cuotas en pesos con CAC o en dólares.
 
@@ -49,7 +49,7 @@ El cliente de CMP es quien **vende** pozo: inmobiliarias, comercializadoras y de
 
 - **#8 Cómo es comercializar pozo** y **#11 Cartera de desarrolladoras:** sirven mucho más con experiencia propia (sin nombrar clientes): cómo se negocia la comisión, cómo llegan las listas, qué pide la desarrolladora. Necesitan una charla de 20 minutos con Pedro o Juan.
 - **#12 Qué medir en un equipo de brokers:** conviene validar con Pedro qué miran hoy los dueños de inmobiliaria.
-- **#15 CRM:** compara con otros CRM; hay que decidir si nombramos competidores.
+- **#15 CRM:** compara con otros CRM. Pedro decidió el 29/11/2026 que se nombran competidores, solo con hechos de su web o su centro de ayuda, con fuente y fecha y sin opiniones (ver `/alternativa-a-tokko-broker/`).
 - **Firma de autor:** hoy las notas las firma "Equipo CMP Solutions". Para Google, en temas de plata y vivienda, una persona con nombre, foto y trayectoria suma confianza. Si Pedro o Juan firman, se arma una página de autor.
 
 ## Revisión mensual
