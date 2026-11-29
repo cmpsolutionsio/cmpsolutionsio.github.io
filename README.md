@@ -18,7 +18,7 @@ Sitio estático de una sola página. No necesita compilación: todo está en `in
 
 - El código que recibe los datos vive en la planilla de prospectos (Extensiones > Apps Script) y está publicado como aplicación web.
 - Su dirección (termina en `/exec`) está en la constante `ENDPOINT` de `index.html`. Vacía, no se guarda nada.
-- Recibe solo los leads del formulario y del checklist, en la pestaña "Leads web". Cada lead llega con su origen: `llegada` y `primera_visita`.
+- Recibe solo los leads del formulario, del checklist y de la plantilla de Excel, en la pestaña "Leads web". Cada lead llega con su origen: `llegada` y `primera_visita`.
 - Desde el 19/11/2026 no recibe eventos. Las pestañas "Analítica web" y "Resumen web" quedan como histórico.
 - `checklist-7-controles.pdf` es el documento que entrega el aviso emergente.
 
@@ -34,6 +34,8 @@ Sitio estático de una sola página. No necesita compilación: todo está en `in
 
 - Todas las demos usan datos ficticios. Nunca cargar datos reales de un cliente.
 - Las funciones incompletas se describen solo con las frases acordadas (carpetas, WhatsApp, aviso de listas viejas). Finanzas no se menciona.
+- Desde el 29/11/2026 (decisión de Pedro) se describen como disponibles el **WhatsApp con IA** y las **integraciones del CRM** con Meta Ads, Google Ads, la web y los portales. El WhatsApp con IA hace exactamente cuatro cosas: responde 24/7 con precios, cuotas y disponibilidad de Una Sola Lista; califica (presupuesto, zona y forma de pago) y agenda la visita o la llamada; carga el lead en el CRM con la conversación y avisa al broker; y hace el seguimiento automático con recordatorios de cuotas o novedades. Precio a medida. No sumar funciones sin el OK de Pedro.
+- **Competidores:** se nombran (decisión de Pedro del 29/11/2026), solo con hechos de su web o su centro de ayuda, con fuente y fecha, sin opiniones. Lo que no se encuentra se dice "no aparece en su centro de ayuda". Primera página: `alternativa-a-tokko-broker/`; revisar datos y precios una vez por mes.
 
 ## Blog y SEO
 
@@ -43,7 +45,9 @@ Sitio estático de una sola página. No necesita compilación: todo está en `in
 - `google25f2aedae9548bcd.html` (verificación de Search Console) y `ce54badb6277c0c6db5e9484b505a407.txt` (clave de IndexNow) tienen que quedar en la raíz: si se borran, se pierde la verificación.
 - `_docs/` tiene la investigación de keywords, el plan editorial y lo que hay que dar de alta (Search Console, Bing, dominio). GitHub Pages no publica carpetas que empiezan con `_`.
 - `robots.txt` deja pasar a todos los buscadores y bots de IA. `llms.txt` es el resumen del sitio para modelos de lenguaje.
-- Si cambia el dominio, reemplazar `https://cmpsolutions.info` en `index.html`, `blog/`, `_docs/plantilla-nota.html`, `sitemap.xml`, `robots.txt` y `llms.txt`.
+- **Landings de producto:** `crm-inmobiliario/` (Próximo Paso), `listas-de-precios-de-pozo/` (Una Sola Lista), `whatsapp-con-ia/` y `alternativa-a-tokko-broker/` (comparación), con los estilos del blog más `landing.css`. Tienen precios y funciones copiados de la home: si cambian en `#precios` o en las secciones `#usl` y `#crm`, cambiarlos también ahí (texto y JSON-LD) y en `llms.txt`.
+- **Plantilla de Excel gratis:** `plantilla-listas-de-precios-de-pozo.xlsx`, se descarga desde la landing de listas dejando nombre y WhatsApp (decisión de Pedro del 29/11/2026). El lead llega a "Leads web" con origen `Plantilla`; el `ENDPOINT` de esa página es el mismo de `index.html`: si cambia uno, cambiar el otro. Se genera con `uv run --with xlsxwriter python _scripts/generar-plantilla-excel.py`: no editarla a mano. Sus 8 unidades de ejemplo son las de la demo de la home y de la tabla de la landing.
+- Si cambia el dominio, reemplazar `https://cmpsolutions.info` en `index.html`, `blog/`, `crm-inmobiliario/`, `listas-de-precios-de-pozo/`, `_docs/plantilla-nota.html`, `_scripts/generar-plantilla-excel.py` (y volver a generar la plantilla), `sitemap.xml`, `robots.txt` y `llms.txt`.
 
 ## Fotos
 

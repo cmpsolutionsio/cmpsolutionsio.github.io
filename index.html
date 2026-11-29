@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CMP Solutions: listas de pozo y CRM para inmobiliarias</title>
+<title>CMP Solutions: CRM inmobiliario, listas de pozo y WhatsApp con IA</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#0B1020">
@@ -12,13 +12,13 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:url" content="https://cmpsolutions.info/">
 <meta property="og:title" content="Todo tu portfolio de pozo, comparable y al día">
-<meta property="og:description" content="Una sola lista para todas tus desarrolladoras y un CRM a medida para tu equipo. Pedí tu comparativo sin costo.">
+<meta property="og:description" content="Una sola lista para todas tus desarrolladoras, un CRM integrado con tus anuncios y WhatsApp con IA que responde a cualquier hora. Pedí tu comparativo sin costo.">
 <meta property="og:image" content="https://cmpsolutions.info/og-logo.png">
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="800">
 <meta property="og:image:alt" content="Logo de CMP Solutions">
 <meta name="twitter:card" content="summary">
-<meta name="description" content="Todo tu portfolio de pozo, comparable y al día. Una Sola Lista y CRM a medida para inmobiliarias que comercializan 3 o más desarrolladoras.">
+<meta name="description" content="Todo tu portfolio de pozo, comparable y al día: Una Sola Lista, CRM inmobiliario integrado con Meta Ads y Google Ads, y WhatsApp con IA. Para inmobiliarias de Argentina.">
 <!-- SEO: canonical, robots y datos estructurados. Si cambia el dominio, reemplazar cmpsolutions.info acá, en blog/, sitemap.xml, robots.txt y llms.txt. -->
 <link rel="canonical" href="https://cmpsolutions.info/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -33,7 +33,7 @@
       "name": "CMP Solutions",
       "url": "https://cmpsolutions.info/",
       "logo": "https://cmpsolutions.info/logo.png",
-      "description": "Listas de precios comparables (Una Sola Lista) y CRM a medida para inmobiliarias y comercializadoras que venden departamentos en pozo de 3 o más desarrolladoras en Argentina.",
+      "description": "Listas de precios comparables (Una Sola Lista), CRM a medida integrado con Meta Ads, Google Ads, la web y los portales, y WhatsApp con IA para inmobiliarias y comercializadoras que venden departamentos en pozo de 3 o más desarrolladoras en Argentina.",
       "areaServed": { "@type": "Country", "name": "Argentina" },
       "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "telephone": "+54 9 11 5871-4730", "availableLanguage": "es", "areaServed": "AR" }
     },
@@ -51,6 +51,8 @@
       "mainEntity": [
         { "@type": "Question", "name": "¿Tengo que dejar de usar Excel?", "acceptedAnswer": { "@type": "Answer", "text": "No. Las desarrolladoras te siguen mandando sus listas como siempre y nosotros las pasamos al formato comparable." } },
         { "@type": "Question", "name": "Ya tengo un CRM. ¿Me sirve igual?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Una Sola Lista se contrata sola y la usás sin cambiar tu CRM actual." } },
+        { "@type": "Question", "name": "¿Qué hace el WhatsApp con IA?", "acceptedAnswer": { "@type": "Answer", "text": "Responde las consultas de WhatsApp las 24 horas con los precios, las cuotas y la disponibilidad de Una Sola Lista, califica al interesado, agenda la visita y carga el lead en el CRM con la conversación. Se cotiza a medida." } },
+        { "@type": "Question", "name": "¿El CRM se integra con Meta Ads y Google Ads?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Las consultas de Meta Ads (Facebook e Instagram), Google Ads, tu web y los portales entran solas al CRM, y queda anotado de dónde vino cada una." } },
         { "@type": "Question", "name": "¿Cuánto trabajo le lleva a mi equipo?", "acceptedAnswer": { "@type": "Answer", "text": "Poco: mandar las listas y una capacitación por videollamada de 1 hora. La carga y el control los hacemos nosotros." } },
         { "@type": "Question", "name": "¿Por qué se cobra una puesta en marcha?", "acceptedAnswer": { "@type": "Answer", "text": "Porque es lo que más trabajo lleva: relevamos cómo vende tu equipo, cargamos y controlamos cada lista contra el original y armamos todo a tu medida. Se paga una sola vez." } },
         { "@type": "Question", "name": "¿Puedo empezar con las listas y sumar el CRM después?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Pagás la diferencia de puesta en marcha y pasás al abono de Lista + CRM." } },
@@ -226,6 +228,7 @@ h1 mark{background:none;color:var(--yellow);position:relative;white-space:nowrap
 .hist{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:13px 0;border-top:1px solid var(--line-d);font-size:15px}
 .up{color:#FFB199}.down{color:#9BE3B5}
 .after{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:32px;color:var(--muted-d);font-size:15px}
+.after .go-l{color:#fff;font-weight:600;text-underline-offset:3px;padding:12px 0}
 [hidden]{display:none !important}
 
 /* 6. CRM */
@@ -242,6 +245,26 @@ h1 mark{background:none;color:var(--yellow);position:relative;white-space:nowrap
 .phone-foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
 .f4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:22px;margin-bottom:26px}
 .f4 p{font-size:15px;color:var(--muted);margin-top:4px}
+/* 3b. Qué hacemos */
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px}
+.part{display:flex;flex-direction:column;gap:10px;background:var(--ink2);border:1px solid var(--line-d);border-radius:16px;padding:26px;color:#F5F4EF;text-decoration:none;transition:transform .2s ease, border-color .2s ease}
+.part:hover{transform:translateY(-6px);border-color:var(--yellow)}
+.part .tag{align-self:flex-start}
+.part h3{font-size:23px}
+.part p{font-size:15.5px;color:var(--muted-d)}
+.part .go{margin-top:auto;padding-top:6px;font-weight:600;color:var(--yellow)}
+.part.hot{border-color:var(--yellow)}
+.part.hot .tag{background:var(--yellow);color:var(--ink);border-color:var(--yellow);font-weight:600}
+/* 6b. WhatsApp con IA */
+.ia{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:48px;align-items:center}
+.ia-go{display:flex;align-items:center;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:15px}
+.ia-chat{background:#E9E4D8;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;font-size:15.5px;max-width:460px;width:100%;justify-self:center;box-shadow:0 20px 50px rgba(11,16,32,.12)}
+.ia-msg{max-width:86%;padding:10px 14px;border-radius:12px;background:#fff;align-self:flex-start;border-top-left-radius:3px}
+.ia-msg.me{background:#D5F0C8;align-self:flex-end;border-top-left-radius:12px;border-top-right-radius:3px}
+.ia-msg b{display:block;font-size:12px;color:var(--ok)}
+.ia-msg time{display:block;text-align:right;font-size:11px;color:#55606F}
+.ia-done{align-self:center;font-size:13px;background:var(--ink);color:#fff;border-radius:20px;padding:5px 14px}
+.ia-done span{color:var(--muted-d)}
 /* 7. Confianza */
 .trust{position:relative;overflow:hidden}
 .trust-bg{position:absolute;inset:0;background:#141B33 url('https://images.unsplash.com/photo-1751978515498-7e2c37973888?auto=format&fit=crop&w=1800&q=60') center/cover;opacity:.16}
@@ -422,8 +445,9 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
   <div class="wrap">
     <a class="logo" href="#inicio" aria-label="CMP Solutions, inicio"><img src="logo-claro.png" alt="" width="34" height="40"><span>CMP Solutions</span></a>
     <nav class="nav" aria-label="Secciones">
-      <a href="#usl">Una Sola Lista</a>
       <a href="#crm">CRM</a>
+      <a href="#usl">Listas de precios</a>
+      <a href="#whatsapp-ia">WhatsApp con IA</a>
       <a href="#precios">Precios</a>
       <a href="/blog/">Blog</a>
     </nav>
@@ -481,7 +505,48 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
   </div>
 </section>
 
-<!-- 4. Una Sola Lista -->
+<!-- 3b. Qué hacemos: resumen de las tres partes, cada una con su página -->
+<section class="sec dark" id="que-hacemos">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">Qué hacemos</p><h2>Un sistema para vender pozo, en tres partes</h2><p class="lead">Lo armamos a medida para inmobiliarias y comercializadoras de Argentina que venden pozo de 3 o más desarrolladoras. Se contrata por partes.</p></div>
+    <div class="parts stagger">
+      <a class="part" href="/crm-inmobiliario/"><span class="tag">Próximo Paso</span><h3>CRM integrado</h3><p>Las consultas de Meta Ads, Google Ads, tu web y los portales entran solas. Cada broker sabe a quién llamar hoy.</p><span class="go">Ver el CRM</span></a>
+      <a class="part" href="/listas-de-precios-de-pozo/"><span class="tag">Una Sola Lista</span><h3>Listas unificadas</h3><p>Las listas de todas tus desarrolladoras en una sola, comparable y al día.</p><span class="go">Ver las listas</span></a>
+      <a class="part hot" href="/whatsapp-con-ia/"><span class="tag">Nuevo</span><h3>WhatsApp con IA</h3><p>Responde a cualquier hora con tus precios y cuotas, califica, agenda y carga el lead en el CRM.</p><span class="go">Ver cómo funciona</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. CRM a medida: integraciones, Pantalla Hoy, WhatsApp, panel y referidos -->
+<section class="sec white" id="crm">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">Próximo Paso · CRM a medida</p><h2>Ningún cliente sin próximo paso con fecha</h2></div>
+    <div class="crm">
+      <div class="phone obs">
+        <div class="phone-top"><b>Hoy</b><span class="mono" style="font-size:12px;color:var(--muted)">Datos ficticios</span></div>
+        <div class="task late"><strong>Vencido ayer</strong><br>Confirmar reserva con Martín P.</div>
+        <div class="task"><time>10:00</time>Llamar a Laura M. por el comparativo de 2 ambientes</div>
+        <div class="task"><time>11:30</time>Visita con Diego R. en Torre Ceibo</div>
+        <div class="task"><time>15:00</time>Mandar plan de pagos a Sofía T.</div>
+        <div class="phone-foot"><span>Sin próximo paso</span><strong>0 clientes</strong></div>
+      </div>
+      <div class="reveal">
+        <div class="f4">
+          <div><h3>Integrado con tus anuncios</h3><p>Las consultas de Meta Ads, Google Ads, tu web y los portales entran solas.</p></div>
+          <div><h3>Pantalla Hoy</h3><p>Cada broker abre y ve a quién llamar, en orden.</p></div>
+          <div><h3>WhatsApp con plantillas</h3><p>Cada broker le escribe al cliente desde su WhatsApp, con mensajes ya armados.</p></div>
+          <div><h3>Panel del dueño</h3><p>Consultas, ventas y actividad de cada broker, sin tener que pedirlos.</p></div>
+          <div><h3>Referidos con link propio</h3><p>Queda anotado quién trajo a cada cliente.</p></div>
+          <div><h3>El comparativo, desde la ficha</h3><p>Con Una Sola Lista, sale desde la ficha de cada cliente.</p></div>
+        </div>
+        <p style="color:var(--muted)"><strong style="color:var(--ink)">Hecho a tu medida:</strong> etapas de venta, datos de la ficha, reglas de asignación y textos de las plantillas.</p>
+        <p style="margin-top:18px;font-weight:600"><a href="/crm-inmobiliario/">Más sobre el CRM inmobiliario: cómo se arma, precios y preguntas</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Una Sola Lista -->
 <section class="sec dark" id="usl">
   <div class="wrap">
     <div class="head reveal"><p class="eyebrow">Una Sola Lista · Probala</p><h2>Cargás anticipo y cuota. Ves qué entra.</h2></div>
@@ -523,37 +588,36 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
       </div>
       <div data-panel="mercado" hidden><p style="font-size:15px;color:var(--muted-d);margin-bottom:10px">USD por m² de cada unidad que entra, contra una referencia de zona de USD 2.150 por m².</p><div id="d-mk"></div></div>
     </div>
-    <div class="after"><a class="btn" href="#form">Quiero mi comparativo</a><span>Lo armamos con 3 de tus listas reales.</span></div>
+    <div class="after"><a class="btn" href="#form">Quiero mi comparativo</a><span>Lo armamos con 3 de tus listas reales.</span><a class="go-l" href="/listas-de-precios-de-pozo/">Cómo comparar listas de pozo y plantilla de Excel gratis</a></div>
   </div>
 </section>
 
-<!-- 5. CRM a medida -->
-<section class="sec white" id="crm">
+<!-- 5b. WhatsApp con IA: responde, califica, agenda, carga el lead y hace el seguimiento. Página propia: /whatsapp-con-ia/ -->
+<section class="sec" id="whatsapp-ia">
   <div class="wrap">
-    <div class="head reveal"><p class="eyebrow">Próximo Paso · CRM a medida</p><h2>Ningún cliente sin próximo paso con fecha</h2></div>
-    <div class="crm">
-      <div class="phone obs">
-        <div class="phone-top"><b>Hoy</b><span class="mono" style="font-size:12px;color:var(--muted)">Datos ficticios</span></div>
-        <div class="task late"><strong>Vencido ayer</strong><br>Confirmar reserva con Martín P.</div>
-        <div class="task"><time>10:00</time>Llamar a Laura M. por el comparativo de 2 ambientes</div>
-        <div class="task"><time>11:30</time>Visita con Diego R. en Torre Ceibo</div>
-        <div class="task"><time>15:00</time>Mandar plan de pagos a Sofía T.</div>
-        <div class="phone-foot"><span>Sin próximo paso</span><strong>0 clientes</strong></div>
-      </div>
+    <div class="head reveal"><p class="eyebrow">WhatsApp con IA · Nuevo</p><h2>Tu WhatsApp contesta, califica y agenda. A cualquier hora.</h2></div>
+    <div class="ia">
       <div class="reveal">
         <div class="f4">
-          <div><h3>Pantalla Hoy</h3><p>Cada broker abre y ve a quién llamar, en orden.</p></div>
-          <div><h3>WhatsApp con plantillas</h3><p>Cada broker le escribe al cliente desde su WhatsApp, con mensajes ya armados.</p></div>
-          <div><h3>Panel del dueño</h3><p>Consultas, ventas y actividad de cada broker, sin tener que pedirlos.</p></div>
-          <div><h3>Referidos con link propio</h3><p>Queda anotado quién trajo a cada cliente.</p></div>
+          <div><h3>Responde 24/7</h3><p>Con los precios, las cuotas y la disponibilidad de Una Sola Lista.</p></div>
+          <div><h3>Califica y agenda</h3><p>Pregunta presupuesto, zona y forma de pago, y agenda la visita o la llamada.</p></div>
+          <div><h3>Carga el lead en el CRM</h3><p>Con la conversación completa, y le avisa al broker que corresponde.</p></div>
+          <div><h3>Hace el seguimiento</h3><p>Al cliente que dejó de contestar, con recordatorios de cuotas o novedades.</p></div>
         </div>
-        <p style="color:var(--muted)"><strong style="color:var(--ink)">Hecho a tu medida:</strong> etapas de venta, datos de la ficha, reglas de asignación y textos de las plantillas.</p>
+        <div class="ia-go"><a class="btn line" href="/whatsapp-con-ia/">Cómo funciona el WhatsApp con IA</a><span>Se cotiza a medida.</span></div>
+      </div>
+      <div class="ia-chat obs" aria-label="Conversación de ejemplo con datos ficticios entre un comprador y la IA">
+        <div class="ia-msg">¿Qué tienen de 2 ambientes? Tengo unos 25 mil de anticipo.<time>23:41</time></div>
+        <div class="ia-msg me"><b>IA</b>Con USD 25.000 te entra Patio Lapacho, 2 ambientes: anticipo USD 24.500 y 48 cuotas de USD 1.531. ¿Hasta cuánto podés pagar por mes?<time>23:41</time></div>
+        <div class="ia-msg">Hasta 1.600.<time>23:43</time></div>
+        <div class="ia-msg me"><b>IA</b>Te entra. ¿Lo visitamos el sábado a las 11?<time>23:43</time></div>
+        <div class="ia-done">Visita agendada · lead en el CRM para Valeria G. <span>Datos ficticios</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 6. Cómo funciona: los primeros 30 días (va después de la demo y el CRM: primero qué se llevan, después cómo se arma) -->
+<!-- 6. Cómo funciona: los primeros 30 días (va después de lo que hacemos: primero qué se llevan, después cómo se arma) -->
 <section class="sec">
   <div class="wrap">
     <div class="head reveal"><p class="eyebrow">Cómo funciona</p><h2>En 30 días, tu equipo vende con todo ordenado</h2></div>
@@ -642,7 +706,7 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
         <p>Tenés 30 días para probarlo con tu equipo. Si pagaste el anual, también te devolvemos el abono. El mensual no tiene permanencia.</p>
       </div>
     </div>
-    <p class="fine reveal">Precios en dólares, sin impuestos. Desarrolladora adicional: USD 25 por mes. Broker adicional en el CRM: USD 15 por mes. Tomamos 3 clientes nuevos por mes, porque la puesta en marcha la hacemos a mano.</p>
+    <p class="fine reveal">Precios en dólares, sin impuestos. Desarrolladora adicional: USD 25 por mes. Broker adicional en el CRM: USD 15 por mes. WhatsApp con IA: se cotiza a medida. Tomamos 3 clientes nuevos por mes, porque la puesta en marcha la hacemos a mano.</p>
   </div>
 </section>
 
@@ -653,6 +717,8 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
     <div class="reveal">
       <details><summary>¿Tengo que dejar de usar Excel?<i aria-hidden="true">+</i></summary><p>No. Las desarrolladoras te siguen mandando sus listas como siempre y nosotros las pasamos al formato comparable.</p></details>
       <details><summary>Ya tengo un CRM. ¿Me sirve igual?<i aria-hidden="true">+</i></summary><p>Sí. Una Sola Lista se contrata sola y la usás sin cambiar tu CRM actual.</p></details>
+      <details><summary>¿Qué hace el WhatsApp con IA?<i aria-hidden="true">+</i></summary><p>Responde las consultas de WhatsApp las 24 horas con los precios, las cuotas y la disponibilidad de Una Sola Lista, califica al interesado, agenda la visita y carga el lead en el CRM con la conversación. Se cotiza a medida.</p></details>
+      <details><summary>¿El CRM se integra con Meta Ads y Google Ads?<i aria-hidden="true">+</i></summary><p>Sí. Las consultas de Meta Ads (Facebook e Instagram), Google Ads, tu web y los portales entran solas al CRM, y queda anotado de dónde vino cada una.</p></details>
       <details><summary>¿Cuánto trabajo le lleva a mi equipo?<i aria-hidden="true">+</i></summary><p>Poco: mandar las listas y una capacitación por videollamada de 1 hora. La carga y el control los hacemos nosotros.</p></details>
       <details><summary>¿Por qué se cobra una puesta en marcha?<i aria-hidden="true">+</i></summary><p>Porque es lo que más trabajo lleva: relevamos cómo vende tu equipo, cargamos y controlamos cada lista contra el original y armamos todo a tu medida. Se paga una sola vez.</p></details>
       <details><summary>¿Puedo empezar con las listas y sumar el CRM después?<i aria-hidden="true">+</i></summary><p>Sí. Pagás la diferencia de puesta en marcha y pasás al abono de Lista + CRM.</p></details>
@@ -716,6 +782,10 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
   <div class="wrap">
     <span class="logo" style="min-height:0"><img src="logo-claro.png" alt="" width="27" height="32" style="height:32px"><span style="font-size:17px">CMP Solutions</span></span>
     <a href="/blog/">Blog</a>
+    <a href="/crm-inmobiliario/">CRM inmobiliario</a>
+    <a href="/listas-de-precios-de-pozo/">Listas de precios de pozo</a>
+    <a href="/whatsapp-con-ia/">WhatsApp con IA</a>
+    <a href="/alternativa-a-tokko-broker/">CMP o Tokko Broker</a>
     <a href="https://wa.me/5491158714730" target="_blank" rel="noopener">WhatsApp: +54 9 11 5871-4730</a>
     <a href="privacidad.html">Privacidad</a>
   </div>
@@ -767,8 +837,8 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
   var WHATSAPP = '5491158714730';
   /* CONFIGURAR: link de la agenda para reuniones: Calendly (https://calendly.com/...) o una página de citas de Google Calendar.
      Con link, todos los "Quiero mi comparativo" abren la agenda dentro de la página. Vacío = llevan al formulario, como antes.
-     Al ponerlo, sumar el servicio en privacidad.html (sección de servicios de terceros). */
-  var AGENDA_URL = '';
+     Si cambia de servicio, actualizar privacidad.html (dónde se guardan los datos). */
+  var AGENDA_URL = 'https://calendly.com/cmp-solutions/comparativo';
   /* CONFIGURAR: dirección de la aplicación web de Apps Script pegada en la planilla (termina en /exec).
      Vacío = no se guarda nada: ni contactos ni actividad. */
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwxHFPy4kbrZypfUxl2ynjeTWDVKrcgYju6WHmqFJ604AeGfcdYDQlXFc9CDo_ESKAI/exec';
