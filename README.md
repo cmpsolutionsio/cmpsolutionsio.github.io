@@ -39,6 +39,8 @@ Sitio estático de una sola página. No necesita compilación: todo está en `in
 
 - El blog es HTML plano en `blog/`: una carpeta por nota (`blog/<slug>/index.html`) y una hoja de estilos compartida, `blog/blog.css`, con los mismos colores y tipografía que la página.
 - Nota nueva: copiar `_docs/plantilla-nota.html` y seguir las instrucciones de su comentario. Después sumarla a `blog/index.html`, `sitemap.xml`, `llms.txt` y a "Seguí leyendo" de su nota pilar.
+- Cuando la nota ya está en vivo: con el MCP `search-console-cmp`, reenviar el sitemap (`enviar_sitemap`) y avisar a Bing (`avisar_indexnow`); después pedir indexación a mano en Search Console → Inspección de URLs.
+- `google25f2aedae9548bcd.html` (verificación de Search Console) y `ce54badb6277c0c6db5e9484b505a407.txt` (clave de IndexNow) tienen que quedar en la raíz: si se borran, se pierde la verificación.
 - `_docs/` tiene la investigación de keywords, el plan editorial y lo que hay que dar de alta (Search Console, Bing, dominio). GitHub Pages no publica carpetas que empiezan con `_`.
 - `robots.txt` deja pasar a todos los buscadores y bots de IA. `llms.txt` es el resumen del sitio para modelos de lenguaje.
 - **Landings de producto:** `crm-inmobiliario/` (Próximo Paso) y `listas-de-precios-de-pozo/` (Una Sola Lista), con los estilos del blog más `landing.css`. Tienen precios y funciones copiados de la home: si cambian en `#precios` o en las secciones `#usl` y `#crm`, cambiarlos también ahí (texto y JSON-LD) y en `llms.txt`.
