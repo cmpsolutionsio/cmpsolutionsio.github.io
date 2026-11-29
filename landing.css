@@ -126,3 +126,33 @@ td small{display:block;font-size:13.5px;color:var(--muted)}
   table.stack.cmp td{padding:0}
   .cmp th:first-child{padding-left:8px}
 }
+
+/* WhatsApp con IA: chat en la maqueta del celular y ficha del lead */
+.phone.wa{gap:10px;padding:18px 12px}
+.wa-top{display:flex;align-items:center;gap:10px;padding:0 4px 8px;border-bottom:1px solid var(--line)}
+.wa-top i{width:32px;height:32px;border-radius:50%;background:var(--ink);flex:none;display:grid;place-items:center;color:var(--yellow);font:800 12px var(--font);font-style:normal}
+.wa-top b{display:block;font-size:14.5px}
+.wa-top small{display:block;font-size:12px;color:var(--ok)}
+.phone .chat{padding:10px;font-size:14px}
+.phone .msg{max-width:92%}
+.msg.ia{background:#D5F0C8}
+.msg .who{display:block;font-size:11px;font-weight:700;color:#14532D;margin-bottom:2px}
+.done-bar{font-size:12.5px;background:var(--ink);color:#fff;border-radius:8px;padding:8px 10px;line-height:1.4}
+.done-bar b{color:var(--yellow)}
+.lead dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}
+.lead dt{color:var(--muted);font-size:14px}
+.lead dd{margin:0;font-weight:600}
+.lead .hot{display:inline-block;background:var(--yellow);color:var(--ink);border-radius:5px;padding:1px 8px;font-size:13px}
+.pill-new{display:inline-block;background:var(--yellow);color:var(--ink);border-radius:5px;padding:2px 9px;font-size:12px;font-weight:700;letter-spacing:.04em;margin-left:6px;vertical-align:middle}
+.body .feats.f-ia li{border-top-color:var(--blue)}
+.ints{display:flex;flex-wrap:wrap;gap:8px}
+.ints span{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:5px 12px;font-size:15px;font-weight:600}
+.btn.wa{background:#0E7A3A;color:#fff}.btn.wa:hover{box-shadow:0 10px 24px rgba(14,122,58,.3)}
+
+/* Comparación con otro CRM: tarjeta de la cabecera */
+.vs-card{justify-self:center;width:100%;max-width:440px;background:#fff;color:var(--ink);border-radius:14px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:15px;line-height:1.45;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.vs-card > div{border-radius:10px;padding:14px;background:var(--paper)}
+.vs-card > div.us{background:var(--blue-soft)}
+.vs-card b{display:block;font:800 17px var(--font);margin-bottom:6px}
+.vs-card small{display:block;color:var(--muted);font-size:13.5px}
+.vs-card p{grid-column:1/-1;font-size:13px;color:var(--muted)}
