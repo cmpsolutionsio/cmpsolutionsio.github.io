@@ -26,6 +26,8 @@ Esta carpeta empieza con `_`, así que GitHub Pages no la publica: queda solo en
 
 Con eso ya mide la vista de página, las secciones, el scroll, el tiempo, los clics a CTA, WhatsApp y links internos, y los `<details>` como preguntas frecuentes.
 
+**Agenda:** con link en `AGENDA_URL` (en el `<script>` de `index.html`), todos los links a `#form` abren la agenda en un diálogo dentro de la página. Con Calendly, la reunión guarda las UTM de la visita y la página recibe los eventos de horario elegido y reunión agendada. Con Google Calendar se abre igual, pero no avisa cuándo agendan.
+
 **Para que un link mande su propio evento,** agregale `data-evento="nombre"`. Por ejemplo, `<a href="https://wa.me/?text=…" data-evento="compartir_nota">`.
 - El nombre va en minúsculas, con letras, números y `_`, y empieza con una letra.
 - Tiene hasta 40 caracteres.
@@ -92,6 +94,10 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `form_error` | Intenta enviar el formulario con un dato faltante. | `campo` (`nombre` o `whatsapp`) |
 | `form_enviado` | Envía el formulario. **Conversión principal.** | `desarrolladoras`, y `plan` y `periodo` si antes hizo clic en un plan |
 | `lead_error` | La planilla no confirmó un lead, ni en el reintento. La persona ve un aviso para escribir por WhatsApp. **Si aparece, revisar el Apps Script.** | `origen` (`Formulario` o `Checklist`) |
+| `agenda_abierta` | Se abre la agenda (Calendly o Google) desde cualquier "Quiero mi comparativo". Solo si `AGENDA_URL` tiene link. | `seccion` (`link` si llegó con `/#form`, por ejemplo desde el blog), y `plan` y `periodo` si está en una tarjeta de plan |
+| `agenda_horario` | Elige día y horario en Calendly. Una vez por página. | — |
+| `reunion_agendada` | Confirma la reunión en Calendly. **Conversión principal** junto con `form_enviado`. | — |
+| `agenda_cerrada` | Cierra la agenda. | `motivo` (`con_reunion` o `sin_reunion`) |
 
 ### Valores de `seccion`
 
@@ -177,7 +183,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
    - apagar **Clics de salida** (ver "Automáticos de GA4");
    - dejar prendido el resto.
 3. **Retención de datos:** Administrar → Recopilación y modificación de datos → Retención de datos → **14 meses**. Viene en 2, y las exploraciones más viejas se pierden.
-4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado` y `clic_whatsapp`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos).
+4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado`, `clic_whatsapp` y `reunion_agendada`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos).
 5. **Dimensiones personalizadas** (Administrar → Definiciones personalizadas → Crear dimensión). Sin esto, los parámetros no aparecen en los informes. Cada una con su nombre exacto:
 
 | Nombre a mostrar | Alcance | Parámetro |
