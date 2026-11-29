@@ -22,6 +22,12 @@ Sitio estático de una sola página. No necesita compilación: todo está en `in
 - Desde el 19/11/2026 no recibe eventos. Las pestañas "Analítica web" y "Resumen web" quedan como histórico.
 - `checklist-7-controles.pdf` es el documento que entrega el aviso emergente.
 
+## Agenda (Calendly)
+
+- Cada "Quiero mi comparativo" abre la agenda de Calendly dentro de la página. El link está en la constante `AGENDA_URL` de `agenda.js`; vacío, los botones llevan al formulario de la home.
+- Cada página con esos botones carga `<script src="/agenda.js" defer></script>` en el `<head>`, después de `analitica.js`.
+- Si cambia el servicio de agenda, actualizar `privacidad.html`.
+
 ## Analítica (Google Analytics 4)
 
 - El ID de medición está en la constante `GA_ID` de `analitica.js`. Vacío, no se mide nada.

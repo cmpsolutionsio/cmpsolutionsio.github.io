@@ -15,6 +15,7 @@ Esta carpeta empieza con `_`, así que GitHub Pages no la publica: queda solo en
 | Archivo | Qué tiene |
 |---|---|
 | `analitica.js` | El ID de GA4 (`GA_ID`) y lo que se mide en cualquier página: vista de página, secciones vistas, scroll, tiempo activo, clics a CTA, WhatsApp y links internos, preguntas frecuentes y origen de la visita. |
+| `agenda.js` | La agenda de reuniones (Calendly) que abre cada "Quiero mi comparativo" en cualquier página, y sus eventos `agenda_*` y `reunion_agendada`. |
 | `index.html`, `<script>` | Los eventos propios de la home: demo, precios, checklist y formulario. Usan `window.cmpTrack`. |
 | `privacidad.html` | La política de privacidad. |
 
@@ -26,7 +27,7 @@ Esta carpeta empieza con `_`, así que GitHub Pages no la publica: queda solo en
 
 Con eso ya mide la vista de página, las secciones, el scroll, el tiempo, los clics a CTA, WhatsApp y links internos, y los `<details>` como preguntas frecuentes.
 
-**Agenda:** con link en `AGENDA_URL` (en el `<script>` de `index.html`), todos los links a `#form` abren la agenda en un diálogo dentro de la página. Con Calendly, la reunión guarda las UTM de la visita y la página recibe los eventos de horario elegido y reunión agendada. Con Google Calendar se abre igual, pero no avisa cuándo agendan.
+**Agenda:** `agenda.js` tiene el link (`AGENDA_URL`) y lo cargan todas las páginas con botones de comparativo (`<script src="/agenda.js" defer></script>`, después de `analitica.js`). Los links a `#form` o `/#form` abren la agenda en un diálogo dentro de la página, sin salir. Con Calendly, la reunión guarda las UTM de la visita y la página recibe los eventos de horario elegido y reunión agendada. Con Google Calendar se abre igual, pero no avisa cuándo agendan.
 
 **Para que un link mande su propio evento,** agregale `data-evento="nombre"`. Por ejemplo, `<a href="https://wa.me/?text=…" data-evento="compartir_nota">`.
 - El nombre va en minúsculas, con letras, números y `_`, y empieza con una letra.

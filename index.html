@@ -67,6 +67,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..900&display=swap" rel="stylesheet">
 <!-- Analítica: Google Analytics 4. El ID y lo que se mide en todas las páginas están en analitica.js; plan de medición en _docs/plan-de-medicion.md -->
 <script src="analitica.js" defer></script>
+<script src="agenda.js" defer></script>
 <style>
 /* Idea: obra de noche. Tinta azul profunda, cobalto de plano y amarillo de obra como señal. Todo en Outfit. */
 :root{
@@ -371,22 +372,10 @@ dialog#pop{max-height:calc(100dvh - 24px);overflow:auto;border:0;padding:0;borde
 dialog#pop::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
 dialog#pop[open]{animation:popin .35s cubic-bezier(.2,.7,.2,1)}
 
-/* Agenda dentro de la página (Calendly o Google). En el celular ocupa toda la pantalla. */
-dialog#agenda{border:0;padding:0;border-radius:18px;width:min(1000px,calc(100vw - 32px));max-width:none;height:min(780px,calc(100dvh - 32px));max-height:none;background:#fff;color:var(--ink);box-shadow:0 40px 100px rgba(0,0,0,.5);overflow:hidden}
-dialog#agenda[open]{display:flex;flex-direction:column;animation:popin .35s cubic-bezier(.2,.7,.2,1)}
-dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
-.ag-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 24px;border-bottom:1px solid var(--line)}
-.ag-top h3{font:700 20px var(--display);letter-spacing:-.01em}
-.ag-top .pop-x{position:static;flex:none}
-.ag-body{position:relative;flex:1;min-height:0}
-.ag-body iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.ag-load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted)}
-.ag-pie{padding:10px 24px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
-.ag-pie a{color:var(--blue)}
+/* Cierre: botón de la agenda arriba del formulario. Lo muestra agenda.js cuando hay agenda. */
 .agenda-alt{display:flex;flex-direction:column;gap:12px;margin-bottom:20px}
 .agenda-alt[hidden]{display:none}
 .agenda-alt .o{text-align:center;color:var(--muted);font-size:15px}
-@media (max-width:760px){dialog#agenda{width:100vw;height:100dvh;border-radius:0}}
 @keyframes popin{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
 .pop-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
 .pop-art{background:var(--ink);padding:32px;display:flex;align-items:center;justify-content:center}
@@ -822,12 +811,6 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
   </div>
 </dialog>
 
-<!-- Agenda: cada "Quiero mi comparativo" la abre dentro de la página. Se activa con AGENDA_URL, en el script. -->
-<dialog id="agenda" aria-labelledby="agenda-t">
-  <div class="ag-top"><h3 id="agenda-t">Elegí día y horario</h3><button type="button" class="pop-x" id="agenda-x" aria-label="Cerrar">×</button></div>
-  <div class="ag-body"><p class="ag-load" id="agenda-load">Cargando la agenda…</p><iframe id="agenda-frame" title="Agenda de CMP Solutions"></iframe></div>
-  <p class="ag-pie">¿No carga? <a id="agenda-link" href="#" target="_blank" rel="noopener">Abrí la agenda en otra pestaña</a> o escribinos por <a href="https://wa.me/5491158714730" target="_blank" rel="noopener">WhatsApp</a>.</p>
-</dialog>
 
 <script>
 (function(){
@@ -835,10 +818,6 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
   /* CONFIGURAR: número de WhatsApp que recibe las consultas, con código de país y sin signos. Ej: '5491155555555'.
      Vacío = el formulario solo muestra la confirmación y no envía nada. */
   var WHATSAPP = '5491158714730';
-  /* CONFIGURAR: link de la agenda para reuniones: Calendly (https://calendly.com/...) o una página de citas de Google Calendar.
-     Con link, todos los "Quiero mi comparativo" abren la agenda dentro de la página. Vacío = llevan al formulario, como antes.
-     Si cambia de servicio, actualizar privacidad.html (dónde se guardan los datos). */
-  var AGENDA_URL = 'https://calendly.com/cmp-solutions/comparativo';
   /* CONFIGURAR: dirección de la aplicación web de Apps Script pegada en la planilla (termina en /exec).
      Vacío = no se guarda nada: ni contactos ni actividad. */
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwxHFPy4kbrZypfUxl2ynjeTWDVKrcgYju6WHmqFJ604AeGfcdYDQlXFc9CDo_ESKAI/exec';
@@ -1083,53 +1062,6 @@ dialog#agenda::backdrop{background:rgba(11,16,32,.72);backdrop-filter:blur(3px)}
     });
     $('#pop-dl').addEventListener('click', function(){ track('checklist_descarga'); });
     $('#pop-cta').addEventListener('click', function(){ pop.close(); });
-  })();
-
-  /* Agenda: con AGENDA_URL, cada link al formulario ("Quiero mi comparativo") abre la agenda en un diálogo, sin salir de la página.
-     El iframe se carga recién la primera vez que se abre. Calendly avisa por postMessage cuando eligen horario y cuando agendan. */
-  (function(){
-    var dlg = $('#agenda'); if (!AGENDA_URL || !dlg || !dlg.showModal) return;
-    var host = function(u){ try { return new URL(u).hostname; } catch(e){ return ''; } };
-    var calendly = /(^|\.)calendly\.com$/i.test(host(AGENDA_URL));
-    var frame = $('#agenda-frame'), agendada = false;
-    function url(){
-      var u = new URL(AGENDA_URL);
-      if (calendly) { u.searchParams.set('embed_domain', location.hostname); u.searchParams.set('embed_type', 'Inline'); u.searchParams.set('hide_gdpr_banner', '1'); }
-      else u.searchParams.set('gv', 'true');
-      /* La reunión queda con el mismo origen (UTM) con el que llegó la visita. */
-      try { var q = new URLSearchParams(location.search); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function(k){ var v = q.get(k); if (v) u.searchParams.set(k, v.slice(0, 100)); }); } catch(e){}
-      return u.toString();
-    }
-    $('#agenda-link').href = AGENDA_URL;
-    frame.addEventListener('load', function(){ $('#agenda-load').hidden = true; });
-    function abrir(seccion, extra){
-      if (dlg.open) return;
-      if ($('#pop').open) $('#pop').close();
-      if (!frame.getAttribute('src')) frame.src = url();
-      try { dlg.showModal(); } catch(e){ location.href = AGENDA_URL; return; }
-      var p = { seccion: seccion || '' }; if (extra) { p.plan = extra.plan; p.periodo = extra.periodo; }
-      track('agenda_abierta', p);
-    }
-    document.addEventListener('click', function(e){
-      var a = e.target.closest ? e.target.closest('a[href="#form"]') : null; if (!a) return;
-      e.preventDefault();
-      var plan = a.closest('[data-plan]');
-      abrir(window.cmpSeccion ? window.cmpSeccion(a) : '', plan ? { plan: plan.getAttribute('data-plan'), periodo: periodo } : null);
-    });
-    $('#agenda-x').addEventListener('click', function(){ dlg.close(); });
-    dlg.addEventListener('click', function(e){ if (e.target === dlg) dlg.close(); });
-    dlg.addEventListener('close', function(){ track('agenda_cerrada', { motivo: agendada ? 'con_reunion' : 'sin_reunion' }); });
-    window.addEventListener('message', function(e){
-      if (!calendly || !/(^|\.)calendly\.com$/i.test(host(e.origin))) return;
-      var ev = e.data && e.data.event; if (typeof ev !== 'string') return;
-      if (ev === 'calendly.date_and_time_selected') track('agenda_horario', {}, true);
-      if (ev === 'calendly.event_scheduled' && !agendada) { agendada = true; store.set('lead', '1'); track('reunion_agendada'); }
-    });
-    /* En el cierre, la agenda pasa a ser el botón principal y el formulario queda para quien prefiere que le escriban. */
-    $('#agenda-alt').hidden = false;
-    var enviar = $('#lead button[type="submit"]'); enviar.textContent = 'Que me escriban'; enviar.className = 'btn line';
-    /* Los "Quiero mi comparativo" del blog llegan como /#form: abren la agenda directo. */
-    if (location.hash === '#form') abrir('link');
   })();
 
   /* Botón flotante de WhatsApp: se muestra cuando el botón principal del inicio ya no está en pantalla. */
