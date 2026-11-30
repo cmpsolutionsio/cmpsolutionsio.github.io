@@ -1002,7 +1002,7 @@ Que la licitación lo permita no quiere decir que todos los bancos lo vayan a of
 
 ### Qué es la hipoteca divisible
 
-Es lo que lo hace posible. El desarrollador constituye una sola hipoteca sobre el terreno, a favor del banco, por el total que se va a prestar a los compradores. Cada comprador firma su boleto, que queda inscripto en el Registro de la Propiedad, y recibe un crédito que se desembolsa en dos etapas. Al escriturar, esa hipoteca se divide: la unidad se libera de la deuda del desarrollador y el comprador constituye la suya [[2]](https://cmpsolutions.info/blog/credito-hipotecario-vs-financiacion-desarrollador/#f2). El marco lo crearon el DNU 1017/2024 y su reglamentación de 2025.
+Es lo que lo hace posible. El desarrollador constituye una sola hipoteca sobre el terreno, a favor del banco, por el total que se va a prestar a los compradores. Cada comprador firma su boleto, que queda inscripto en el Registro de la Propiedad, y recibe un crédito que se desembolsa en dos etapas. Al escriturar, esa hipoteca se divide: la unidad se libera de la deuda del desarrollador y el comprador constituye la suya [[2]](https://cmpsolutions.info/blog/credito-hipotecario-vs-financiacion-desarrollador/#f2). El marco lo crearon el DNU 1017/2024 y su reglamentación de 2025. Qué le piden esas normas al desarrollador, paso a paso, está en [hipoteca divisible: qué tiene que hacer la desarrolladora](https://cmpsolutions.info/blog/hipoteca-divisible/).
 
 ## ¿Cómo funciona la financiación del desarrollador?
 
@@ -1233,3 +1233,161 @@ Es una inmobiliaria o empresa que vende las unidades de uno o varios desarrollos
 3. Infobae, "Un banco lanzó créditos para la compra de departamentos desde pozo: cómo son los préstamos y quiénes pueden acceder", 17/11/2026. [infobae.com](https://www.infobae.com/economia/2026/11/17/un-banco-lanzo-creditos-para-la-compra-de-departamentos-desde-pozo-como-son-los-prestamos-y-quienes-pueden-acceder/)
 
 Cómo hicimos esta nota: la escribió el equipo de CMP Solutions a partir de cómo trabajan las inmobiliarias que venden pozo. Los desarrollos y precios del ejemplo son inventados. Si querés sumar algo, escribinos por [WhatsApp](https://wa.me/5491158714730).
+
+---
+
+# Hipoteca divisible: qué tiene que hacer la desarrolladora
+
+URL: https://cmpsolutions.info/blog/hipoteca-divisible/
+
+Para inmobiliarias
+
+## Hipoteca divisible: qué tiene que hacer la desarrolladora para que sus compradores accedan al crédito
+
+La norma existe desde 2024 y en noviembre de 2026 salió la primera línea de crédito que la usa. Qué le pide al emprendimiento, qué banco la ofrece y qué cambia para quien vende pozo.
+
+Por **Equipo CMP Solutions**
+Publicada el 30 de noviembre de 2026
+Datos verificados al 30/11/2026
+9 min de lectura
+
+Respuesta corta
+
+La hipoteca divisible es una hipoteca que la desarrolladora constituye sobre el terreno a favor de un banco y que, al escriturar, se reparte entre las unidades: cada comprador se queda con su parte de la deuda. La creó el DNU 1017/2024. Para que tus compradores accedan, la desarrolladora tiene que afectar el inmueble al régimen, presentar el proyecto de subdivisión, conseguir un banco que lo apruebe y anotar los boletos. Al 30/11/2026, la única línea para pozo publicada es la del Banco Ciudad.
+
+## ¿Qué es la hipoteca divisible?
+
+Es una hipoteca sobre el terreno de un proyecto que, desde el día en que se firma, ya prevé su división. La regla general del Código Civil y Comercial es que la hipoteca no se divide: cada parte del inmueble responde por toda la deuda. El mismo código admite que las partes pacten lo contrario, y el DNU 1017/2024 armó el régimen para hacerlo en proyectos inmobiliarios [[1]](https://cmpsolutions.info/blog/hipoteca-divisible/#f1).
+
+Funciona así. La desarrolladora constituye una sola hipoteca sobre el terreno, a favor del banco. Cada comprador firma su boleto, que queda anotado, y recibe un crédito que se desembolsa en dos etapas. Cuando el edificio se subdivide y cada unidad se escritura, el crédito y la hipoteca se dividen: cada comprador asume el saldo de su unidad y la desarrolladora queda liberada de esa parte [[1]](https://cmpsolutions.info/blog/hipoteca-divisible/#f1) [[2]](https://cmpsolutions.info/blog/hipoteca-divisible/#f2) [[9]](https://cmpsolutions.info/blog/hipoteca-divisible/#f9).
+
+La reglamentación admite también otra variante: una hipoteca común que se divide recién al escriturar las unidades [[2]](https://cmpsolutions.info/blog/hipoteca-divisible/#f2). Si tu cliente es comprador y quiere entender el crédito desde su lado, mandale [crédito hipotecario o financiación del desarrollador](https://cmpsolutions.info/blog/credito-hipotecario-vs-financiacion-desarrollador/).
+
+## ¿Qué normas la regulan?
+
+Normas vigentes al 30/11/2026, con su fecha de publicación en el Boletín Oficial.
+
+| Norma | Qué hace | Publicada |
+| --- | --- | --- |
+| DNU 1017/2024 [[1]](https://cmpsolutions.info/blog/hipoteca-divisible/#f1) | Crea la hipoteca divisible para proyectos inmobiliarios y la anotación de boletos de unidades que todavía no existen. Además, hace optativo el seguro del artículo 2071 del Código Civil y Comercial. | 13/11/2024 |
+| Resolución General 1043/2024 de la CNV [[6]](https://cmpsolutions.info/blog/hipoteca-divisible/#f6) | Dice qué entidades privadas pueden anotar boletos: entidades financieras, mercados, cámaras compensadoras, agentes de registro y pago y depositarios. En febrero de 2026 se sumaron algunas bolsas de comercio. | 03/01/2025 |
+| Resolución Conjunta 2/2025, ministerios de Justicia y de Economía [[2]](https://cmpsolutions.info/blog/hipoteca-divisible/#f2) | Reglamenta el DNU: qué tiene que tener la escritura de la hipoteca, cómo se afecta el inmueble y cómo se anotan los boletos. | 16/07/2025 |
+| Disposiciones 10, 11 y 14/2025 del Registro de la Propiedad Inmueble de la Capital Federal [[3]](https://cmpsolutions.info/blog/hipoteca-divisible/#f3) [[4]](https://cmpsolutions.info/blog/hipoteca-divisible/#f4) [[5]](https://cmpsolutions.info/blog/hipoteca-divisible/#f5) | Cómo se inscriben en la Ciudad de Buenos Aires la afectación del inmueble, los boletos y la hipoteca divisible. | 21/07, 29/07 y 03/09/2025 |
+| Comunicación B 13258 del BCRA [[7]](https://cmpsolutions.info/blog/hipoteca-divisible/#f7) | Licitación de fondos del FGS de la Anses que, por primera vez, se pueden prestar con boleto o con hipoteca divisible pendiente de división. | 13/11/2026 |
+
+## ¿Qué cambió en noviembre de 2026?
+
+Hasta este mes, el régimen existía pero ningún banco lo había usado [[9]](https://cmpsolutions.info/blog/hipoteca-divisible/#f9). Dos cosas lo pusieron en marcha.
+
+**La primera línea para comprar en pozo.** El Banco Ciudad firmó con una desarrolladora el primer convenio de financiamiento con hipoteca divisible del país, para un edificio en Núñez, y lanzó su línea de créditos para departamentos de pozo en la Ciudad de Buenos Aires [[9]](https://cmpsolutions.info/blog/hipoteca-divisible/#f9). Según La Nación, ese terreno había sido afectado al régimen del DNU en agosto de 2025: pasaron unos 15 meses entre la afectación y el lanzamiento de la línea.
+
+**Fondos públicos que se pueden usar para pozo.** El 13/11/2026, el BCRA convocó una licitación de $200.000 millones del Fondo de Garantía de Sustentabilidad. Entre los destinos admitidos están los créditos con boleto y compromiso de constituir hipoteca, y los que tienen hipoteca divisible pendiente de división. Con esos fondos, los bancos no pueden cobrar más de UVA más 7,5% nominal anual, cada crédito no puede pasar las 150.000 UVA y el plazo no puede ser menor a 15 años [[7]](https://cmpsolutions.info/blog/hipoteca-divisible/#f7). La licitación se hizo el 17/11/2026 y se adjudicó a siete bancos [[10]](https://cmpsolutions.info/blog/hipoteca-divisible/#f10).
+
+Que la licitación lo permita no obliga a ningún banco a prestar para pozo. Cada uno decide si lo hace y con qué proyectos.
+
+## ¿Qué tiene que hacer la desarrolladora, paso a paso?
+
+Esto es lo que piden el DNU, su reglamentación y, en la Ciudad de Buenos Aires, el Registro de la Propiedad. El orden puede variar según el banco y el escribano.
+
+1. **Tener el inmueble libre de gravámenes.** O que el banco reconozca los que existan. También hacen falta los certificados del Registro y de Catastro que muestren que ni el inmueble ni su dueño tienen medidas cautelares, y un informe de deuda de impuestos y tasas [[1]](https://cmpsolutions.info/blog/hipoteca-divisible/#f1) [[2]](https://cmpsolutions.info/blog/hipoteca-divisible/#f2).
+2. **Presentar el proyecto de subdivisión.** Plano de obra o proyecto urbanístico con el expediente abierto ante la autoridad, firmado por un profesional habilitado, con el número, las características y el destino de cada unidad futura. Además, plano de mensura y constancia del estado de ocupación del inmueble [[2]](https://cmpsolutions.info/blog/hipoteca-divisible/#f2).
+3. **Afectar el inmueble al régimen del DNU.** Por escritura o acta notarial inscripta en el Registro de la Propiedad, con el compromiso irrevocable de afectarlo después a propiedad horizontal y los datos de quién va a anotar los boletos. Es obligatorio aunque los boletos se anoten en una entidad privada. La afectación vence a los 10 años si no se renueva [[2]](https://cmpsolutions.info/blog/hipoteca-divisible/#f2) [[3]](https://cmpsolutions.info/blog/hipoteca-divisible/#f3).
+4. **Conseguir un banco que apruebe el proyecto.** El Banco Ciudad presta solo para proyectos que analizó y aprobó [[8]](https://cmpsolutions.info/blog/hipoteca-divisible/#f8). En el primer caso, según La Nación, la desarrolladora firmó un convenio con el banco, ofreció garantías propias y sometió el proyecto al análisis del banco [[9]](https://cmpsolutions.info/blog/hipoteca-divisible/#f9).
+5. **Firmar la hipoteca divisible.** La escritura tiene que describir el proyecto de subdivisión y decir que las partes están de acuerdo en dividir el crédito y la hipoteca cuando se escrituren las unidades [[1]](https://cmpsolutions.info/blog/hipoteca-divisible/#f1). En la Ciudad, cada unidad se identifica por su número proyectado y su piso, no por su nombre comercial [[5]](https://cmpsolutions.info/blog/hipoteca-divisible/#f5).
+6. **Anotar los boletos de los compradores.** En el Registro de la Propiedad o en una entidad habilitada según las normas de la CNV, a elección de la desarrolladora [[2]](https://cmpsolutions.info/blog/hipoteca-divisible/#f2). En la Ciudad, el Registro anota el boleto si tiene fecha cierta, si surge que el comprador pagó al menos el 25% del precio y si todavía no se entregó la posesión [[4]](https://cmpsolutions.info/blog/hipoteca-divisible/#f4). La anotación vence a los 5 años si no se renueva [[2]](https://cmpsolutions.info/blog/hipoteca-divisible/#f2).
+7. **Al terminar la obra, subdividir y escriturar.** En cada escritura consta el saldo de deuda de esa unidad, el comprador lo asume como deudor hipotecario y la desarrolladora queda liberada de esa parte. Si el comprador ya canceló, la unidad sale libre [[2]](https://cmpsolutions.info/blog/hipoteca-divisible/#f2).
+
+Si comercializás y no sos la desarrolladora, estos pasos no dependen de vos. Lo que sí podés hacer es preguntarle a cada desarrolladora de tu cartera si piensa afectar sus proyectos al régimen y con qué banco está hablando.
+
+## ¿Qué banco da crédito con hipoteca divisible?
+
+Lo que publica cada banco al 30/11/2026. Las condiciones cambian: confirmalas antes de ofrecerlas.
+
+| Banco | Qué ofrece para pozo |
+| --- | --- |
+| Banco Ciudad | Línea para comprar departamentos de pozo en proyectos de la Ciudad de Buenos Aires aprobados por el banco. Hasta el 75% del valor, con tope de $200 millones y hasta 25 años, en UVA. Su página lista un solo proyecto alcanzado [[8]](https://cmpsolutions.info/blog/hipoteca-divisible/#f8). |
+| Banco Nación | Su página de créditos hipotecarios no menciona la compra en pozo ni la hipoteca divisible. Ofrece adquisición o cambio de vivienda, con un solo desembolso y garantía hipotecaria en primer grado; construcción sobre terreno propio; y ampliación, refacción o terminación [[11]](https://cmpsolutions.info/blog/hipoteca-divisible/#f11). |
+| Bancos con fondos de la licitación del FGS | Pueden prestar con boleto o con hipoteca divisible, a una tasa máxima de UVA más 7,5% [[7]](https://cmpsolutions.info/blog/hipoteca-divisible/#f7). La Nación informó que se adjudicó a siete bancos, sin detallar cuáles [[10]](https://cmpsolutions.info/blog/hipoteca-divisible/#f10). Preguntá en cada uno. |
+
+La página del Banco Ciudad no muestra la tasa. Según La Nación, es UVA más 9,5% nominal anual fija [[9]](https://cmpsolutions.info/blog/hipoteca-divisible/#f9). El mismo artículo, escrito por un exsecretario de Vivienda que asesoró a la desarrolladora del primer proyecto, sostiene que, para que esto se generalice, faltan entre otras cosas una norma del BCRA sobre cómo clasificar estas garantías y que el Banco Nación ofrezca el producto.
+
+## ¿Cómo cambia la venta en pozo?
+
+Cambia el plan de pagos. En la línea del Banco Ciudad, el comprador pone primero el 25% del precio. Durante la obra, el banco desembolsa hasta el 30% del valor en tramos, contra avance certificado, y el comprador paga solo intereses. El resto lo desembolsa al terminar la obra, y ahí el comprador empieza a devolver capital [[8]](https://cmpsolutions.info/blog/hipoteca-divisible/#f8) [[9]](https://cmpsolutions.info/blog/hipoteca-divisible/#f9).
+
+Ejemplo con una unidad ficticia de Tilo Norte a $150 millones, con las condiciones publicadas por el Banco Ciudad. Supone que durante la obra se desembolsa el máximo. No incluye intereses, gastos ni ajuste por UVA.
+
+| Cuándo | Quién pone la plata | Monto |
+| --- | --- | --- |
+| Primero | El comprador (25%) | $37,5 millones |
+| Durante la obra | El banco, en tramos (30%) | $45 millones |
+| Al terminar la obra | El banco (el 45% restante) | $67,5 millones |
+| Total financiado | El banco (75%, debajo del tope) | $112,5 millones |
+
+Para quien vende, eso trae cuatro cambios:
+
+- **Otro comprador.** Según el artículo de La Nación, hasta ahora comprar en pozo era para quien tenía el ahorro para pagar las cuotas de obra [[9]](https://cmpsolutions.info/blog/hipoteca-divisible/#f9). Con crédito puede entrar quien tiene el 25% y un ingreso que califique.
+- **Precalificá antes de prometer.** En el Banco Ciudad, la cuota no puede pasar el 22% del ingreso neto. En relación de dependencia piden un año de antigüedad y cobrar el sueldo en el banco o pasarlo; autónomos y monotributistas, un año de inscripción en ARCA. Además, hay que vivir o trabajar en la zona de influencia del banco [[8]](https://cmpsolutions.info/blog/hipoteca-divisible/#f8).
+- **El trámite arranca en la desarrolladora.** El Banco Ciudad pide que el interesado se comunique con el desarrollador, que después lo deriva al banco [[8]](https://cmpsolutions.info/blog/hipoteca-divisible/#f8). Si comercializás, acordá con la desarrolladora cómo le pasás cada cliente.
+- **No digas "apto crédito" si no lo es.** Un proyecto entra solo si el banco lo aprobó. Al 30/11/2026, el Banco Ciudad lista uno. Y mostrale al cliente los dos caminos, cuotas del desarrollador o crédito, con los mismos números: cómo comparar planes con la misma vara está en [cómo vender departamentos en pozo](https://cmpsolutions.info/blog/como-vender-departamentos-en-pozo/#comparar).
+
+## ¿Qué preguntarle al banco?
+
+- ¿Prestan para pozo con hipoteca divisible, con boleto y compromiso de hipoteca, o con las dos?
+- ¿En qué jurisdicciones? ¿Prestan fuera de la Ciudad de Buenos Aires?
+- ¿Qué piden para aprobar un proyecto: antecedentes de la desarrolladora, garantías propias, avance de obra, documentación?
+- ¿Hay que firmar un convenio? ¿Qué obligaciones tiene la desarrolladora durante la obra?
+- ¿Cuánto financian y cuánto desembolsan durante la obra? ¿Contra qué certificación de avance?
+- ¿Qué pasa con el crédito si la obra se atrasa o la subdivisión tarda?
+- ¿Prestan con fondos de la licitación del FGS, con tope de UVA más 7,5%, o con fondos propios?
+- ¿Cuánto tarda la aprobación del proyecto y la de cada comprador?
+
+**Y al escribano:** ¿el Registro de la Propiedad de tu jurisdicción ya inscribe la afectación al régimen del DNU 1017/2024 y anota boletos? El DNU invita a las provincias a implementarlo [[1]](https://cmpsolutions.info/blog/hipoteca-divisible/#f1), y en la Ciudad de Buenos Aires ya está reglamentado [[3]](https://cmpsolutions.info/blog/hipoteca-divisible/#f3) [[4]](https://cmpsolutions.info/blog/hipoteca-divisible/#f4) [[5]](https://cmpsolutions.info/blog/hipoteca-divisible/#f5).
+
+Cómo lo resolvemos en CMP
+
+Cuando un desarrollo de tu cartera entra en una línea de crédito, cambia el plan de pagos que le mostrás al cliente. Con [Una Sola Lista](https://cmpsolutions.info/listas-de-precios-de-pozo/) tenés las listas de todas tus desarrolladoras en una sola base, al día y en el mismo formato: precio, anticipo y cuotas de cada unidad, que es lo que necesitás para comparar el plan del desarrollador con el crédito. Con el [CRM](https://cmpsolutions.info/crm-inmobiliario/), cada broker ve a quién llamar hoy y le escribe desde su WhatsApp, con plantillas: sirve para retomar a los clientes que no podían pagar las cuotas de obra.
+
+## Preguntas frecuentes
+
+¿Qué es la hipoteca divisible?*+*
+
+Es una hipoteca que la desarrolladora constituye sobre el terreno de un proyecto, a favor de un banco, pactando desde el principio que se va a dividir. Cuando el edificio se subdivide y cada unidad se escritura, la deuda y la garantía se reparten: cada comprador asume el saldo de su unidad y la desarrolladora queda liberada de esa parte.
+
+¿Qué norma regula la hipoteca divisible?*+*
+
+El DNU 1017/2024, publicado en el Boletín Oficial el 13/11/2024, y su reglamentación, la Resolución Conjunta 2/2025 de los ministerios de Justicia y de Economía, publicada el 16/07/2025. En la Ciudad de Buenos Aires, el Registro de la Propiedad fijó cómo se inscribe con las Disposiciones 10, 11 y 14 de 2025.
+
+¿El Banco Nación da créditos con hipoteca divisible?*+*
+
+Al 30/11/2026, no. Su página de créditos hipotecarios ofrece adquisición o cambio de vivienda (con un solo desembolso y garantía hipotecaria en primer grado), construcción sobre terreno propio y ampliación, y no menciona la compra en pozo ni la hipoteca divisible. Puede servir para pagar el saldo cuando la unidad ya se puede escriturar.
+
+¿Qué tiene que hacer la desarrolladora para que sus compradores accedan al crédito?*+*
+
+Tener el inmueble libre de gravámenes, presentar el proyecto de subdivisión ante la autoridad, afectar el inmueble al régimen del DNU 1017/2024 en el Registro de la Propiedad, conseguir un banco que apruebe el proyecto, firmar la hipoteca divisible y anotar los boletos de sus compradores. Al terminar la obra, escritura cada unidad con su parte de la deuda.
+
+¿Cuánto tiene que pagar el comprador antes de recibir el crédito?*+*
+
+En la línea del Banco Ciudad, el 25% del precio: el banco financia hasta el 75%. Además, en la Ciudad de Buenos Aires el Registro de la Propiedad anota el boleto solo si surge que el comprador pagó al menos el 25% del precio.
+
+¿La hipoteca divisible sirve en cualquier provincia?*+*
+
+El DNU 1017/2024 es nacional, pero la afectación del inmueble se inscribe en el Registro de la Propiedad de cada jurisdicción y cada banco decide dónde presta. Al 30/11/2026, la única línea para pozo que encontramos, la del Banco Ciudad, es para proyectos en la Ciudad de Buenos Aires. Antes de ofrecerla, consultá con un escribano qué acepta el registro de tu provincia.
+
+**Aviso:** esta nota es informativa. Resume normas y fuentes públicas al 30/11/2026 y no reemplaza el consejo de un escribano, abogado o asesor financiero sobre tu caso. Las condiciones de los bancos cambian seguido: confirmalas con cada uno antes de ofrecerlas.
+
+## Fuentes
+
+1. Poder Ejecutivo Nacional, Decreto de Necesidad y Urgencia 1017/2024, "Hipotecas. Disposiciones", Boletín Oficial, 13/11/2024. [argentina.gob.ar](https://www.argentina.gob.ar/normativa/nacional/decreto-1017-2024-406267/texto)
+2. Ministerios de Justicia y de Economía, Resolución Conjunta 2/2025 (RESFC-2025-2-APN-MEC), Boletín Oficial, 16/07/2025. [boletinoficial.gob.ar](https://www.boletinoficial.gob.ar/detalleAviso/primera/328433/20250716)
+3. Registro de la Propiedad Inmueble de la Capital Federal, Disposición Técnico Registral 10/2025, Boletín Oficial, 21/07/2025. [dnrpi.jus.gob.ar](https://www.dnrpi.jus.gob.ar/normativa/BO_DTR_10-2025.pdf)
+4. Registro de la Propiedad Inmueble de la Capital Federal, Disposición Técnico Registral 11/2025, Boletín Oficial, 29/07/2025. [dnrpi.jus.gob.ar](https://www.dnrpi.jus.gob.ar/normativa/BO_DTR_11-2025.pdf)
+5. Registro de la Propiedad Inmueble de la Capital Federal, Disposición Técnico Registral 14/2025, Boletín Oficial, 03/09/2025. [dnrpi.jus.gob.ar](https://www.dnrpi.jus.gob.ar/normativa/BO_DTR_14-2025.pdf)
+6. Comisión Nacional de Valores, Resolución General 1043/2024, Boletín Oficial, 03/01/2025, ampliada por las Resoluciones Generales 1109/2026 y 1114/2026 (20/02/2026 y 27/02/2026). [argentina.gob.ar](https://www.argentina.gob.ar/normativa/nacional/norma-408122/texto) · [boletinoficial.gob.ar](https://www.boletinoficial.gob.ar/detalleAviso/primera/338874/20260227)
+7. Banco Central de la República Argentina, Comunicación "B" 13258, "Llamado a licitación de depósitos a plazo fijo UVA del Fondo de Garantía de Sustentabilidad con destino a créditos para la vivienda", 13/11/2026. [bcra.gob.ar](https://www.bcra.gob.ar/archivos/Pdfs/comytexord/B13258.pdf)
+8. Banco Ciudad, "Créditos hipotecarios para departamentos de pozo", consultado el 30/11/2026. [bancociudad.com.ar](https://www.bancociudad.com.ar/institucional/micrositio/DepartamentoPozo)
+9. Iván Kerr, "El Banco Ciudad lanzó créditos para la compra de departamentos en pozo: la hipoteca divisible pasó la primera prueba, ahora falta que la usen todos", La Nación, 17/11/2026. El autor aclara que asesoró al desarrollador del primer proyecto financiado. [lanacion.com.ar](https://www.lanacion.com.ar/propiedades/casas-y-departamentos/el-banco-ciudad-lanzo-creditos-para-la-compra-en-pozo-la-hipoteca-divisible-paso-la-primera-prueba-nid17112026/)
+10. Candela Contreras, "Créditos hipotecarios: el FGS adjudicó $200.000 millones a siete bancos y habilitó el financiamiento de viviendas en pozo", La Nación, 17/11/2026. [lanacion.com.ar](https://www.lanacion.com.ar/propiedades/casas-y-departamentos/creditos-hipotecarios-el-fgs-adjudico-200000-millones-a-siete-bancos-y-habilito-el-financiamiento-de-nid17112026/)
+11. Banco de la Nación Argentina, "Créditos Hipotecarios +Hogares", consultado el 30/11/2026. [bna.com.ar](https://www.bna.com.ar/Personas/CreditosHipotecarios)
+
+Cómo hicimos esta nota: la escribió el equipo de CMP Solutions, que arma listas de precios comparables y CRM para inmobiliarias que venden pozo. Leímos el texto de cada norma en el Boletín Oficial, en argentina.gob.ar y en el Registro de la Propiedad, la comunicación del BCRA y las páginas de los bancos el 30/11/2026. Los datos de la primera operación salen de La Nación, con su fecha. Si ves un error o un dato viejo, escribinos por [WhatsApp](https://wa.me/5491158714730).
