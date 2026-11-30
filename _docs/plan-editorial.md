@@ -21,7 +21,7 @@ El cliente de CMP es quien **vende** pozo: inmobiliarias, comercializadoras y de
 6. **Tono:** voseo, frases cortas, sin tono de venta. Primero se responde la pregunta y después se explica.
 7. **Formato para buscadores de IA:** "Respuesta corta" arriba, títulos en forma de pregunta, una idea por párrafo, tablas para comparar y preguntas frecuentes al final.
 8. **Aviso legal** en notas de normas, créditos o inversión: es informativa y no reemplaza a un escribano, abogado o asesor.
-9. **Cada nota nueva** se suma a `blog/index.html` (en la sección que le toca), `sitemap.xml` y `llms.txt`, y a "Seguí leyendo" de su nota pilar.
+9. **Cada nota nueva** se suma a `blog/index.html` (en la sección que le toca), `sitemap.xml` y `llms.txt`, y a "Seguí leyendo" de su nota pilar. Después se vuelve a generar `llms-full.txt` (ver el README).
 
 ## Calendario
 
