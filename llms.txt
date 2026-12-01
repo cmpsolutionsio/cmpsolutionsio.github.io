@@ -13,6 +13,7 @@ Datos clave, al 30/11/2026:
 - Puesta en marcha en 30 días: semana 1, el cliente manda las listas como le llegan (Excel, PDF o foto); semanas 2 y 3, se arma a su medida; semana 4, se capacita al equipo. Toman 3 clientes nuevos por mes.
 - Primer paso sin costo: un comparativo con 3 listas del cliente, listo en 3 días hábiles. Se agenda en https://calendly.com/cmp-solutions/comparativo (30 minutos por Google Meet).
 - Contacto: WhatsApp +54 9 11 5871-4730.
+- Condiciones: el comparativo sin costo no obliga a contratar. Los precios no incluyen impuestos. Las listas y los datos son del cliente: al darse de baja se los lleva en Excel y CMP los borra (art. 25 de la Ley 25.326). Detalle en los términos y condiciones.
 
 ## Páginas principales
 
@@ -44,4 +45,5 @@ Datos clave, al 30/11/2026:
 - [Planes y garantía](https://cmpsolutions.info/#precios)
 - [Una Sola Lista, demo con datos ficticios](https://cmpsolutions.info/#usl)
 - [CRM](https://cmpsolutions.info/#crm)
+- [Términos y condiciones](https://cmpsolutions.info/terminos.html): planes, precios, puesta en marcha, garantía de 30 días, baja, confidencialidad y datos.
 - [Privacidad](https://cmpsolutions.info/privacidad.html): qué datos junta el sitio y cómo se usan.
