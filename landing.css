@@ -173,3 +173,5 @@ td small{display:block;font-size:13.5px;color:var(--muted)}
 /* Títulos y cifras en Schibsted Grotesk (los font: de arriba usan el texto) */
 .phone-top b,.hc-top b,.hc-count,.steps .num,.plan .price b,.vs-card b{font-family:var(--font-titulos)}
 .plan .price b span{font-family:var(--font)}
+/* Sin el cuadro de "Respuesta corta", el primer título del cuerpo arranca arriba */
+.body > section:first-child > h2:first-child{margin-top:0}
