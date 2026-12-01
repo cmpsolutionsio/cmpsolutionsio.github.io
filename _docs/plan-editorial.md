@@ -41,7 +41,7 @@ El cliente de CMP es quien **vende** pozo: inmobiliarias, comercializadoras y de
 | 12 | 01/02/2027 | Qué medir en un equipo de brokers de pozo | Vendedores | D | métricas equipo comercial inmobiliario | Pendiente |
 | 13 | 08/02/2027 | Qué revisar en el contrato antes de comprar en pozo | Para mandar al cliente | A | contrato compra en pozo | Pendiente |
 | 14 | 15/02/2027 | Cómo presentar un desarrollo en pozo: brochure, tabla y visita | Vendedores | D | cómo presentar un emprendimiento en pozo | Pendiente |
-| 15 | 22/02/2027 | CRM para inmobiliarias que venden pozo: qué tiene que tener | Vendedores | D | CRM inmobiliario pozo | Pendiente (se nombran competidores; base: `/alternativa-a-tokko-broker/`) |
+| 15 | 30/11/2026 (adelantada) | [Mejor CRM para inmobiliarias en Argentina: cinco opciones comparadas para vender pozo](../blog/mejor-crm-para-inmobiliarias-argentina/index.html) | Vendedores | D / E | mejor crm para inmobiliarias, crm inmobiliario argentina | Escrita el 30/11/2026, para aprobar. Compara Tokko Broker, KiteProp, Adinco, Xintel y 2clics con datos de su web; revisar precios una vez por mes |
 
 **Banco de ideas para mandar al cliente** (entran si una noticia las vuelve urgentes): Fideicomiso al costo o precio cerrado; Créditos hipotecarios UVA: tasas y requisitos del mes; Cuotas en pesos con CAC o en dólares.
 
@@ -49,13 +49,14 @@ El cliente de CMP es quien **vende** pozo: inmobiliarias, comercializadoras y de
 
 - **#8 Cómo es comercializar pozo** y **#11 Cartera de desarrolladoras:** sirven mucho más con experiencia propia (sin nombrar clientes): cómo se negocia la comisión, cómo llegan las listas, qué pide la desarrolladora. Necesitan una charla de 20 minutos con Pedro o Juan.
 - **#12 Qué medir en un equipo de brokers:** conviene validar con Pedro qué miran hoy los dueños de inmobiliaria.
-- **#15 CRM:** compara con otros CRM. Pedro decidió el 29/11/2026 que se nombran competidores, solo con hechos de su web o su centro de ayuda, con fuente y fecha y sin opiniones (ver `/alternativa-a-tokko-broker/`).
+- **#15 CRM:** escrita el 30/11/2026, adelantada a pedido de Pedro para aparecer cuando se busca cualquier CRM inmobiliario, no solo Tokko Broker. Sigue la decisión del 29/11/2026: se nombran competidores, solo con hechos de su web o su centro de ayuda, con fuente y fecha y sin opiniones. Entraron Tokko Broker (datos de `/alternativa-a-tokko-broker/`), KiteProp, Adinco, Xintel y 2clics. Pulppo quedó afuera: su web es de una red de brokers de México y no ofrece un CRM para inmobiliarias de Argentina. La compara; la página del producto sigue siendo `/crm-inmobiliario/`.
 - **Firma de autor:** hoy las notas las firma "Equipo CMP Solutions". Para Google, en temas de plata y vivienda, una persona con nombre, foto y trayectoria suma confianza. Si Pedro o Juan firman, se arma una página de autor.
 
 ## Revisión mensual
 
 - Notas 3 y 4: tasas y líneas de crédito (cambian con cada licitación del FGS).
 - Nota 4 (hipoteca divisible), además: qué bancos ofrecen crédito para pozo con boleto o hipoteca divisible (al 30/11/2026, solo el Banco Ciudad; el Banco Nación no lo menciona en su página), la lista de "Proyectos alcanzados" del Banco Ciudad, su tasa (la página no la muestra; sale de La Nación), las condiciones de cada licitación del FGS (Comunicación "B" del BCRA) y si salen normas nuevas: la norma del BCRA para originar estos créditos, cambios de la CNV o reglamentaciones de los registros de provincia.
+- Nota 15: precios y funciones de cada CRM (junto con `/alternativa-a-tokko-broker/`, que comparte los datos de Tokko Broker).
 - Nota 10: índice CAC del mes (CAMARCO lo publica alrededor del día 20).
 - Al cambiar un dato: actualizar el texto, la fecha "Datos verificados al", `dateModified` del JSON-LD y `lastmod` del sitemap.
 
