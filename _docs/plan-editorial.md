@@ -30,7 +30,7 @@ El cliente de CMP es quien **vende** pozo: inmobiliarias, comercializadoras y de
 | 1 | 23/11/2026 | Cómo vender departamentos en pozo | Vendedores | D (pilar) | cómo vender departamentos en pozo | Escrita, tono aprobado |
 | 2 | 23/11/2026 | Comprar en pozo: los riesgos reales y cómo cuidarte | Para mandar al cliente | A (pilar) | comprar en pozo riesgos | Escrita, tono aprobado |
 | 3 | 23/11/2026 | Crédito hipotecario o financiación del desarrollador | Para mandar al cliente | B (pilar) | crédito hipotecario para comprar en pozo | Escrita, tono aprobado |
-| 4 | 30/11/2026 | Hipoteca divisible: qué tiene que hacer la desarrolladora para que sus compradores accedan al crédito | Vendedores | B | hipoteca divisible | Pendiente |
+| 4 | 30/11/2026 | Hipoteca divisible: qué tiene que hacer la desarrolladora para que sus compradores accedan al crédito | Vendedores | B | hipoteca divisible | Escrita el 30/11/2026 (`/blog/hipoteca-divisible/`), para aprobar |
 | 5 | 07/12/2026 | Cómo comparar planes de pago de distintas desarrolladoras | Vendedores | D | cómo comparar planes de pago en pozo | Pendiente |
 | 6 | 14/12/2026 | El costo de cotizar con una lista vieja | Vendedores | D | listas de precios desarrolladoras | Pendiente |
 | 7 | 21/12/2026 | Pozo o usado: qué conviene en 2026, con números | Para mandar al cliente | C (pilar) | pozo o usado | Pendiente |
@@ -55,6 +55,7 @@ El cliente de CMP es quien **vende** pozo: inmobiliarias, comercializadoras y de
 ## Revisión mensual
 
 - Notas 3 y 4: tasas y líneas de crédito (cambian con cada licitación del FGS).
+- Nota 4 (hipoteca divisible), además: qué bancos ofrecen crédito para pozo con boleto o hipoteca divisible (al 30/11/2026, solo el Banco Ciudad; el Banco Nación no lo menciona en su página), la lista de "Proyectos alcanzados" del Banco Ciudad, su tasa (la página no la muestra; sale de La Nación), las condiciones de cada licitación del FGS (Comunicación "B" del BCRA) y si salen normas nuevas: la norma del BCRA para originar estos créditos, cambios de la CNV o reglamentaciones de los registros de provincia.
 - Nota 15: precios y funciones de cada CRM (junto con `/alternativa-a-tokko-broker/`, que comparte los datos de Tokko Broker).
 - Nota 10: índice CAC del mes (CAMARCO lo publica alrededor del día 20).
 - Al cambiar un dato: actualizar el texto, la fecha "Datos verificados al", `dateModified` del JSON-LD y `lastmod` del sitemap.
