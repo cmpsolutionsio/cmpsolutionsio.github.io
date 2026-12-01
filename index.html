@@ -62,23 +62,23 @@
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..900&display=swap" rel="stylesheet">
+<link rel="preload" href="/fuentes/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fuentes/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fuentes/fuentes.css">
 <!-- Analítica: Google Analytics 4. El ID y lo que se mide en todas las páginas están en analitica.js; plan de medición en _docs/plan-de-medicion.md -->
 <script src="analitica.js" defer></script>
 <script src="agenda.js" defer></script>
 <style>
-/* Idea: obra de noche. Tinta azul profunda, cobalto de plano y amarillo de obra como señal. Todo en Outfit. */
+/* Idea: obra de noche. Tinta azul profunda, cobalto de plano y amarillo de obra como señal. Schibsted Grotesk en títulos y cifras, Instrument Sans en texto. */
 :root{
   color-scheme: light;
   --ink:#0B1020; --ink2:#141B33; --line-d:#27304F; --muted-d:#B4BBD0;
   --paper:#F5F4EF; --card:#FFFFFF; --line:#DCDAD0; --muted:#4A5266;
   --blue:#2B50FF; --blue-soft:#E9EDFF; --blue-l:#93A7FF; --yellow:#FFC42E;
   --ok-bg:#DDF3E4; --ok:#14532D; --warn-bg:#FFEFC2; --warn:#6B4A00; --bad-bg:#FBD9D5; --bad:#8C1C13;
-  --display:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --body:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --mono:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --display:'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --body:'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono:'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --wrap:1180px;
 }
 *{box-sizing:border-box}
@@ -97,8 +97,8 @@ section{scroll-margin-top:76px}
 .dark{background:var(--ink);color:#F5F4EF}
 .white{background:var(--card)}
 .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
-.eyebrow::before{content:"";width:28px;height:2px;background:var(--blue)}
-.dark .eyebrow{color:var(--muted-d)}.dark .eyebrow::before{background:var(--yellow)}
+.eyebrow::before{content:none}
+.dark .eyebrow{color:var(--muted-d)}
 .lead{font-size:19px;color:var(--muted);max-width:34em}
 .dark .lead{color:var(--muted-d)}
 .head{display:flex;flex-direction:column;gap:16px;margin-bottom:48px}
@@ -135,7 +135,7 @@ section{scroll-margin-top:76px}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.09) translate(-1%,-1.5%)}}
 .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:56px;align-items:center}
 .hero-copy{display:flex;flex-direction:column;gap:26px}
-.hero .eyebrow{color:#D5DAEA}.hero .eyebrow::before{background:var(--yellow)}
+.hero .eyebrow{color:#D5DAEA}
 h1{font-weight:900;font-size:clamp(40px,6.2vw,78px);line-height:.96;letter-spacing:-.035em}
 h1 .w{display:inline-block}
 h1 mark{background:none;color:var(--yellow);position:relative;white-space:nowrap}
@@ -201,7 +201,7 @@ h1 mark{background:none;color:var(--yellow);position:relative;white-space:nowrap
 .tab[aria-selected="true"]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
 .ctrl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:28px;align-items:end}
 .ctrl label{font-size:14px;color:var(--muted-d);display:block}
-.ctrl output{display:block;font-family:var(--mono);font-size:26px;font-variant-numeric:tabular-nums;margin:4px 0}
+.ctrl output{display:block;font-family:var(--display);font-size:26px;font-variant-numeric:tabular-nums;margin:4px 0}
 .ctrl input[type=range]{width:100%;height:44px;accent-color:var(--yellow);cursor:pointer}
 .res small{font-size:14px;color:var(--muted-d);display:block}
 .res b{font:900 40px/1.1 var(--display);letter-spacing:-.02em;color:var(--yellow);display:inline-block}
@@ -307,7 +307,7 @@ h1 mark{background:none;color:var(--yellow);position:relative;white-space:nowrap
 .plan.top::before{content:"Recomendado";position:absolute;top:-13px;left:24px;background:var(--yellow);color:var(--ink);font:600 13px var(--body);padding:3px 10px;border-radius:5px}
 @media (min-width:980px){.plan.top{margin:-16px 0;padding:44px 28px}}
 .guar{display:flex;align-items:center;gap:28px;margin-bottom:20px;padding:30px 32px;border-radius:18px;background:var(--warn-bg);border:2px solid var(--yellow);scroll-margin-top:96px}
-.guar .eyebrow{color:var(--warn)}.guar .eyebrow::before{background:var(--ink)}
+.guar .eyebrow{color:var(--warn)}
 .guar h3{font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.02em;margin:6px 0 8px}
 .guar p:last-child{font-size:17px;color:#3A3F4E;max-width:44em}
 .seal{flex:none;width:112px;height:112px;border-radius:50%;background:var(--ink);color:var(--yellow);display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 46px/1 var(--display);box-shadow:0 0 0 6px var(--yellow)}

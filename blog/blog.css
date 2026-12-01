@@ -1,11 +1,12 @@
-/* Blog de CMP Solutions. Mismos tokens que index.html: tinta azul, cobalto y amarillo de obra, todo en Outfit. */
+/* Blog de CMP Solutions. Mismos tokens que index.html: tinta azul, cobalto y amarillo de obra, Schibsted Grotesk en títulos y cifras, Instrument Sans en texto. */
 :root{
   color-scheme: light;
   --ink:#0B1020; --ink2:#141B33; --line-d:#27304F; --muted-d:#B4BBD0;
   --paper:#F5F4EF; --card:#FFFFFF; --line:#DCDAD0; --muted:#4A5266;
   --blue:#2B50FF; --blue-soft:#E9EDFF; --blue-l:#93A7FF; --yellow:#FFC42E;
   --ok-bg:#DDF3E4; --ok:#14532D; --warn-bg:#FFEFC2; --warn:#6B4A00; --bad-bg:#FBD9D5; --bad:#8C1C13;
-  --font:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font:'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-titulos:'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --wrap:1180px; --read:720px;
 }
 *{box-sizing:border-box}
@@ -21,7 +22,7 @@ a{color:var(--blue);text-underline-offset:3px}
 .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--yellow);color:var(--ink);padding:10px 16px;border-radius:8px;font-weight:600}
 .skip:focus{top:12px}
 .eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px;margin:0}
-.eyebrow::before{content:"";width:28px;height:2px;background:var(--blue)}
+.eyebrow::before{content:none}
 
 /* Botones (iguales a la home) */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:10px;border:0;background:var(--yellow);color:var(--ink);font:600 17px var(--font);text-decoration:none;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease}
@@ -42,7 +43,7 @@ a{color:var(--blue);text-underline-offset:3px}
 
 /* Cabecera oscura (índice y notas) */
 .top{background:var(--ink);color:#fff;padding:56px 0 64px}
-.top .eyebrow{color:#D5DAEA}.top .eyebrow::before{background:var(--yellow)}
+.top .eyebrow{color:#D5DAEA}
 .crumbs{font-size:14px;color:var(--muted-d);margin-bottom:28px}
 .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .crumbs li+li::before{content:"/";margin-right:6px;color:#5A6788}
@@ -101,7 +102,7 @@ details p{padding-bottom:20px}
 
 /* CTA al comparativo */
 .cta{background:var(--ink);color:#fff;border-radius:18px;padding:32px;display:flex;flex-direction:column;gap:14px;margin-top:48px !important}
-.cta .eyebrow{color:var(--muted-d)}.cta .eyebrow::before{background:var(--yellow)}
+.cta .eyebrow{color:var(--muted-d)}
 .cta h2{margin:0 !important;font-size:clamp(24px,2.6vw,30px);color:#fff}
 .cta p{color:#D5DAEA !important}
 .cta .btn{align-self:flex-start}
@@ -124,7 +125,7 @@ details p{padding-bottom:20px}
 .list + .list{padding-top:32px}
 .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:32px;align-items:center;background:var(--ink);color:#D5DAEA;border-radius:18px;padding:36px;margin:48px 0 72px}
 .about h2{color:#fff;font-weight:800;font-size:clamp(24px,2.6vw,30px);letter-spacing:-.02em;margin-bottom:10px}
-.about .eyebrow{color:var(--muted-d)}.about .eyebrow::before{background:var(--yellow)}
+.about .eyebrow{color:var(--muted-d)}
 
 /* Pie */
 footer{background:var(--ink);color:var(--muted-d);font-size:15px;border-top:1px solid var(--line-d);padding:28px 0}
@@ -179,3 +180,5 @@ tbody th small{display:block;font-weight:400;font-size:13.5px;color:var(--muted)
 .btn.wa{background:#0E7A3A;color:#fff}.btn.wa:hover{box-shadow:0 10px 24px rgba(14,122,58,.3)}
 .box .btn{margin-top:16px}
 .compartida .para-broker,.compartida .bar .btn{display:none !important}
+/* Títulos y cifras en Schibsted Grotesk: va al final para ganarle a los font: de arriba */
+h1,h2,h3,.logo span,.check li::before{font-family:var(--font-titulos)}
