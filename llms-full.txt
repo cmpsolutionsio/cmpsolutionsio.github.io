@@ -356,7 +356,7 @@ Para las listas de precios sí armamos una [plantilla de Excel gratis](https://c
 
 ## ¿Y si ya uso Tokko Broker u otro CRM?
 
-Podés empezar solo con [Una Sola Lista](https://cmpsolutions.info/listas-de-precios-de-pozo/): se contrata sola y convive con el CRM que ya tengas. Si estás comparando, armamos una página con los datos públicos de los dos: [CMP o Tokko Broker para vender pozo](https://cmpsolutions.info/alternativa-a-tokko-broker/).
+Podés empezar solo con [Una Sola Lista](https://cmpsolutions.info/listas-de-precios-de-pozo/): se contrata sola y convive con el CRM que ya tengas. Si estás comparando, armamos una página con los datos públicos de los dos: [CMP o Tokko Broker para vender pozo](https://cmpsolutions.info/alternativa-a-tokko-broker/). Y si querés ver otros, comparamos los CRM inmobiliarios que se usan en Argentina (Tokko Broker, KiteProp, Adinco, Xintel y 2clics) en [cuál es el mejor CRM para inmobiliarias si vendés pozo](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/).
 
 ## ¿Cómo se arma?
 
@@ -1233,3 +1233,166 @@ Es una inmobiliaria o empresa que vende las unidades de uno o varios desarrollos
 3. Infobae, "Un banco lanzó créditos para la compra de departamentos desde pozo: cómo son los préstamos y quiénes pueden acceder", 17/11/2026. [infobae.com](https://www.infobae.com/economia/2026/11/17/un-banco-lanzo-creditos-para-la-compra-de-departamentos-desde-pozo-como-son-los-prestamos-y-quienes-pueden-acceder/)
 
 Cómo hicimos esta nota: la escribió el equipo de CMP Solutions a partir de cómo trabajan las inmobiliarias que venden pozo. Los desarrollos y precios del ejemplo son inventados. Si querés sumar algo, escribinos por [WhatsApp](https://wa.me/5491158714730).
+
+---
+
+# Mejor CRM para inmobiliarias en Argentina: comparativa 2026
+
+URL: https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/
+
+Para inmobiliarias
+
+## Mejor CRM para inmobiliarias en Argentina: cinco opciones comparadas para vender pozo
+
+Tokko Broker, KiteProp, Adinco, Xintel y 2clics: qué hace cada uno, cuánto cuesta y qué preguntar en la demo si vendés pozo de varias desarrolladoras. Con datos de su web y sin opiniones.
+
+Por **Equipo CMP Solutions**
+Publicada el 30 de noviembre de 2026
+Datos verificados al 30/11/2026
+8 min de lectura
+
+Respuesta corta
+
+No hay un mejor CRM para todas las inmobiliarias: depende de qué vendés. Según su web, Tokko Broker, KiteProp, Adinco, Xintel y 2clics giran alrededor de las propiedades: las cargás una vez, las publicás en portales y en tu sitio, y seguís las consultas. Cuatro tienen WhatsApp y tres, una IA que contesta por WhatsApp. Si vendés pozo de varias desarrolladoras, ninguno menciona listas de precios comparables: eso lo resolvés aparte.
+
+## ¿Qué CRM inmobiliarios se usan en Argentina?
+
+Elegimos cinco CRM inmobiliarios que se venden en Argentina y explican en su web qué hacen. Este es el resumen de cada uno, con lo que dice su web o su centro de ayuda.
+
+### Tokko Broker
+
+Es un software inmobiliario (CRM) para inmobiliarias y desarrolladoras [[2]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f2). Carga propiedades y emprendimientos, con las propiedades vinculadas a cada uno [[3]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f3), las difunde en Zonaprop, Mercado Libre y Argenprop según el plan [[1]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f1) y arma el sitio web de la inmobiliaria [[2]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f2). Para WhatsApp, se vincula un número por QR y las conversaciones nuevas entran como consultas; va en el plan Full [[4]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f4) [[1]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f1). Lo comparamos en detalle en [CMP o Tokko Broker para vender pozo](https://cmpsolutions.info/alternativa-a-tokko-broker/).
+
+### KiteProp
+
+Es una plataforma para corredoras e inmobiliarias que gestionan propiedades en venta o alquiler, las publican en portales y en su sitio web [[8]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f8). Suma administración de alquileres, firma electrónica y redes colaborativas [[6]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f6). Junta todos los chats de WhatsApp de la inmobiliaria en una bandeja dentro del CRM [[9]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f9), y desde el 27/11/2026 cada usuario puede sumar su propio número [[11]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f11). Tiene un chatbot que atiende el WhatsApp con la información del CRM y agenda visitas [[10]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f10).
+
+### Adinco
+
+Se presenta como un CRM para gestionar la inmobiliaria: propiedades, publicación en portales, contactos y mensajes [[12]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f12). Permite cargar emprendimientos, armar el sitio web y gestionar garantías de alquiler [[12]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f12) [[13]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f13). Su mensajería junta las consultas que llegan de los portales y puede mandar mensajes automáticos [[14]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f14). Tiene un plan básico gratis [[13]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f13).
+
+### Xintel
+
+Se presenta como un software integral para inmobiliarias, con módulos de ventas (CRM), administración de alquileres y alquileres temporarios [[15]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f15). El módulo de ventas lista multipublicación en más de 20 portales, emprendimientos y red con colegas, y la web nombra integraciones con Meta, Google Ads, Zonaprop, Argenprop y Mercado Libre [[15]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f15). Tiene un módulo de WhatsApp con chat multiagente y derivación automática a vendedores [[16]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f16), y un asistente con IA, hecho con Abrachat, que responde por WhatsApp o por la web con las propiedades cargadas, califica y agenda visitas [[17]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f17).
+
+### 2clics
+
+Es un CRM inmobiliario creado en Buenos Aires en 2012: difusión de propiedades, seguimiento de consultas, tasaciones, sitio web y red inmobiliaria [[18]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f18). Desde la licencia Avanzada carga emprendimientos con sus unidades [[19]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f19) [[21]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f21). El WhatsApp se suma como adicional, y Hoomi, su asistente con IA, responde por WhatsApp, ofrece propiedades del inventario y agenda actividades [[19]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f19) [[20]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f20).
+
+## ¿En qué se diferencian?
+
+En lo básico se parecen: los cinco publican propiedades en portales y arman el sitio web de la inmobiliaria. Las diferencias están en WhatsApp, en la IA y en cómo manejan los emprendimientos.
+
+Según la web y el centro de ayuda de cada uno: Tokko Broker al 29/11/2026; el resto, al 30/11/2026. "No aparece" quiere decir que no lo encontramos en su web, no que no exista.
+
+| CRM | WhatsApp | IA que responde por WhatsApp | Emprendimientos | Listas de varias desarrolladoras, comparables |
+| --- | --- | --- | --- | --- |
+| Tokko Broker | Un número vinculado por QR; crea y asigna consultas. Plan Full [[4]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f4) | No aparece en su centro de ayuda. Tiene un chatbot para el sitio web con Cliengo [[5]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f5) | Sí, con propiedades vinculadas, desde el plan Equipo [[1]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f1) [[3]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f3) | No aparece en su centro de ayuda |
+| KiteProp | Bandeja del equipo dentro del CRM; cada usuario puede sumar su número [[9]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f9) [[11]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f11) | Sí: un chatbot que responde con las propiedades del CRM y agenda visitas [[10]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f10) | No aparece en su web | No aparece en su web |
+| Adinco | No aparece en su web. Su mensajería junta las consultas de los portales [[14]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f14) | No aparece en su web | Sí, en los dos planes [[13]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f13) | No aparece en su web |
+| Xintel | Módulo con chat multiagente y derivación automática a vendedores [[16]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f16) | Sí: un asistente hecho con Abrachat que responde con tus propiedades, califica y agenda [[17]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f17) | Figura en el módulo de ventas, sin más detalle [[15]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f15) | No aparece en su web |
+| 2clics | Adicional: todos los agentes responden desde un único número [[19]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f19) | Sí: Hoomi, adicional; ofrece propiedades del inventario y agenda [[20]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f20) | Sí, con unidades, desde la licencia Avanzada [[19]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f19) [[21]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f21) | No aparece en su web ni en su centro de ayuda |
+
+Las tres IA que responden por WhatsApp lo hacen con las propiedades cargadas en el CRM [[10]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f10) [[17]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f17) [[20]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f20). Si vendés pozo, preguntá si puede contestar con el plan de pagos de cada unidad: anticipo, cuotas y saldo.
+
+## ¿Cuánto cuesta un CRM inmobiliario en Argentina?
+
+Cuatro de los cinco publican sus precios. Estos son los planes por mes, en pesos:
+
+Tomados de la web de cada uno: Tokko Broker el 29/11/2026; el resto, el 30/11/2026. KiteProp y 2clics muestran montos menores con pago anual. Pueden cambiar: confirmalos en cada web.
+
+| CRM | Por mes | Qué cambia entre planes | WhatsApp |
+| --- | --- | --- | --- |
+| Tokko Broker | De $64.902 a $610.823, sin impuestos nacionales [[1]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f1) | De 1 a 15 usuarios y de 15 a 300 propiedades | En el plan Full, a consultar |
+| KiteProp | De $82.351 a $247.107, más IVA [[7]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f7) | De 1 a 4 usuarios y de 50 a 250 propiedades. Más de 10 usuarios: a consultar | No aparece en su página de planes |
+| Adinco | Básico: $0. Platinum: $137.300, más IVA [[13]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f13) | Los dos con usuarios y propiedades ilimitados; Platinum suma, entre otras cosas, el módulo de publicaciones | No aparece en su web |
+| Xintel | No publica precios [[15]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f15) | Plan a medida según operadores e inmuebles | Es un módulo; el plan Full junta ventas, alquileres y WhatsApp |
+| 2clics | De $63.572 a $182.432; la web dice que son precios finales [[19]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f19) | De 2 a 6 usuarios; propiedades ilimitadas en todas | Adicional: $46.955 por mes por cuenta vinculada |
+
+No conviene comparar solo el monto: cada uno cobra por algo distinto (usuarios, propiedades, módulos). Y lo que necesita quien vende pozo a veces está en un plan más caro: en Tokko Broker, los emprendimientos aparecen desde el plan Equipo [[1]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f1); en 2clics, desde la licencia Avanzada [[19]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f19).
+
+## ¿Qué preguntar en la demo si vendés pozo?
+
+Un CRM pensado para usados y alquileres puede servir para pozo, pero el trabajo es otro: el comprador tarda semanas en decidir, compara planes de pago de varias desarrolladoras y los precios cambian con cada lista nueva. Siete preguntas para hacer en la demo:
+
+1. **¿Cargo cada emprendimiento con sus unidades?** Piso, letra, metros y estado: disponible, reservada o vendida.
+2. **¿Dónde va el plan de pagos de cada unidad?** Anticipo, cantidad de cuotas, cómo ajustan y saldo a la posesión.
+3. **¿Qué pasa cuando llega la lista nueva?** Si se reemplaza a mano unidad por unidad, y si queda la fecha de cada lista.
+4. **¿Puedo comparar unidades de distintas desarrolladoras con la misma vara?** Para contestar "¿qué me entra con este anticipo y esta cuota?" en minutos.
+5. **¿Cada broker escribe desde su WhatsApp y queda registrado?** Si no, el seguimiento se queda en el celular de cada uno.
+6. **¿Las consultas de anuncios y portales entran solas, con su origen?** Meta Ads, Google Ads, la web y los portales.
+7. **¿Queda anotado quién trajo a cada cliente y cuál es el próximo paso?** Evita discusiones de comisión y clientes sin llamar.
+
+La 1, la 5 y la 6 tienen alguna respuesta en la web de uno o más de estos CRM. La 2, la 3 y la 4 no las encontramos en la web de ninguno de los cinco: son las que más conviene preguntar.
+
+## ¿Alcanza con un CRM para vender pozo de varias desarrolladoras?
+
+Para el seguimiento, sí. Para las listas de precios, no siempre. Un ejemplo Datos ficticios : un comprador tiene USD 30.000 de anticipo y puede pagar hasta USD 1.600 por mes. El CRM te dice quién es, qué preguntó y cuándo llamarlo. Lo que no te dice es si le entra Tilo Norte, Patio Lapacho o Torre Ceibo: eso está en las listas de cada desarrolladora, cada una con su formato, su moneda y su forma de ajustar.
+
+Para eso hay que pasar todas las listas al mismo formato y tener la fecha de cada una. Lo explicamos paso a paso en [cómo vender departamentos en pozo](https://cmpsolutions.info/blog/como-vender-departamentos-en-pozo/) y en [cómo comparar listas de precios de varias desarrolladoras](https://cmpsolutions.info/listas-de-precios-de-pozo/), con una plantilla de Excel gratis.
+
+## ¿Cuál conviene según lo que vendés?
+
+- **Si vendés usados y alquileres** y lo principal es publicar en portales y tener tu sitio, los cinco están pensados para eso. Compará cuántos usuarios y propiedades entran en cada plan.
+- **Si además administrás alquileres,** KiteProp y Xintel tienen administración de alquileres [[6]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f6) [[15]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f15), y Adinco, gestión de garantías de alquiler [[12]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f12).
+- **Si querés que una IA conteste el WhatsApp fuera de horario,** KiteProp, Xintel y 2clics lo ofrecen [[10]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f10) [[17]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f17) [[20]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f20). Preguntá con qué información responde.
+- **Si querés empezar sin pagar,** Adinco tiene un plan básico gratis [[13]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f13), y KiteProp y 2clics, prueba gratis sin tarjeta [[7]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f7) [[19]](https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/#f19).
+- **Si vendés pozo de 3 o más desarrolladoras,** mirá cómo carga emprendimientos y unidades, y resolvé aparte cómo vas a tener las listas al día y comparables.
+
+Cómo lo resolvemos en CMP
+
+Para inmobiliarias que venden pozo de 3 o más desarrolladoras armamos un sistema a medida. [Una Sola Lista](https://cmpsolutions.info/listas-de-precios-de-pozo/) junta las listas de todas tus desarrolladoras en una sola base, comparable y al día: guarda el historial de precios de cada desarrollo, te avisa qué lista pedir cuando pasa los 45 días y arma las tablas para imprimir y mandar a tus clientes. Se contrata sola y la usás sin cambiar tu CRM actual.
+
+Si también querés el CRM, [Próximo Paso](https://cmpsolutions.info/crm-inmobiliario/) está integrado con Meta Ads, Google Ads, la web y los portales: las consultas entran solas, con su origen, y cada broker ve a quién llamar hoy y le escribe desde su WhatsApp, con plantillas. Y el [WhatsApp con IA](https://cmpsolutions.info/whatsapp-con-ia/) responde las 24 horas con los precios, las cuotas y la disponibilidad de Una Sola Lista, califica, agenda y carga el lead en el CRM.
+
+## Preguntas frecuentes
+
+¿Cuál es el mejor CRM para inmobiliarias en Argentina?*+*
+
+Depende de qué vendés. Tokko Broker, KiteProp, Adinco, Xintel y 2clics publican en portales, arman el sitio web de la inmobiliaria y siguen las consultas. Si vendés pozo de varias desarrolladoras, mirá además cómo cargan emprendimientos y unidades. Al 30/11/2026, ninguno de los cinco menciona en su web listas de precios de varias desarrolladoras comparables.
+
+¿Qué CRM inmobiliario tiene WhatsApp?*+*
+
+Según su web, KiteProp, Xintel y 2clics (como adicional), al 30/11/2026, y Tokko Broker en su plan Full, al 29/11/2026. En la web de Adinco no aparece WhatsApp.
+
+¿Qué CRM inmobiliario tiene una IA que responde por WhatsApp?*+*
+
+KiteProp (un chatbot), Xintel (un asistente hecho con Abrachat) y 2clics (Hoomi), según su web. Los tres responden con las propiedades cargadas en el CRM y agendan visitas o actividades. Tokko Broker tiene un chatbot para el sitio web con la integración de Cliengo.
+
+¿Cuánto cuesta un CRM inmobiliario en Argentina?*+*
+
+Según la web de cada uno, por mes: Tokko Broker de $64.902 a $610.823 sin impuestos nacionales (al 29/11/2026); KiteProp de $82.351 a $247.107 más IVA; Adinco tiene un plan gratis y el Platinum a $137.300 más IVA; 2clics, de $63.572 a $182.432. Xintel no publica precios. Datos al 30/11/2026.
+
+¿Hay algún CRM inmobiliario gratis?*+*
+
+Adinco tiene un plan básico gratis, con usuarios y propiedades ilimitados. KiteProp y 2clics tienen prueba gratis sin tarjeta de crédito; la de 2clics dura 7 días. Datos de su web al 30/11/2026.
+
+¿Qué CRM sirve para vender pozo de varias desarrolladoras?*+*
+
+Tokko Broker, Adinco, Xintel y 2clics mencionan la carga de emprendimientos. Comparar las listas de varias desarrolladoras, con anticipo, cuotas y ajuste en el mismo formato, no aparece en la web de ninguno de los cinco. Eso es lo que hace Una Sola Lista, de CMP Solutions: se contrata sola y la usás sin cambiar tu CRM actual.
+
+## Fuentes
+
+1. Tokko Broker, "Planes y precios", consultado el 29/11/2026. [tokkobroker.com](https://www.tokkobroker.com/es-ar/planes)
+2. Tokko Broker, página de inicio, consultada el 29/11/2026. [tokkobroker.com](https://www.tokkobroker.com/es-ar/)
+3. Centro de ayuda de Tokko Broker, "¿Cómo vincular una propiedad a un emprendimiento / desarrollo / proyecto?", consultado el 29/11/2026. [dudas.tokkobroker.com](https://dudas.tokkobroker.com/es/articles/2208300-como-vincular-una-propiedad-a-un-emprendimiento-desarrollo-proyecto)
+4. Centro de ayuda de Tokko Broker, "Tokko Chat - WhatsApp", 30/06/2025, consultado el 29/11/2026. [dudas.tokkobroker.com](https://dudas.tokkobroker.com/es/articles/10210056-tokko-chat-whatsapp)
+5. Centro de ayuda de Tokko Broker, "¿Qué es Cliengo?", consultado el 29/11/2026. [dudas.tokkobroker.com](https://dudas.tokkobroker.com/es/articles/582800-que-es-cliengo)
+6. KiteProp, página de inicio para Argentina, consultada el 30/11/2026. [kiteprop.com](https://www.kiteprop.com/ar)
+7. KiteProp, "Planes KiteProp en Argentina", consultado el 30/11/2026. [kiteprop.com](https://www.kiteprop.com/ar/planes)
+8. KiteProp, "Preguntas frecuentes", consultado el 30/11/2026. [kiteprop.com](https://www.kiteprop.com/preguntas-frecuentes)
+9. KiteProp, "WhatsApp dentro de tu CRM", consultado el 30/11/2026. [kiteprop.com](https://www.kiteprop.com/whatsapp-inmobiliario)
+10. KiteProp, "Un chatbot que ya conoce a tus clientes", consultado el 30/11/2026. [kiteprop.com](https://www.kiteprop.com/chatbot-inmobiliario)
+11. KiteProp, "Una línea de WhatsApp para cada vendedor, en una sola bandeja", 27/11/2026, consultado el 30/11/2026. [kiteprop.com](https://www.kiteprop.com/blog/250-una-linea-de-whatsapp-por-usuario-de-kiteprop)
+12. Adinco, página de inicio, consultada el 30/11/2026. [adinco.net](https://www.adinco.net/)
+13. Adinco, "Precios", consultado el 30/11/2026. [adinco.net](https://www.adinco.net/precios)
+14. Adinco, "Mensajería centralizada", consultado el 30/11/2026. [adinco.net](https://www.adinco.net/caracteristicas/mensajeria-centralizada)
+15. Xintel, página de inicio, consultada el 30/11/2026. [xintel.com.ar](https://www.xintel.com.ar/)
+16. Xintel, "WhatsApp para Real Estate", consultado el 30/11/2026. [xintel.com.ar](https://www.xintel.com.ar/whatsapp.php)
+17. Xintel, "Asistente virtual IA para inmobiliarias", consultado el 30/11/2026. [xintel.com.ar](https://www.xintel.com.ar/inteligencia-artificial-real-estate.php)
+18. 2clics, página de inicio, consultada el 30/11/2026. [2clics.app](https://2clics.app/)
+19. 2clics, "Precios", consultado el 30/11/2026. [2clics.app](https://2clics.app/precios)
+20. 2clics, "HOOMI, Bot asistente inmobiliario", consultado el 30/11/2026. [2clics.app](https://2clics.app/funciones/hoomi)
+21. Centro de ayuda de 2clics, "¿Cómo cargar y difundir emprendimientos?", 31/08/2023, consultado el 30/11/2026. [ayuda.2clics.app](https://ayuda.2clics.app/es/articles/8317323-como-cargar-y-difundir-emprendimientos)
+
+Cómo hicimos esta nota: elegimos cinco CRM inmobiliarios que se venden en Argentina y explican en su web qué hacen. Usamos solo datos de su web y de su centro de ayuda, sin opiniones: los de Tokko Broker, del 29/11/2026; los demás, del 30/11/2026. CMP Solutions también vende un CRM (Próximo Paso) y no tiene relación con estas empresas. Las marcas son de sus respectivos dueños. Si algún dato cambió, escribinos por [WhatsApp](https://wa.me/5491158714730) y lo corregimos.
