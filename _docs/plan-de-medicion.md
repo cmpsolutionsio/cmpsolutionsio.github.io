@@ -15,7 +15,7 @@ Esta carpeta empieza con `_`, así que GitHub Pages no la publica: queda solo en
 | Archivo | Qué tiene |
 |---|---|
 | `analitica.js` | El ID de GA4 (`GA_ID`) y lo que se mide en cualquier página: vista de página, secciones vistas, scroll, tiempo activo, clics a CTA, WhatsApp y links internos, preguntas frecuentes y origen de la visita. |
-| `agenda.js` | La agenda de reuniones (Calendly) que abre cada "Quiero mi comparativo" en cualquier página, y sus eventos `agenda_*` y `reunion_agendada`. |
+| `agenda.js` | La agenda de reuniones (Calendly) que abre cada "Agendá una reunión" en cualquier página, y sus eventos `agenda_*` y `reunion_agendada`. |
 | `index.html`, `<script>` | Los eventos propios de la home: demo, precios, checklist y formulario. Usan `window.cmpTrack`. |
 | `privacidad.html` | La política de privacidad. |
 
@@ -71,7 +71,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `seccion_vista` | Una sección se ve por primera vez: la mitad de la sección, o media pantalla si es más alta que la pantalla. Una vez por sección y por página. | `seccion` |
 | `scroll_profundidad` | Llega al 25, 50, 75, 90 y 100 % de la página. Una vez cada uno. | `porcentaje` |
 | `tiempo_activo` | Cumple 15 s, 30 s, 1, 2 y 5 min con la pestaña visible y algún movimiento en el último minuto. | `segundos` |
-| `clic_cta` | Clic en cualquier link al formulario ("Quiero mi comparativo"). | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
+| `clic_cta` | Clic en cualquier link al formulario ("Agendá una reunión"). | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `clic_whatsapp` | Clic en un link a WhatsApp **con número**, es decir, un contacto a CMP: botón flotante, plan Integral, pie o el botón que aparece después del formulario. | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `compartir_whatsapp` | Clic en un link a WhatsApp **sin número** (`wa.me/?text=…`): alguien comparte algo con un tercero. | `seccion` |
 | *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog, y `plantilla_descarga`, el botón "Descargar la plantilla (Excel)" de `/listas-de-precios-de-pozo/` (aparece después de dejar los datos). | `seccion` |
@@ -86,7 +86,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `demo_pestana` | Cambia de pestaña en la demo de Una Sola Lista. | `pestana` (`filtrar`, `aldia`, `historial`, `compartir`, `mercado`) |
 | `demo_slider` | Suelta un slider de la demo, no en cada paso. | `control` (`anticipo` o `cuota`), `valor` (USD), `resultado` ("Entran 4 de 8") |
 | `demo_boton` | Clic en "Imprimir" o "Compartir por WhatsApp" de la demo. Esos botones no hacen nada todavía: miden interés. | `destino` (`imprimir` o `compartir_por_whatsapp`) |
-| `checklist_visto` | Se abre el popup del checklist. | `motivo` (`mitad_pagina`: se abrió solo al pasar la mitad de la página, solo en la compu; `pestana_lateral`: clic en la pestaña del costado. En el celular no se abre solo: al pasar la mitad aparece la pestaña) |
+| `checklist_visto` | Se abre el popup del checklist. | `motivo` (`mitad_pagina`: se abre solo una vez, al pasar la mitad de la página, en la compu y en el celular) |
 | `checklist_error` | Intenta enviar el checklist con un dato mal. | `campo` (`whatsapp`: es el único dato que pide) |
 | `checklist_enviado` | Deja sus datos en el checklist. **Conversión.** | — |
 | `checklist_descarga` | Clic en "Descargar el checklist (PDF)". | — |
@@ -96,9 +96,9 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `checklist_cerrado` | Cierra el popup. | `motivo` (`con_datos` o `sin_datos`) |
 | `form_inicio` | Entra por primera vez a un campo del formulario final. | — |
 | `form_error` | Intenta enviar el formulario con un dato faltante. | `campo` (`nombre` o `whatsapp`) |
-| `form_enviado` | Envía el formulario. **Conversión principal.** | `desarrolladoras`, y `plan` y `periodo` si antes hizo clic en un plan |
+| `form_enviado` | Envía el formulario. **Conversión principal.** | `rubro` (qué vende la inmobiliaria; hasta el rediseño de diciembre de 2026 era `desarrolladoras`), y `plan` y `periodo` si antes hizo clic en un plan |
 | `lead_error` | La planilla no confirmó un lead, ni en el reintento. La persona ve un aviso para escribir por WhatsApp. **Si aparece, revisar el Apps Script.** | `origen` (`Formulario` o `Checklist`) |
-| `agenda_abierta` | Se abre la agenda (Calendly o Google) desde cualquier "Quiero mi comparativo". Solo si `AGENDA_URL` tiene link. | `seccion` (`link` si llegó con `/#form`, por ejemplo desde el blog), y `plan` y `periodo` si está en una tarjeta de plan |
+| `agenda_abierta` | Se abre la agenda (Calendly o Google) desde cualquier "Agendá una reunión". Solo si `AGENDA_URL` tiene link. | `seccion` (`link` si llegó con `/#form`, por ejemplo desde el blog), y `plan` y `periodo` si está en una tarjeta de plan |
 | `agenda_horario` | Elige día y horario en Calendly. Una vez por página. | — |
 | `reunion_agendada` | Confirma la reunión en Calendly. **Conversión principal** junto con `form_enviado`. | — |
 | `agenda_cerrada` | Cierra la agenda. | `motivo` (`con_reunion` o `sin_reunion`) |
@@ -112,7 +112,10 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `el_problema` | El problema |
 | `como_funciona` | Cómo funciona |
 | `una_sola_lista` | Demo de Una Sola Lista |
-| `que_hacemos` | Resumen de las tres partes (CRM, listas y WhatsApp con IA) |
+| `soluciones` | Las seis soluciones, junto a la grúa 3D |
+| `para_quien` | Mapa de áreas de la inmobiliaria |
+| `integraciones` | Logos de integraciones |
+| `que_hacemos` | Resumen de las tres partes (solo en la home anterior) |
 | `crm` | CRM |
 | `whatsapp_ia` | WhatsApp con IA |
 | `confianza` | Confianza |
@@ -207,7 +210,8 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 | Motivo | Evento | `motivo` |
 | Profundidad scroll | Evento | `porcentaje` |
 | Segundos activo | Evento | `segundos` |
-| Desarrolladoras | Evento | `desarrolladoras` |
+| Desarrolladoras | Evento | `desarrolladoras` (histórico) |
+| Rubro | Evento | `rubro` (darla de alta al publicar el rediseño) |
 | Origen del lead | Evento | `origen` |
 | Visitante | Usuario | `visitante` |
 

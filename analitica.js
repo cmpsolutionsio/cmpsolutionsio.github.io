@@ -19,7 +19,8 @@
   /* Las pruebas en la compu van con debug_mode: se ven en GA4 > Administrar > DebugView y no ensucian los informes.
      En la consola del navegador se lista cada evento. En archivo local (file://) no se manda nada. */
   var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || /\.(localhost|test)$/.test(location.hostname);
-  var activo = !!GA_ID && /^https?:$/.test(location.protocol);
+  /* web-nueva: la vista previa (Cloudflare u otro dominio) no mide. Solo cmpsolutions.info y la compu. */
+  var activo = !!GA_ID && /^https?:$/.test(location.protocol) && (local || /(^|\.)cmpsolutions\.info$/.test(location.hostname));
 
   window.dataLayer = window.dataLayer || [];
   function gtag(){ window.dataLayer.push(arguments); }

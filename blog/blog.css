@@ -32,10 +32,10 @@ a{color:var(--blue);text-underline-offset:3px}
 
 /* Barra */
 .bar{position:sticky;top:0;z-index:50;background:rgba(11,16,32,.96);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line-d)}
-.bar .wrap{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.bar .wrap{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;min-height:44px}
-.logo img{height:40px;width:auto;display:block}
-.logo span{font:700 19px var(--font);letter-spacing:-.01em;white-space:nowrap}
+.logo img{height:46px;width:auto;display:block}
+.logo span{font:700 22px var(--font);letter-spacing:-.01em;white-space:nowrap}
 .nav{display:flex;gap:30px}
 .nav a{color:#E4E7F2;text-decoration:none;font-size:15px;font-weight:500;padding:12px 0;position:relative}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
@@ -55,12 +55,12 @@ a{color:var(--blue);text-underline-offset:3px}
 
 /* Cuerpo de la nota */
 .post{display:grid;grid-template-columns:minmax(0,var(--read)) 260px;gap:64px;justify-content:center;padding:56px 24px 24px;max-width:var(--wrap);margin:0 auto}
-.toc{position:sticky;top:96px;align-self:start;font-size:15px;border-left:2px solid var(--line);padding-left:18px}
+.toc{position:sticky;top:112px;align-self:start;font-size:15px;border-left:2px solid var(--line);padding-left:18px}
 .toc p{font-weight:700;margin-bottom:10px}
 .toc ol{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;color:var(--muted)}
 .toc a{color:var(--muted);text-decoration:none}.toc a:hover{color:var(--blue);text-decoration:underline}
 .body > *+*{margin-top:20px}
-.body h2{font-weight:800;font-size:clamp(26px,3vw,34px);line-height:1.12;letter-spacing:-.02em;margin-top:56px;scroll-margin-top:96px}
+.body h2{font-weight:800;font-size:clamp(26px,3vw,34px);line-height:1.12;letter-spacing:-.02em;margin-top:56px;scroll-margin-top:112px}
 .body h3{font-weight:700;font-size:21px;line-height:1.25;margin-top:32px}
 .body p,.body li{color:#262C3D}
 .body ul,.body ol{padding-left:24px;display:flex;flex-direction:column;gap:10px}
@@ -131,17 +131,37 @@ details p{padding-bottom:20px}
 footer{background:var(--ink);color:var(--muted-d);font-size:15px;border-top:1px solid var(--line-d);padding:28px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;align-items:center}
 footer a{color:var(--muted-d);padding:12px 0;display:inline-block}
-footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
-footer .logo img{height:32px}
-footer .logo span{font-size:17px}
+/* El mismo pie que la home (lo copia exportar.mjs del proyecto de la home) */
+.pie{padding:56px 0 36px}
+.pie .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr);gap:40px;align-items:start}
+.pie-marca{display:flex;flex-direction:column;gap:14px}
+.pie-marca p{margin:0;max-width:22em}
+.pie-marca .logo{display:flex;color:#fff;padding:0}
+.pie-marca .logo img{height:48px}
+.redes{list-style:none;margin:0;padding:0;display:flex;gap:10px;flex-wrap:wrap}
+.redes a,.redes .pronto{width:44px;height:44px;border-radius:12px;border:1px solid var(--line-d);display:grid;place-items:center;color:var(--muted-d);padding:0;transition:border-color .2s ease,background .2s ease,color .2s ease}
+.redes svg{width:20px;height:20px;fill:currentColor}
+.redes a[aria-label="Mail"] svg{fill:none}
+.redes a:hover{border-color:var(--marca);color:var(--marca);background:rgba(255,255,255,.04)}
+.redes .pronto{opacity:.45;cursor:default}
+.pie-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pie-links div{display:flex;flex-direction:column}
+.pie-links b{color:#fff;font:700 15px var(--font-titulos);margin-bottom:6px}
+.pie-links a{padding:7px 0}
 
 @media (max-width:1000px){
+  .nav{gap:18px}
   .post{grid-template-columns:minmax(0,1fr);gap:0;padding-top:40px}
   .toc{display:none}
 }
 @media (max-width:760px){
   body{font-size:17px}
   .nav{display:none}
+  .bar .wrap{height:72px}
+  .logo img{height:44px}
+  .logo span{font-size:19px}
+  .pie .wrap{grid-template-columns:1fr}
+  .pie-links{grid-template-columns:1fr 1fr}
   .top{padding:40px 0 48px}
   .dek{font-size:18px}
   .cta,.about{padding:24px}

@@ -37,10 +37,9 @@ SACAR = [
 MAQUETAS = "[role=img], .hero-card, .chat, .ia-chat, .phone, .mock, .mocks"
 
 RESUMEN = (
-    "> CMP Solutions arma, a medida, herramientas para inmobiliarias y comercializadoras "
-    "de Argentina que venden departamentos en pozo de varias desarrolladoras: Una Sola Lista "
-    "(las listas de precios de todas las desarrolladoras en una sola base, comparable y al día), "
-    "Próximo Paso (un CRM a medida para el equipo de ventas) y WhatsApp con IA."
+    "> CMP Solutions es una empresa de software inmobiliario de Buenos Aires, Argentina. Arma "
+    "soluciones a medida para inmobiliarias: WhatsApp con IA, Próximo Paso (un CRM a medida) y "
+    "Una Sola Lista (las listas de precios de varias desarrolladoras en una sola, comparable y al día)."
 )
 
 
