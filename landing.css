@@ -38,7 +38,7 @@
 @media (max-width:900px){.hero-card{transform:none}}
 
 /* Secciones del cuerpo: cada una con su id, para el índice y para la analítica */
-.body section{scroll-margin-top:84px}
+.body section{scroll-margin-top:100px}
 .body section:not(.faq):not(.cta) > *+*{margin-top:20px}
 
 /* Funciones */

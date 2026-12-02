@@ -1,30 +1,32 @@
 # cmpsolutions.io: página de ventas
 
-Sitio estático de una sola página. No necesita compilación: todo está en `index.html`.
+Sitio estático que publica GitHub Pages.
+
+- **La home (`index.html` y `recursos/`) no se edita acá:** sale armada del proyecto privado `cmpsolutionsio/web-nueva` (`npm run exportar`). Lo que se cambie a mano se pierde en la próxima exportación.
+- **El menú y el pie de todas las páginas** también salen de ahí.
+- **El resto se edita acá:** el contenido del blog y de las landings, privacidad, `analitica.js`, `agenda.js`, `llms.txt` y `sitemap.xml`.
 
 ## Publicar con GitHub Pages
 
-1. Subir `index.html` a la rama `main` del repositorio.
-2. En el repositorio: Settings → Pages → Source: "Deploy from a branch" → `main` / `/ (root)`.
-3. La página queda en `https://<usuario>.github.io/<repositorio>/`.
+Se publica la rama `main` tal cual, desde la raíz. Trabajar en una rama, abrir un PR y unirlo con el OK de Pedro. Las carpetas que empiezan con `_` no se publican.
 
 ## Antes de salir a vender
 
-- Precios, garantía, cupos y plazos están en `index.html`, sección Planes y preguntas frecuentes. Revisarlos cuando cambien.
-- Poner el número de WhatsApp en la constante `WHATSAPP` al principio del `<script>` de `index.html` (con código de país, sin signos). Sin ese número, el formulario solo muestra la confirmación y no envía nada.
+- Precios, garantía, cupos y plazos están en la home (`web-nueva/src/pages/index.astro`), sección Planes y preguntas frecuentes. Revisarlos cuando cambien.
+- Poner el número de WhatsApp en la constante `WHATSAPP` al principio de `web-nueva/src/scripts/pagina.js` (con código de país, sin signos). Sin ese número, el formulario solo muestra la confirmación y no envía nada.
 - Verificar nombre, dominio y marca.
 
 ## Contactos en Google Sheets
 
 - El código que recibe los datos vive en la planilla de prospectos (Extensiones > Apps Script) y está publicado como aplicación web.
-- Su dirección (termina en `/exec`) está en la constante `ENDPOINT` de `index.html`. Vacía, no se guarda nada.
+- Su dirección (termina en `/exec`) está en la constante `ENDPOINT` de `web-nueva/src/scripts/pagina.js`. Vacía, no se guarda nada.
 - Recibe solo los leads del formulario, del checklist y de la plantilla de Excel, en la pestaña "Leads web". Cada lead llega con su origen: `llegada` y `primera_visita`.
 - Desde el 19/11/2026 no recibe eventos. Las pestañas "Analítica web" y "Resumen web" quedan como histórico.
 - `checklist-7-controles.pdf` es el documento que entrega el aviso emergente.
 
 ## Agenda (Calendly)
 
-- Cada "Quiero mi comparativo" abre la agenda de Calendly dentro de la página. El link está en la constante `AGENDA_URL` de `agenda.js`; vacío, los botones llevan al formulario de la home.
+- Cada "Agendá una reunión" (todo link a `#form`) abre la agenda de Calendly dentro de la página. El link está en la constante `AGENDA_URL` de `agenda.js`; vacío, los botones llevan al formulario de la home.
 - Cada página con esos botones carga `<script src="/agenda.js" defer></script>` en el `<head>`, después de `analitica.js`.
 - Si cambia el servicio de agenda, actualizar `privacidad.html`.
 
