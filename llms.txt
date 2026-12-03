@@ -2,7 +2,7 @@
 
 > CMP Solutions es una empresa de software inmobiliario de Buenos Aires, Argentina. Arma soluciones a medida para cada inmobiliaria: un WhatsApp con IA que contesta cada consulta a cualquier hora, un CRM propio (Próximo Paso) para que ningún cliente quede sin seguimiento, y Una Sola Lista, que junta las listas de precios de varias desarrolladoras en una sola, comparable y al día. Trabaja con inmobiliarias que venden pozo, loteos, usados y alquileres. Lo arma el equipo de CMP y queda andando en 30 días.
 
-Datos clave, al 01/12/2026:
+Datos clave, al 03/12/2026:
 
 - Qué resuelve: consultas que se enfrían porque se contestan tarde (la de la noche se contesta al otro día, cuando ya habló con otra inmobiliaria), clientes sin seguimiento (nadie sabe a quién llamar hoy ni quién trajo a cada cliente) y, en pozo, precios viejos (cada desarrolladora manda su lista cuando quiere).
 - Para quién: inmobiliarias y comercializadoras de Argentina. Desarrollos en pozo (Una Sola Lista, CRM y WhatsApp con IA), terrenos y loteos (Una Sola Lista para loteos y WhatsApp con IA), venta de usados (WhatsApp con IA y CRM), alquileres (WhatsApp con IA y CRM) y administración (seguimiento de alquileres y CRM).
@@ -13,7 +13,7 @@ Datos clave, al 01/12/2026:
 - Integraciones: WhatsApp, Instagram, Facebook, Google Ads, Google Calendar, Google Meet, Calendly, Google Sheets, los portales inmobiliarios y la web de la inmobiliaria. Una Sola Lista convive con el CRM que ya usen.
 - Precios en dólares, sin impuestos: Una Sola Lista USD 250 por mes o USD 2.500 por año, más USD 500 de puesta en marcha (hasta 5 desarrolladoras). Lista + CRM USD 450 por mes o USD 4.500 por año, más USD 1.000 de puesta en marcha (hasta 5 brokers). El anual equivale a 10 meses. Plan Integral (redes, videos con IA y piezas para lanzamientos): a medida. WhatsApp con IA, usados y alquileres: a medida.
 - Garantía de 30 días: si no le sirve, se le devuelve la puesta en marcha y, si pagó el anual, también el abono. El mensual no tiene permanencia.
-- Cómo se arma, en 30 días: semana 1, la inmobiliaria cuenta cómo trabaja y manda lo que tenga (planillas, listas o fichas, como le llegan); semanas 2 y 3, CMP configura el WhatsApp con IA y el CRM y pasa las listas a una sola; semana 4, capacita al equipo. Toman 3 clientes nuevos por mes.
+- Cómo se arma, en 30 días: semana 1, la inmobiliaria cuenta cómo trabaja y manda lo que tenga (planillas, listas o fichas, como le llegan); semanas 2 y 3, CMP configura el WhatsApp con IA y el CRM y pasa las listas a una sola; semana 4, capacita al equipo.
 - Primer paso: una reunión sin costo de 30 minutos por Google Meet para ver qué le sirve a cada inmobiliaria; si vende pozo, se arma el comparativo con 3 de sus listas. Se agenda en https://calendly.com/cmp-solutions/comparativo
 - Contacto: WhatsApp +54 9 11 5871-4730, mail equipo@cmpsolutions.info.
 
@@ -24,8 +24,8 @@ Datos clave, al 01/12/2026:
 - [Para quién](https://cmpsolutions.info/#para-quien): qué le sirve a cada rubro (pozo, loteos, usados, alquileres y administración).
 - [WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia): qué hace y un ejemplo de conversación con datos ficticios.
 - [Integraciones](https://cmpsolutions.info/#integraciones): con qué herramientas funciona.
-- [CRM Próximo Paso](https://cmpsolutions.info/#crm): pantalla Hoy, plantillas de WhatsApp, panel del dueño y referidos.
-- [Lista Comparativa (Una Sola Lista)](https://cmpsolutions.info/#usl): demo con datos ficticios para ver qué unidades le entran a un comprador según anticipo y cuota.
+- [Agenda de clientes (CRM Próximo Paso)](https://cmpsolutions.info/#crm): las consultas entran solas y cada vendedor ve a quién llamar hoy.
+- [Una Sola Lista](https://cmpsolutions.info/#usl): demo con datos ficticios para ver qué unidades le entran a un comprador según anticipo y cuota.
 - [Planes y garantía](https://cmpsolutions.info/#precios)
 - [Agendar una reunión](https://cmpsolutions.info/#form)
 
