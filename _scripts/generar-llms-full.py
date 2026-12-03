@@ -28,6 +28,7 @@ EXCLUIR = {"/blog/", "/privacidad.html"}
 
 # Lo que se saca de cada página antes de pasarla a Markdown.
 SACAR = [
+    ".cel",  # frases cortas que solo se ven en el celular: repiten lo de la compu
     "script", "style", "noscript", "svg", "img", "picture", "form", "button",
     "input", "select", "textarea", "iframe", "nav",
     ".demo", ".para-broker", ".cta", ".more", ".toc", ".crumbs",
