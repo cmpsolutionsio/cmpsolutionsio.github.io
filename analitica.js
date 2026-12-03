@@ -9,18 +9,28 @@
    - tiempo activo
    - clics a CTA, WhatsApp y links internos
    - preguntas frecuentes
+   - pestañas elegidas
    - origen de la visita (UTM)
-   Los eventos propios de la home (demo, precios, checklist, formulario) están en el <script> de index.html y usan window.cmpTrack. */
+   Los navegadores automáticos (pruebas, Lighthouse y bots que ejecutan JavaScript) no se miden.
+   Los eventos propios de la home (demo, precios, checklist, formulario) salen de ../web-nueva y usan window.cmpTrack. */
 (function(){
   'use strict';
   /* CONFIGURAR: ID de medición de GA4 (Administrar > Flujos de datos > Web). Vacío = no se mide nada. */
   var GA_ID = 'G-R6N95WP2FL';
 
-  /* Las pruebas en la compu van con debug_mode: se ven en GA4 > Administrar > DebugView y no ensucian los informes.
-     En la consola del navegador se lista cada evento. En archivo local (file://) no se manda nada. */
+  /* Google Analytics recibe solo visitas reales a cmpsolutions.info. No recibe nada de:
+     - la compu (localhost) ni de la vista previa de web-nueva (Cloudflare u otro dominio). En localhost cada evento se lista en la consola;
+     - navegadores automáticos: pruebas con Playwright o Puppeteer, Lighthouse/PageSpeed y bots que ejecutan JavaScript;
+     - navegadores del equipo (ver "Visitas del equipo" más abajo).
+     Por qué no se manda nada en vez de marcar con traffic_type o debug_mode: la etiqueta de Google es un contenedor de Tag Manager
+     que manda la vista de página apenas carga, antes de leer esas marcas, así que esa visita se contaba igual (comprobado el 03/12/2026). */
   var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || /\.(localhost|test)$/.test(location.hostname);
-  /* web-nueva: la vista previa (Cloudflare u otro dominio) no mide. Solo cmpsolutions.info y la compu. */
-  var activo = !!GA_ID && /^https?:$/.test(location.protocol) && (local || /(^|\.)cmpsolutions\.info$/.test(location.hostname));
+  var automatico = false;
+  try {
+    automatico = navigator.webdriver === true ||
+      /HeadlessChrome|Lighthouse|PhantomJS|bot\/|crawler|spider/i.test(navigator.userAgent || '') ||
+      (screen.width === 0 && screen.height === 0);
+  } catch(e){}
 
   window.dataLayer = window.dataLayer || [];
   function gtag(){ window.dataLayer.push(arguments); }
@@ -33,14 +43,19 @@
   var vid = store.get('v_id');
   if (!vid) { vid = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); store.set('v_id', vid); }
 
-  /* Visitas del equipo: entrar una vez con ?interno=1 marca este navegador y desde ahí sus eventos van como tráfico interno
-     (traffic_type=internal), que el filtro de datos "Internal Traffic" de GA4 descarta. ?interno=0 lo desmarca. */
+  /* Visitas del equipo: entrar una vez con ?interno=1 marca este navegador y desde ahí no le manda nada a Google Analytics.
+     ?interno=0 lo desmarca. */
   var equipo = store.get('interno') === '1';
+  /* El navegador de la app de Claude (con el que Claude prueba la web) cuenta siempre como del equipo. */
+  try { if (/\bClaude\//.test(navigator.userAgent || '')) equipo = true; } catch(e){}
   try {
     var marca = new URLSearchParams(location.search).get('interno');
-    if (marca === '1' && !equipo) { store.set('interno', '1'); equipo = true; alert('Listo: este navegador quedó marcado como del equipo. Google Analytics no va a contar estas visitas.'); }
-    if (marca === '0' && equipo) { localStorage.removeItem('interno'); equipo = false; alert('Listo: este navegador ya no está marcado como del equipo.'); }
+    /* El aviso sale siempre, también si ya estaba marcado: así cada socio puede comprobar cualquier navegador. */
+    if (marca === '1') { var ya = equipo; store.set('interno', '1'); equipo = true; alert(ya ? 'Este navegador ya estaba marcado como del equipo: Google Analytics no cuenta estas visitas.' : 'Listo: este navegador quedó marcado como del equipo. Google Analytics no va a contar estas visitas.'); }
+    if (marca === '0') { var era = equipo; localStorage.removeItem('interno'); equipo = false; alert(era ? 'Listo: este navegador ya no está marcado como del equipo.' : 'Este navegador no estaba marcado como del equipo.'); }
   } catch(e){}
+
+  var activo = !!GA_ID && location.protocol === 'https:' && /(^|\.)cmpsolutions\.info$/.test(location.hostname) && !automatico && !equipo;
 
   function track(ev, params){
     params = params || {};
@@ -56,10 +71,7 @@
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('set', 'user_properties', { visitante: vid });
-    var cfg = {};
-    if (local) cfg.debug_mode = true; /* debug_mode: false también activa el modo debug; por eso solo se agrega en local */
-    if (equipo) cfg.traffic_type = 'internal';
-    gtag('config', GA_ID, cfg);
+    gtag('config', GA_ID);
   }
 
   /* Origen de la visita. GA4 lo toma solo (UTM y sitio de origen); esto es para que cada lead llegue a la planilla con su origen.
@@ -77,7 +89,7 @@
   window.cmpOrigen = function(){ return { visita: visita, primera: primera }; };
 
   /* Nombre de la sección donde pasó algo: id de la sección, su "eyebrow" (El problema → el_problema) o su primer h2. */
-  var NOMBRES = { inicio: 'inicio', usl: 'una_sola_lista', crm: 'crm', precios: 'precios', form: 'formulario' };
+  var NOMBRES = { inicio: 'inicio', usl: 'una_sola_lista', crm: 'crm', precios: 'precios', form: 'formulario', preguntas: 'preguntas_frecuentes' };
   function slug(t){
     return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 40);
   }
@@ -169,4 +181,21 @@
     if (abiertas[pregunta]) return; abiertas[pregunta] = 1;
     track('faq_abierta', { pregunta: pregunta, seccion: seccion(d) });
   }, true);
+
+  /* Pestañas (role="tab"): cuál elige la persona, por ejemplo el área en "¿Qué te sirve a vos?" de la home.
+     Con clic o con las flechas del teclado; la que viene elegida al cargar no cuenta. Una vez por pestaña y por página. */
+  var elegidas = {};
+  function pestana(e){
+    var tab = e.target && e.target.closest ? e.target.closest('[role="tab"]') : null; if (!tab) return;
+    var lista = tab.closest('[role="tablist"]') || tab.parentNode;
+    setTimeout(function(){ /* después de que la página cambie la pestaña */
+      var t = lista.querySelector('[role="tab"][aria-selected="true"]') || tab;
+      var nombre = (t.getAttribute('aria-label') || t.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
+      var s = seccion(lista);
+      if (!nombre || elegidas[s + '|' + nombre]) return; elegidas[s + '|' + nombre] = 1;
+      track('pestana_elegida', { pestana: nombre, seccion: s });
+    }, 0);
+  }
+  document.addEventListener('click', pestana);
+  document.addEventListener('keydown', function(e){ if (/^(Arrow|Home$|End$)/.test(e.key || '')) pestana(e); });
 })();

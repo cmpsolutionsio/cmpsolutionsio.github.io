@@ -35,7 +35,7 @@ Se publica la rama `main` tal cual, desde la raíz. Trabajar en una rama, abrir 
 - El ID de medición está en la constante `GA_ID` de `analitica.js`. Vacío, no se mide nada.
 - Cada página lo carga con `<script src="/analitica.js" defer></script>` en el `<head>`.
 - Qué se mide, cómo configurar GA4 y dónde mirar cada métrica: [`_docs/plan-de-medicion.md`](_docs/plan-de-medicion.md).
-- En localhost los eventos van en modo debug (GA4 > DebugView) y se listan en la consola del navegador.
+- GA4 recibe solo visitas reales a cmpsolutions.info: nada desde localhost, navegadores del equipo (`?interno=1`) ni navegadores automáticos. En localhost cada evento se lista en la consola del navegador.
 - La política de privacidad está en `privacidad.html`. Hay que actualizarla si se suma otra herramienta.
 
 ## Reglas del contenido
