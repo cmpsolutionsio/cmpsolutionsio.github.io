@@ -14,9 +14,9 @@ Esta carpeta empieza con `_`, así que GitHub Pages no la publica: queda solo en
 
 | Archivo | Qué tiene |
 |---|---|
-| `analitica.js` | El ID de GA4 (`GA_ID`) y lo que se mide en cualquier página: vista de página, secciones vistas, scroll, tiempo activo, clics a CTA, WhatsApp y links internos, preguntas frecuentes y origen de la visita. |
+| `analitica.js` | El ID de GA4 (`GA_ID`) y lo que se mide en cualquier página: vista de página, secciones vistas, scroll, tiempo activo, clics a CTA, WhatsApp y links internos, preguntas frecuentes, pestañas elegidas y origen de la visita. También decide qué no se mide: el equipo y los navegadores automáticos. |
 | `agenda.js` | La agenda de reuniones (Calendly) que abre cada "Agendá una reunión" en cualquier página, y sus eventos `agenda_*` y `reunion_agendada`. |
-| `index.html`, `<script>` | Los eventos propios de la home: demo, precios, checklist y formulario. Usan `window.cmpTrack`. |
+| `index.html`, `<script>` | Los eventos propios de la home: demo, precios, checklist y formulario. Usan `window.cmpTrack`. La home no se edita acá: sale armada de `../web-nueva/`. |
 | `privacidad.html` | La política de privacidad. |
 
 **Para medir una página nueva** (por ejemplo, del blog), alcanza con una línea en el `<head>`:
@@ -46,11 +46,28 @@ En archivo local (`file://`) no se manda nada. La planilla tampoco recibe nada d
 
 Las visitas de los socios no tienen que contar en los informes. Cada uno marca cada navegador que usa (compu y celular) una sola vez:
 
-1. Entrar a https://cmpsolutions.info/?interno=1. Aparece un aviso que confirma la marca.
+1. Entrar a https://cmpsolutions.info/?interno=1. Aparece un aviso que confirma la marca, o que avisa que ya estaba marcado: sirve para comprobar cualquier navegador.
 2. Desde ahí, `analitica.js` manda todos los eventos de ese navegador con `traffic_type=internal`, y el filtro de datos **"Internal Traffic"** de GA4 los descarta.
 3. Para desmarcar el navegador: https://cmpsolutions.info/?interno=0.
 
 La marca vive en el navegador: si se borran los datos del sitio o se usa una ventana privada, hay que volver a entrar con `?interno=1`. Los leads de prueba sí llegan a la planilla.
+
+**El navegador de la app de Claude** (con el que Claude prueba la web) cuenta siempre como del equipo: `analitica.js` lo reconoce porque su identificación dice `Claude/`. Cuando simula un celular cambia esa identificación, así que además conviene marcarlo con `?interno=1` (el de Pedro se marcó el 03/12/2026).
+
+**Por qué importa:** del 24/11 al 03/12/2026 hubo 156 sesiones y solo unas 26 eran de personas reales. Unas 70 eran nuestras o de Claude, desde navegadores sin marcar (salían como Ingeniero Maschwitz, Tigre, Florida y Olivos), y todos los formularios, agendas y WhatsApp registrados eran pruebas.
+
+## Navegadores automáticos y bots
+
+Desde el 03/12/2026, `analitica.js` no mide nada en la web publicada si el navegador es automático:
+- avisa que lo maneja un programa (`navigator.webdriver`), como Playwright, Puppeteer o Selenium;
+- su identificación dice `HeadlessChrome`, `Lighthouse` (PageSpeed), `PhantomJS`, `bot/`, `crawler` o `spider`;
+- o la pantalla mide 0x0.
+
+En localhost sí mide, para poder probar con DebugView.
+
+Quedan bots que se hacen pasar por un navegador normal: salen de centros de datos (Estados Unidos, Alemania, India, Canadá), duran de 1 a 6 segundos y no interactúan. Para no contarlos, **mirar "Sesiones con interacción" y "Usuarios activos"**, no "Sesiones".
+
+**No se bloquean** (decisión del 03/12/2026): en GitHub Pages no cuestan nada, y bloquearlos pediría poner Cloudflare adelante, con riesgo de bloquear también a los bots de IA. Los bots de IA que nos leen para citarnos (GPTBot, ClaudeBot, PerplexityBot, Google-Extended) no ejecutan JavaScript, así que no aparecen en GA4; `robots.txt` los deja pasar.
 
 ## Eventos
 
@@ -63,6 +80,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
   - Todos los eventos llevan la propiedad de usuario `visitante`.
 - **`file_download`** (el PDF del checklist) y **`user_engagement`**: los manda GA4 solo, con la medición mejorada.
 - **Los clics salientes (`click`) están apagados a propósito:** el botón de WhatsApp que aparece después del formulario lleva el nombre y el teléfono en el link, y GA4 los guardaría.
+- **El `scroll` automático (90 % de la página) se apaga** porque repite `scroll_profundidad`. Hasta el 03/12/2026 aparecía en los informes.
 
 ### Generales (`analitica.js`)
 
@@ -77,15 +95,16 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog, y `plantilla_descarga`, el botón "Descargar la plantilla (Excel)" de `/listas-de-precios-de-pozo/` (aparece después de dejar los datos). | `seccion` |
 | `clic_nav` | Clic en el menú, el logo, "Garantía de 30 días" o un link a otra página del sitio. | `seccion`, `destino` |
 | `faq_abierta` | Abre una pregunta frecuente. Una vez por pregunta y por página. | `pregunta`, `seccion` |
+| `pestana_elegida` | Elige una pestaña (`role="tab"`) con clic o con las flechas del teclado. La que viene elegida al cargar no cuenta. Una vez por pestaña y por página. Hoy: el área en "¿Qué te sirve a vos?" de la home (Pozo, Loteos, Usados, Administración, Alquileres). Es el mejor dato para saber qué rubro nos visita. | `pestana` (el texto de la pestaña), `seccion` |
 
 ### De la home (`index.html`)
 
 | Evento | Cuándo | Parámetros |
 |---|---|---|
 | `precios_periodo` | Cambia el selector anual/mensual. | `periodo` (`anual` o `mensual`) |
-| `demo_pestana` | Cambia de pestaña en la demo de Una Sola Lista. | `pestana` (`filtrar`, `aldia`, `historial`, `compartir`, `mercado`) |
+| `demo_pestana` | Solo en la home anterior al 02/12/2026: cambió de pestaña en la demo de Una Sola Lista. | `pestana` (`filtrar`, `aldia`, `historial`, `compartir`, `mercado`) |
 | `demo_slider` | Suelta un slider de la demo, no en cada paso. | `control` (`anticipo` o `cuota`), `valor` (USD), `resultado` ("Entran 4 de 8") |
-| `demo_boton` | Clic en "Imprimir" o "Compartir por WhatsApp" de la demo. Esos botones no hacen nada todavía: miden interés. | `destino` (`imprimir` o `compartir_por_whatsapp`) |
+| `demo_boton` | Solo en la home anterior al 02/12/2026: clic en "Imprimir" o "Compartir por WhatsApp" de la demo. | `destino` (`imprimir` o `compartir_por_whatsapp`) |
 | `checklist_visto` | Se abre el popup del checklist. | `motivo` (`mitad_pagina`: se abre solo una vez, al pasar la mitad de la página, en la compu y en el celular) |
 | `checklist_error` | Intenta enviar el checklist con un dato mal. | `campo` (`whatsapp`: es el único dato que pide) |
 | `checklist_enviado` | Deja sus datos en el checklist. **Conversión.** | — |
@@ -115,19 +134,20 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `soluciones` | Las seis soluciones, junto a la grúa 3D |
 | `para_quien` | Mapa de áreas de la inmobiliaria |
 | `integraciones` | Logos de integraciones |
+| `como_empezamos` | Cómo empezamos (instalación y capacitación) |
 | `que_hacemos` | Resumen de las tres partes (solo en la home anterior) |
 | `crm` | CRM |
 | `whatsapp_ia` | WhatsApp con IA |
 | `confianza` | Confianza |
 | `precios` | Planes y garantía |
-| `preguntas_frecuentes` | Preguntas frecuentes |
+| `preguntas_frecuentes` | Preguntas frecuentes, en la home y en las landings (la sección `#preguntas` se llama así desde el 03/12/2026; entre el 02 y el 03/12 salió como `preguntas`) |
 | `formulario` | Cierre y formulario |
 | `pie` | Pie |
 | `barra_movil` | Botón fijo en el celular |
 | `boton_whatsapp` | Botón flotante de WhatsApp, abajo a la derecha |
 | `checklist` | Popup del checklist |
 
-Las secciones sin `id` toman el nombre de su texto chico de arriba (`.eyebrow`). Si ese texto cambia, cambia el nombre en GA4.
+Las secciones con `id` toman ese nombre (con `_` en vez de `-`), salvo las que traduce `NOMBRES` en `analitica.js` (`usl` → `una_sola_lista`, `form` → `formulario`, `preguntas` → `preguntas_frecuentes`). Las secciones sin `id` toman el nombre de su texto chico de arriba (`.eyebrow`). Si el `id` o ese texto cambian, cambia el nombre en GA4: al rediseñar, conservar los `id` o sumarlos a `NOMBRES`.
 
 ## Origen de la visita (UTM)
 
@@ -186,13 +206,16 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 
 **Hecho el 25/11/2026:** pasos 1 a 5, y el 6 en modo prueba. **29/11/2026:** filtro "Internal Traffic" activo. Falta vincular Search Console (paso 7) y dar acceso a Juan y a `equipo@cmpsolutions.info`.
 
+**Limpieza del 03/12/2026 (pendiente en GA4):** apagar el scroll de la medición mejorada (paso 2), sacar `close_convert_lead` y `qualify_lead` de los eventos clave (paso 4), crear la dimensión "Rubro" y cambiarle el nombre a "Pestaña demo" por "Pestaña" (paso 5), y activar el filtro "Pruebas locales" (paso 6).
+
 1. **Propiedad:** "CMP Solutions web", creada el 24/11/2026, con zona horaria Argentina, moneda USD y flujo web `https://cmpsolutions.info`. El ID de medición va en `GA_ID`, en `analitica.js`.
 2. **Medición mejorada** (Flujos de datos → el flujo → Medición mejorada):
    - apagar **Interacciones con formularios** (los formularios se miden con `form_*` y `checklist_*`);
    - apagar **Clics de salida** (ver "Automáticos de GA4");
+   - apagar **Desplazamientos** (el `scroll` repite `scroll_profundidad`);
    - dejar prendido el resto.
 3. **Retención de datos:** Administrar → Recopilación y modificación de datos → Retención de datos → **14 meses**. Viene en 2, y las exploraciones más viejas se pierden.
-4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado`, `plantilla_enviado`, `clic_whatsapp` y `reunion_agendada`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos). `plantilla_enviado` y `reunion_agendada` se marcan con la estrella cuando llegue el primero: GA4 no deja marcar un evento que todavía no recibió.
+4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado`, `plantilla_enviado`, `clic_whatsapp` y `reunion_agendada`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos). `plantilla_enviado` y `reunion_agendada` se marcan con la estrella cuando llegue el primero: GA4 no deja marcar un evento que todavía no recibió. Ningún otro: `close_convert_lead` y `qualify_lead` los crea GA4 solo y no los mandamos; `purchase` viene de fábrica y no se puede sacar. `clic_whatsapp` es interés, no un lead: el lead real se ve en la planilla.
 5. **Dimensiones personalizadas** (Administrar → Definiciones personalizadas → Crear dimensión). Sin esto, los parámetros no aparecen en los informes. Cada una con su nombre exacto:
 
 | Nombre a mostrar | Alcance | Parámetro |
@@ -201,7 +224,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 | Plan | Evento | `plan` |
 | Período | Evento | `periodo` |
 | Destino | Evento | `destino` |
-| Pestaña demo | Evento | `pestana` |
+| Pestaña (hasta el 03/12/2026, "Pestaña demo") | Evento | `pestana` |
 | Control demo | Evento | `control` |
 | Valor demo | Evento | `valor` |
 | Resultado demo | Evento | `resultado` |
@@ -211,7 +234,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 | Profundidad scroll | Evento | `porcentaje` |
 | Segundos activo | Evento | `segundos` |
 | Desarrolladoras | Evento | `desarrolladoras` (histórico) |
-| Rubro | Evento | `rubro` (darla de alta al publicar el rediseño) |
+| Rubro | Evento | `rubro` (la home lo manda desde el 03/12/2026; sin esta dimensión no se ve) |
 | Origen del lead | Evento | `origen` |
 | Visitante | Usuario | `visitante` |
 
@@ -224,13 +247,14 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 
 | Pregunta | Dónde |
 |---|---|
-| ¿Cuánta gente entra y de dónde viene? | Informes → Adquisición → Adquisición de tráfico (fuente / medio / campaña) |
+| ¿Cuánta gente entra y de dónde viene? | Informes → Adquisición → Adquisición de tráfico (fuente / medio / campaña). Mirar "Sesiones con interacción", no "Sesiones": así no cuentan los bots |
+| ¿Qué rubro nos visita? | Exploración libre: `pestana_elegida` por "Pestaña" (las áreas de "¿Qué te sirve a vos?"), y `form_enviado` por "Rubro" |
 | ¿De qué campaña vienen los leads? | Misma pantalla; elegí `form_enviado` en la columna "Eventos clave" |
 | ¿Qué está pasando ahora? | Informes → Tiempo real |
 | ¿Hasta dónde llegan en la página? | Explorar → Exploración libre: evento `seccion_vista` por "Sección", o `scroll_profundidad` por "Profundidad scroll" |
 | Embudo de la home | Explorar → Exploración de embudo: `page_view` → `seccion_vista` (una_sola_lista) → `seccion_vista` (precios) → `clic_cta` → `form_inicio` → `form_enviado` → `clic_whatsapp` |
 | ¿Qué plan les interesa? ¿Anual o mensual? | Exploración libre: `clic_cta` y `form_enviado` por "Plan" y "Período"; `precios_periodo` por "Período" |
-| ¿Usan la demo? ¿Con qué presupuesto? | Exploración libre: `demo_pestana` por "Pestaña demo"; `demo_slider` por "Control demo", "Valor demo" y "Resultado demo" |
+| ¿Usan la demo? ¿Con qué presupuesto? | Exploración libre: `demo_slider` por "Control demo", "Valor demo" y "Resultado demo" (y `demo_pestana` por "Pestaña", hasta el 02/12/2026) |
 | ¿Qué preguntas abren? | Exploración libre: `faq_abierta` por "Pregunta" |
 | ¿Qué notas del blog comparten los brokers? | Exploración libre: `compartir_nota` por "Ruta de la página". Las visitas que traen esos links están en la campaña `nota-broker`. |
 | ¿Dónde se traban en el formulario? | `form_inicio` contra `form_enviado`; `form_error` por "Campo con error" |
