@@ -18,19 +18,19 @@
   /* CONFIGURAR: ID de medición de GA4 (Administrar > Flujos de datos > Web). Vacío = no se mide nada. */
   var GA_ID = 'G-R6N95WP2FL';
 
-  /* Las pruebas en la compu van con debug_mode: se ven en GA4 > Administrar > DebugView y no ensucian los informes.
-     En la consola del navegador se lista cada evento. En archivo local (file://) no se manda nada. */
+  /* Google Analytics recibe solo visitas reales a cmpsolutions.info. No recibe nada de:
+     - la compu (localhost) ni de la vista previa de web-nueva (Cloudflare u otro dominio). En localhost cada evento se lista en la consola;
+     - navegadores automáticos: pruebas con Playwright o Puppeteer, Lighthouse/PageSpeed y bots que ejecutan JavaScript;
+     - navegadores del equipo (ver "Visitas del equipo" más abajo).
+     Por qué no se manda nada en vez de marcar con traffic_type o debug_mode: la etiqueta de Google es un contenedor de Tag Manager
+     que manda la vista de página apenas carga, antes de leer esas marcas, así que esa visita se contaba igual (comprobado el 03/12/2026). */
   var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || /\.(localhost|test)$/.test(location.hostname);
-  /* Navegadores automáticos: pruebas con Playwright o Puppeteer, Lighthouse/PageSpeed y bots que ejecutan JavaScript.
-     No son personas: en la web publicada no se mide nada. En la compu sí, para poder probar con DebugView. */
   var automatico = false;
   try {
     automatico = navigator.webdriver === true ||
       /HeadlessChrome|Lighthouse|PhantomJS|bot\/|crawler|spider/i.test(navigator.userAgent || '') ||
       (screen.width === 0 && screen.height === 0);
   } catch(e){}
-  /* web-nueva: la vista previa (Cloudflare u otro dominio) no mide. Solo cmpsolutions.info y la compu. */
-  var activo = !!GA_ID && /^https?:$/.test(location.protocol) && (local || (/(^|\.)cmpsolutions\.info$/.test(location.hostname) && !automatico));
 
   window.dataLayer = window.dataLayer || [];
   function gtag(){ window.dataLayer.push(arguments); }
@@ -43,8 +43,8 @@
   var vid = store.get('v_id');
   if (!vid) { vid = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); store.set('v_id', vid); }
 
-  /* Visitas del equipo: entrar una vez con ?interno=1 marca este navegador y desde ahí sus eventos van como tráfico interno
-     (traffic_type=internal), que el filtro de datos "Internal Traffic" de GA4 descarta. ?interno=0 lo desmarca. */
+  /* Visitas del equipo: entrar una vez con ?interno=1 marca este navegador y desde ahí no le manda nada a Google Analytics.
+     ?interno=0 lo desmarca. */
   var equipo = store.get('interno') === '1';
   /* El navegador de la app de Claude (con el que Claude prueba la web) cuenta siempre como del equipo. */
   try { if (/\bClaude\//.test(navigator.userAgent || '')) equipo = true; } catch(e){}
@@ -54,6 +54,8 @@
     if (marca === '1') { var ya = equipo; store.set('interno', '1'); equipo = true; alert(ya ? 'Este navegador ya estaba marcado como del equipo: Google Analytics no cuenta estas visitas.' : 'Listo: este navegador quedó marcado como del equipo. Google Analytics no va a contar estas visitas.'); }
     if (marca === '0') { var era = equipo; localStorage.removeItem('interno'); equipo = false; alert(era ? 'Listo: este navegador ya no está marcado como del equipo.' : 'Este navegador no estaba marcado como del equipo.'); }
   } catch(e){}
+
+  var activo = !!GA_ID && location.protocol === 'https:' && /(^|\.)cmpsolutions\.info$/.test(location.hostname) && !automatico && !equipo;
 
   function track(ev, params){
     params = params || {};
@@ -69,10 +71,7 @@
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('set', 'user_properties', { visitante: vid });
-    var cfg = {};
-    if (local) cfg.debug_mode = true; /* debug_mode: false también activa el modo debug; por eso solo se agrega en local */
-    if (equipo) cfg.traffic_type = 'internal';
-    gtag('config', GA_ID, cfg);
+    gtag('config', GA_ID);
   }
 
   /* Origen de la visita. GA4 lo toma solo (UTM y sitio de origen); esto es para que cada lead llegue a la planilla con su origen.

@@ -37,17 +37,18 @@ Con eso ya mide la vista de página, las secciones, el scroll, el tiempo, los cl
 ## Pruebas en la compu
 
 1. Correr `python3 -m http.server 8790` en la carpeta del repo y abrir http://localhost:8790.
-2. En localhost, cada evento sale con `debug_mode` y se ve al instante en **GA4 → Administrar → DebugView**.
-3. La consola del navegador muestra cada evento como `[analítica] nombre {parámetros}`.
+2. La consola del navegador muestra cada evento como `[analítica] nombre {parámetros}`. Ahí se prueba.
 
-En archivo local (`file://`) no se manda nada. La planilla tampoco recibe nada desde localhost.
+Desde el 03/12/2026, en la compu no se le manda nada a Google Analytics, ni desde localhost ni desde archivo local (`file://`). La planilla tampoco recibe nada desde localhost. Para ver un evento nuevo en GA4, publicarlo y mirar **Informes → Tiempo real** desde un navegador sin marca de equipo (por ejemplo, el celular con datos móviles).
+
+**Por qué no se usa DebugView:** la etiqueta de Google de este sitio es un contenedor de Tag Manager (`GTM-K2MDJPLN`) que manda la vista de página apenas carga e ignora lo que la página pone en `config` (`debug_mode`, `traffic_type`). Comprobado el 03/12/2026: ningún evento salía con `debug_mode` y las pruebas en localhost se contaban como visitas.
 
 ## Visitas del equipo
 
 Las visitas de los socios no tienen que contar en los informes. Cada uno marca cada navegador que usa (compu y celular) una sola vez:
 
 1. Entrar a https://cmpsolutions.info/?interno=1. Aparece un aviso que confirma la marca, o que avisa que ya estaba marcado: sirve para comprobar cualquier navegador.
-2. Desde ahí, `analitica.js` manda todos los eventos de ese navegador con `traffic_type=internal`, y el filtro de datos **"Internal Traffic"** de GA4 los descarta.
+2. Desde ahí, `analitica.js` no le manda nada a Google Analytics desde ese navegador. Hasta el 03/12/2026 los mandaba marcados con `traffic_type=internal` para que el filtro "Internal Traffic" los descartara, pero esa marca nunca salía (ver "Pruebas en la compu"): las visitas del equipo se contaron como reales.
 3. Para desmarcar el navegador: https://cmpsolutions.info/?interno=0.
 
 La marca vive en el navegador: si se borran los datos del sitio o se usa una ventana privada, hay que volver a entrar con `?interno=1`. Los leads de prueba sí llegan a la planilla.
@@ -63,7 +64,7 @@ Desde el 03/12/2026, `analitica.js` no mide nada en la web publicada si el naveg
 - su identificación dice `HeadlessChrome`, `Lighthouse` (PageSpeed), `PhantomJS`, `bot/`, `crawler` o `spider`;
 - o la pantalla mide 0x0.
 
-En localhost sí mide, para poder probar con DebugView.
+En localhost tampoco mide (ver "Pruebas en la compu").
 
 Quedan bots que se hacen pasar por un navegador normal: salen de centros de datos (Estados Unidos, Alemania, India, Canadá), duran de 1 a 6 segundos y no interactúan. Para no contarlos, **mirar "Sesiones con interacción" y "Usuarios activos"**, no "Sesiones".
 
@@ -206,7 +207,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 
 **Hecho el 25/11/2026:** pasos 1 a 5, y el 6 en modo prueba. **29/11/2026:** filtro "Internal Traffic" activo. Falta vincular Search Console (paso 7) y dar acceso a Juan y a `equipo@cmpsolutions.info`.
 
-**Limpieza del 03/12/2026 (pendiente en GA4):** apagar el scroll de la medición mejorada (paso 2), sacar `close_convert_lead` y `qualify_lead` de los eventos clave (paso 4), crear la dimensión "Rubro" y cambiarle el nombre a "Pestaña demo" por "Pestaña" (paso 5), y activar el filtro "Pruebas locales" (paso 6).
+**Limpieza del 03/12/2026 (hecha):** se apagó el scroll de la medición mejorada (paso 2), se sacaron `close_convert_lead` y `qualify_lead` de los eventos clave (paso 4), se creó la dimensión "Rubro" y "Pestaña demo" pasó a llamarse "Pestaña" (paso 5). El filtro "Pruebas locales" **no se activó** (paso 6): en modo prueba no había marcado ningún evento, porque `debug_mode` nunca salía. Desde ese día la compu y el equipo no le mandan nada a GA4, así que ya no hace falta.
 
 1. **Propiedad:** "CMP Solutions web", creada el 24/11/2026, con zona horaria Argentina, moneda USD y flujo web `https://cmpsolutions.info`. El ID de medición va en `GA_ID`, en `analitica.js`.
 2. **Medición mejorada** (Flujos de datos → el flujo → Medición mejorada):
@@ -239,8 +240,8 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 | Visitante | Usuario | `visitante` |
 
 6. **Filtros de datos** (Administrar → Recopilación y modificación de datos → Filtros de datos):
-   - "Pruebas locales" (tráfico de desarrolladores) está en **modo prueba**: marca los eventos de localhost, pero todavía los cuenta. Activarlo los descarta y no se recuperan; conviene hacerlo después de mirar unos días que solo marque pruebas.
-   - **"Internal Traffic"** descarta las visitas del equipo (ver "Visitas del equipo"). GA4 lo crea solo, en modo prueba: hay que **activarlo**. Si no aparece, crearlo con tipo "Tráfico interno", operación "Excluir" y valor de `traffic_type` igual a `internal`.
+   - "Pruebas locales" (tráfico de desarrolladores) queda en **modo prueba** y no se activa: desde el 03/12/2026 la compu no manda nada (ver "Pruebas en la compu").
+   - **"Internal Traffic"** está activo desde el 29/11/2026. Descarta los eventos con `traffic_type=internal`, que `analitica.js` ya no manda (ver "Visitas del equipo"); se deja prendido por si algún día se definen IP internas en la etiqueta de Google.
 7. **Search Console:** vincularla desde Administrar → Vínculos de productos, cuando esté verificada.
 
 ## Dónde mirar cada cosa en GA4
@@ -261,9 +262,9 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 | ¿Funciona el popup del checklist? | `checklist_visto` por "Motivo" → `checklist_enviado` → `checklist_descarga`; `checklist_cerrado` por "Motivo" |
 | ¿Cuánto tiempo se quedan? | Informes → Interacción → Páginas (tiempo de interacción promedio), y `tiempo_activo` por "Segundos activo" |
 | ¿Qué hizo un lead puntual? | Explorar → Exploración libre filtrada por "Visitante" = el `vid` de la planilla |
-| Probar cambios | Administrar → DebugView, con el sitio abierto en localhost |
+| Probar cambios | La consola del navegador en localhost; ya publicado, Informes → Tiempo real desde un navegador sin marca de equipo |
 
 **Tiempos de GA4:**
 - Los informes estándar tardan hasta 24-48 h en completarse.
-- Tiempo real y DebugView son inmediatos.
+- Tiempo real es inmediato.
 - Las dimensiones personalizadas solo muestran datos desde que se crean, no hacia atrás.
