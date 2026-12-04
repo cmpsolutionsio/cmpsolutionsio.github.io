@@ -46,6 +46,9 @@
 <link rel="stylesheet" href="/fuentes/fuentes.css">
 <link rel="stylesheet" href="/blog/blog.css">
 <!-- Analítica: GA4. Qué se mide y cómo, en analitica.js y _docs/plan-de-medicion.md -->
+<link rel="stylesheet" href="/menu.css">
+<link rel="stylesheet" href="/tamano.css">
+<script src="/menu.js" defer></script>
 <script src="/analitica.js" defer></script>
 <script src="/agenda.js" defer></script>
 <script>/* Si la nota llega compartida por un inmobiliario, el cliente la ve sin los recuadros para inmobiliarios. */
@@ -100,19 +103,7 @@ if (/[?&]utm_medium=compartido(&|$)/.test(location.search)) document.documentEle
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<header class="bar">
-  <div class="wrap">
-    <a class="logo" href="/" aria-label="CMP Solutions, inicio"><img src="/logo-claro.png" alt="" width="39" height="46"><span>CMP Solutions</span></a>
-    <nav class="nav" aria-label="Secciones">
-      <a href="/whatsapp-con-ia/">WhatsApp con IA</a>
-      <a href="/crm-inmobiliario/">CRM</a>
-      <a href="/listas-de-precios-de-pozo/">Una Sola Lista</a>
-      <a href="/#precios">Precios</a>
-      <a href="/blog/">Blog</a>
-    </nav>
-    <a class="btn sm" href="/#form">Agendá una reunión</a>
-  </div>
-</header>
+<header class="bar"><div class="wrap"><a class="logo" href="/" aria-label="CMP Solutions, inicio"><img src="/logo-claro.png" alt="" width="47" height="56"><span>CMP Solutions</span></a><nav class="nav" aria-label="Principal"><div class="menu"><button type="button" class="menu-b" aria-expanded="false" aria-controls="menu-soluciones">Soluciones<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.500l5 5 5-5"></path></svg></button><div class="menu-p" id="menu-soluciones"><ul><li><a href="/whatsapp-con-ia/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.500 19zM8.500 10.500h7M8.500 13.500h4.500"></path></svg><span><b>WhatsApp con IA</b><small>Contesta cada consulta, de día y de noche, y agenda la visita.</small></span></a></li><li><a href="/crm-inmobiliario/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v17H5zM9 2v4M15 2v4M8.500 13.500l2.500 2.500 4.500-5"></path></svg><span><b>Agenda de clientes (CRM)</b><small>Cada vendedor sabe a quién llamar hoy y vos ves todas las ventas.</small></span></a></li><li><a href="/listas-de-precios-de-pozo/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16M9 3v18"></path></svg><span><b>Una Sola Lista</b><small>Los precios de pozo y de loteos en una lista, al día y comparables.</small></span></a></li></ul><div class="menu-l"><b>¿No sabés cuál te sirve?</b><small>Elegí tu área (pozo, loteos, usados o alquileres) y mirá qué te conviene.</small><a href="/#para-quien">Ver qué me sirve</a></div></div></div><a href="/precios/">Precios</a><a class="solo-pc" href="/blog/" aria-current="page">Blog</a></nav><a class="btn sm" href="/#form">Agendá una reunión</a></div></header>
 
 <main id="contenido">
 <article>

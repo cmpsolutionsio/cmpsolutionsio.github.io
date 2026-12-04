@@ -95,6 +95,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `compartir_whatsapp` | Clic en un link a WhatsApp **sin número** (`wa.me/?text=…`): alguien comparte algo con un tercero. | `seccion` |
 | *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog, y `plantilla_descarga`, el botón "Descargar la plantilla (Excel)" de `/listas-de-precios-de-pozo/` (aparece después de dejar los datos). | `seccion` |
 | `clic_nav` | Clic en el menú, el logo, "Garantía de 30 días" o un link a otra página del sitio. | `seccion`, `destino` |
+| `menu_abierto` | Abre el desplegable "Soluciones" del menú (desde el 04/12/2026). | `menu` (`soluciones`) |
 | `faq_abierta` | Abre una pregunta frecuente. Una vez por pregunta y por página. | `pregunta`, `seccion` |
 | `pestana_elegida` | Elige una pestaña (`role="tab"`) con clic o con las flechas del teclado. La que viene elegida al cargar no cuenta. Una vez por pestaña y por página. Hoy: el área en "¿Qué te sirve a vos?" de la home (Pozo, Loteos, Usados, Administración, Alquileres). Es el mejor dato para saber qué rubro nos visita. | `pestana` (el texto de la pestaña), `seccion` |
 
@@ -102,7 +103,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 
 | Evento | Cuándo | Parámetros |
 |---|---|---|
-| `precios_periodo` | Cambia el selector anual/mensual. | `periodo` (`anual` o `mensual`) |
+| `precios_periodo` | Cambia el selector anual/mensual. Desde el 04/12/2026, en `/precios/`. | `periodo` (`anual` o `mensual`) |
 | `demo_pestana` | Solo en la home anterior al 02/12/2026: cambió de pestaña en la demo de Una Sola Lista. | `pestana` (`filtrar`, `aldia`, `historial`, `compartir`, `mercado`) |
 | `demo_slider` | Suelta un slider de la demo, no en cada paso. | `control` (`anticipo` o `cuota`), `valor` (USD), `resultado` ("Entran 4 de 8") |
 | `demo_boton` | Solo en la home anterior al 02/12/2026: clic en "Imprimir" o "Compartir por WhatsApp" de la demo. | `destino` (`imprimir` o `compartir_por_whatsapp`) |
@@ -140,7 +141,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `crm` | CRM |
 | `whatsapp_ia` | WhatsApp con IA |
 | `confianza` | Confianza |
-| `precios` | Planes y garantía |
+| `precios` | Planes y garantía. Desde el 04/12/2026 los planes están en `/precios/`; en la home y en las páginas de producto es la franja con el botón que lleva ahí |
 | `preguntas_frecuentes` | Preguntas frecuentes, en la home y en las landings (la sección `#preguntas` se llama así desde el 03/12/2026; entre el 02 y el 03/12 salió como `preguntas`) |
 | `formulario` | Cierre y formulario |
 | `pie` | Pie |
@@ -253,7 +254,8 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
 | ¿De qué campaña vienen los leads? | Misma pantalla; elegí `form_enviado` en la columna "Eventos clave" |
 | ¿Qué está pasando ahora? | Informes → Tiempo real |
 | ¿Hasta dónde llegan en la página? | Explorar → Exploración libre: evento `seccion_vista` por "Sección", o `scroll_profundidad` por "Profundidad scroll" |
-| Embudo de la home | Explorar → Exploración de embudo: `page_view` → `seccion_vista` (una_sola_lista) → `seccion_vista` (precios) → `clic_cta` → `form_inicio` → `form_enviado` → `clic_whatsapp` |
+| Embudo de la home | Explorar → Exploración de embudo: `page_view` → `seccion_vista` (una_sola_lista) → `page_view` de `/precios/` (hasta el 03/12/2026, `seccion_vista` de precios) → `clic_cta` → `form_inicio` → `form_enviado` → `clic_whatsapp` |
+| ¿Cuántos quieren ver los precios? | Informes → Páginas y pantallas, `/precios/` (usuarios activos). De dónde llegan: `clic_nav` con `destino` `/precios/`, por `seccion` |
 | ¿Qué plan les interesa? ¿Anual o mensual? | Exploración libre: `clic_cta` y `form_enviado` por "Plan" y "Período"; `precios_periodo` por "Período" |
 | ¿Usan la demo? ¿Con qué presupuesto? | Exploración libre: `demo_slider` por "Control demo", "Valor demo" y "Resultado demo" (y `demo_pestana` por "Pestaña", hasta el 02/12/2026) |
 | ¿Qué preguntas abren? | Exploración libre: `faq_abierta` por "Pregunta" |

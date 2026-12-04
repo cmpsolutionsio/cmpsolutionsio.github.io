@@ -2,7 +2,7 @@
 
 Sitio estático que publica GitHub Pages.
 
-- **La home (`index.html` y `recursos/`) no se edita acá:** sale armada del proyecto privado `cmpsolutionsio/web-nueva` (`npm run exportar`). Lo que se cambie a mano se pierde en la próxima exportación.
+- **La home y la página de precios (`index.html`, `precios/`, `recursos/`, `menu.css`, `menu.js` y `tamano.css`) no se editan acá:** salen armadas del proyecto privado `cmpsolutionsio/web-nueva` (`npm run exportar`). Lo que se cambie a mano se pierde en la próxima exportación.
 - **El menú y el pie de todas las páginas** también salen de ahí.
 - **El resto se edita acá:** el contenido del blog y de las landings, privacidad, `analitica.js`, `agenda.js`, `llms.txt` y `sitemap.xml`.
 
@@ -12,7 +12,7 @@ Se publica la rama `main` tal cual, desde la raíz. Trabajar en una rama, abrir 
 
 ## Antes de salir a vender
 
-- Precios, garantía, cupos y plazos están en la home (`web-nueva/src/pages/index.astro`), sección Planes y preguntas frecuentes. Revisarlos cuando cambien.
+- Precios, garantía y plazos están en `/precios/` (`web-nueva/src/pages/precios.astro`). Revisarlos cuando cambien.
 - Poner el número de WhatsApp en la constante `WHATSAPP` al principio de `web-nueva/src/scripts/pagina.js` (con código de país, sin signos). Sin ese número, el formulario solo muestra la confirmación y no envía nada.
 - Verificar nombre, dominio y marca.
 
@@ -53,7 +53,7 @@ Se publica la rama `main` tal cual, desde la raíz. Trabajar en una rama, abrir 
 - `google25f2aedae9548bcd.html` (verificación de Search Console) y `ce54badb6277c0c6db5e9484b505a407.txt` (clave de IndexNow) tienen que quedar en la raíz: si se borran, se pierde la verificación.
 - `_docs/` tiene la investigación de keywords, el plan editorial y lo que hay que dar de alta (Search Console, Bing, dominio). GitHub Pages no publica carpetas que empiezan con `_`.
 - `robots.txt` deja pasar a todos los buscadores y bots de IA. `llms.txt` es el resumen del sitio para modelos de lenguaje (se escribe a mano) y `llms-full.txt`, el texto completo de cada página del sitemap. `llms-full.txt` no se edita: se genera con `uv run --with beautifulsoup4 --with markdownify python _scripts/generar-llms-full.py` cada vez que cambia una página o se suma una nota.
-- **Landings de producto:** `crm-inmobiliario/` (Próximo Paso), `listas-de-precios-de-pozo/` (Una Sola Lista), `whatsapp-con-ia/` y `alternativa-a-tokko-broker/` (comparación), con los estilos del blog más `landing.css`. Tienen precios y funciones copiados de la home: si cambian en `#precios` o en las secciones `#usl` y `#crm`, cambiarlos también ahí (texto y JSON-LD) y en `llms.txt`, y volver a generar `llms-full.txt`.
+- **Landings de producto:** `crm-inmobiliario/` (Próximo Paso), `listas-de-precios-de-pozo/` (Una Sola Lista), `whatsapp-con-ia/` y `alternativa-a-tokko-broker/` (comparación), con los estilos del blog más `landing.css`. No llevan montos del abono: enlazan a `/precios/`. Las funciones son las de la home: si cambian en `#usl` o `#crm`, cambiarlas también ahí (texto y JSON-LD). Si cambia un precio, cambiarlo en `llms.txt` y volver a generar `llms-full.txt`.
 - **Plantilla de Excel gratis:** `plantilla-listas-de-precios-de-pozo.xlsx`, se descarga desde la landing de listas dejando nombre y WhatsApp (decisión de Pedro del 29/11/2026). El lead llega a "Leads web" con origen `Plantilla`; el `ENDPOINT` de esa página es el mismo de `index.html`: si cambia uno, cambiar el otro. Se genera con `uv run --with xlsxwriter python _scripts/generar-plantilla-excel.py`: no editarla a mano. Sus 8 unidades de ejemplo son las de la demo de la home y de la tabla de la landing.
 - Si cambia el dominio, reemplazar `https://cmpsolutions.info` en `index.html`, `blog/`, `crm-inmobiliario/`, `listas-de-precios-de-pozo/`, `_docs/plantilla-nota.html`, `_scripts/generar-plantilla-excel.py` (y volver a generar la plantilla), `sitemap.xml`, `robots.txt` y `llms.txt`.
 
