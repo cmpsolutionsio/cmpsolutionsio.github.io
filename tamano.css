@@ -1,0 +1,18 @@
+/* Tamaño general de la web (lo eligió Lucas el 2026-12-04): 80% en la compu, 90% en celular y tableta. Va en todas las páginas. */
+:root{--z:.8}
+html:root{--wrap:1328px}
+html:root :is(.wrap,.post:not(a),#pop,.wa-flot){zoom:var(--z)}
+html:root .sec{padding-block:52px}
+html:root .zona-3d .hero{padding-top:clamp(112px,16vh,180px)}
+@media (max-width:1000px){
+  :root{--z:.9}
+  html:root{--wrap:1246px}
+  html:root .sec{padding-block:48px}
+  html:root .pie .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:760px){
+  html:root .sec{padding-block:40px}
+  html:root .zona-3d .hero{padding-top:104px}
+  /* Con menos de 16 px reales, el iPhone agranda la pantalla al tocar un campo */
+  html:root :is(input,select,textarea){font-size:18px}
+}

@@ -26,7 +26,7 @@ Datos clave, al 03/12/2026:
 - [Integraciones](https://cmpsolutions.info/#integraciones): con qué herramientas funciona.
 - [Agenda de clientes (CRM Próximo Paso)](https://cmpsolutions.info/#crm): las consultas entran solas y cada vendedor ve a quién llamar hoy.
 - [Una Sola Lista](https://cmpsolutions.info/#usl): demo con datos ficticios para ver qué unidades le entran a un comprador según anticipo y cuota.
-- [Planes y garantía](https://cmpsolutions.info/#precios)
+- [Planes y garantía](https://cmpsolutions.info/precios/)
 - [Agendar una reunión](https://cmpsolutions.info/#form)
 
 ## Páginas de cada solución
