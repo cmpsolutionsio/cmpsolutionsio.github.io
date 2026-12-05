@@ -1,8 +1,8 @@
 # CMP Solutions
 
-> CMP Solutions es una empresa de software inmobiliario de Buenos Aires, Argentina. Arma soluciones a medida para cada inmobiliaria: un WhatsApp con IA que contesta cada consulta a cualquier hora, un CRM propio (Próximo Paso) para que ningún cliente quede sin seguimiento, y Una Sola Lista, que junta las listas de precios de varias desarrolladoras en una sola, comparable y al día. Trabaja con inmobiliarias que venden pozo, loteos, usados y alquileres. Lo arma el equipo de CMP y queda andando en 30 días.
+> CMP Solutions es una empresa de software inmobiliario de Buenos Aires, Argentina. Arma soluciones a medida para cada inmobiliaria, para que cada consulta, cada cliente y cada precio estén en orden: Una Sola Lista, que junta las listas de precios de varias desarrolladoras en una sola, comparable y al día; Próximo Paso, un CRM propio para que ningún cliente quede sin seguimiento; y un WhatsApp con IA que contesta cada consulta a cualquier hora. Trabaja con inmobiliarias que venden pozo, loteos, usados y alquileres. Lo arma el equipo de CMP y queda andando en 30 días.
 
-Datos clave, al 03/12/2026:
+Datos clave, al 05/12/2026:
 
 - Qué resuelve: consultas que se enfrían porque se contestan tarde (la de la noche se contesta al otro día, cuando ya habló con otra inmobiliaria), clientes sin seguimiento (nadie sabe a quién llamar hoy ni quién trajo a cada cliente) y, en pozo, precios viejos (cada desarrolladora manda su lista cuando quiere).
 - Para quién: inmobiliarias y comercializadoras de Argentina. Desarrollos en pozo (Una Sola Lista, CRM y WhatsApp con IA), terrenos y loteos (Una Sola Lista para loteos y WhatsApp con IA), venta de usados (WhatsApp con IA y CRM), alquileres (WhatsApp con IA y CRM) y administración (seguimiento de alquileres y CRM).
@@ -19,22 +19,23 @@ Datos clave, al 03/12/2026:
 
 ## Secciones de la página de inicio
 
-- [Inicio](https://cmpsolutions.info/): lo que tu inmobiliaria necesita, armado a tu medida.
-- [Soluciones](https://cmpsolutions.info/#soluciones): las seis soluciones, de la que más ventas recupera (WhatsApp con IA) a las que se suman a pedido.
-- [Para quién](https://cmpsolutions.info/#para-quien): qué le sirve a cada rubro (pozo, loteos, usados, alquileres y administración).
-- [WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia): qué hace y un ejemplo de conversación con datos ficticios.
-- [Integraciones](https://cmpsolutions.info/#integraciones): con qué herramientas funciona.
-- [Agenda de clientes (CRM Próximo Paso)](https://cmpsolutions.info/#crm): las consultas entran solas y cada vendedor ve a quién llamar hoy.
+- [Inicio](https://cmpsolutions.info/): cada consulta, cada cliente y cada precio, en orden. Lo que tu inmobiliaria necesita a tu medida.
 - [Una Sola Lista](https://cmpsolutions.info/#usl): demo con datos ficticios para ver qué unidades le entran a un comprador según anticipo y cuota.
+- [Próximo Paso (CRM)](https://cmpsolutions.info/#crm): las consultas entran solas y cada vendedor ve a quién llamar hoy.
+- [WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia): qué hace y un ejemplo de conversación con datos ficticios.
+- [Qué le sirve a cada área](https://cmpsolutions.info/#para-quien): pozo, loteos, usados, alquileres y administración; lo que también se hace a pedido.
+- [Integraciones](https://cmpsolutions.info/#integraciones): con qué herramientas funciona.
+- [Cómo empezamos](https://cmpsolutions.info/#como-empezamos): funcionando en 30 días, con garantía.
+- [Preguntas frecuentes](https://cmpsolutions.info/#preguntas)
 - [Planes y garantía](https://cmpsolutions.info/precios/)
 - [Agendar una reunión](https://cmpsolutions.info/#form)
 
 ## Páginas de cada solución
 
-- [WhatsApp con IA para inmobiliarias](https://cmpsolutions.info/whatsapp-con-ia/): qué hace el módulo, qué recibe el broker, si alcanza con WhatsApp Business y cuánto cuesta.
-- [CRM inmobiliario a medida, con WhatsApp](https://cmpsolutions.info/crm-inmobiliario/): qué hace Próximo Paso, qué tiene que tener un CRM inmobiliario, si alcanza con Excel, cómo convive con Tokko Broker u otro CRM, cómo se arma en 30 días, precios y preguntas frecuentes.
 - [Listas de precios de pozo: cómo comparar varias desarrolladoras](https://cmpsolutions.info/listas-de-precios-de-pozo/): qué datos pasar al mismo formato, una tabla comparativa de ejemplo, cómo comparar un plan de 24 cuotas con uno de 60, cada cuánto actualizar las listas y qué es Una Sola Lista.
 - [Plantilla de Excel gratis para comparar listas de precios de pozo](https://cmpsolutions.info/listas-de-precios-de-pozo/#plantilla): calcula USD por m², anticipo y cuota, marca las listas de más de 45 días y dice qué unidades le entran a cada comprador. Se descarga dejando nombre y WhatsApp.
+- [CRM inmobiliario a medida, con WhatsApp](https://cmpsolutions.info/crm-inmobiliario/): qué hace Próximo Paso, qué tiene que tener un CRM inmobiliario, si alcanza con Excel, cómo convive con Tokko Broker u otro CRM, cómo se arma en 30 días, precios y preguntas frecuentes.
+- [WhatsApp con IA para inmobiliarias](https://cmpsolutions.info/whatsapp-con-ia/): qué hace el módulo, qué recibe el broker, si alcanza con WhatsApp Business y cuánto cuesta.
 - [CMP y Tokko Broker](https://cmpsolutions.info/alternativa-a-tokko-broker/): qué es Tokko Broker, en qué se diferencia de CMP y cómo se usan juntos, con fuentes.
 
 ## Blog

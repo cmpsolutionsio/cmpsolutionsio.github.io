@@ -2,108 +2,43 @@
 
 > CMP Solutions es una empresa de software inmobiliario de Buenos Aires, Argentina. Arma soluciones a medida para inmobiliarias: WhatsApp con IA, Próximo Paso (un CRM a medida) y Una Sola Lista (las listas de precios de varias desarrolladoras en una sola, comparable y al día).
 
-Texto de las páginas de https://cmpsolutions.info/, al 04/12/2026. El índice corto está en https://cmpsolutions.info/llms.txt. Si algo no coincide, vale lo que dice cada página.
+Texto de las páginas de https://cmpsolutions.info/, al 05/12/2026. El índice corto está en https://cmpsolutions.info/llms.txt. Si algo no coincide, vale lo que dice cada página.
 
 ---
 
-# CMP Solutions: soluciones a medida para inmobiliarias. WhatsApp con IA, CRM y listas de pozo
+# CMP Solutions | Listas de pozo, CRM y WhatsApp con IA para inmobiliarias
 
 URL: https://cmpsolutions.info/
 
 Para inmobiliarias: pozo, loteos, usados y alquileres
 
-## Lo que tu inmobiliaria necesita, armado a tu medida.
+## Cada consulta, cada cliente y cada precio, en orden.
 
-Soluciones integrales para ordenar tus consultas, tus clientes y tus precios. Las instalamos y capacitamos a tu equipo.
+Lo que tu inmobiliaria necesita a tu medida.
 
-[Agendá una reunión sin costo](https://cmpsolutions.info/#form)
+[Elegí día y horario](https://cmpsolutions.info/#form)[Consultar](https://wa.me/5491158714730?text=Hola%2C%20vi%20la%20web%20de%20CMP%20Solutions%20y%20quiero%20hacer%20una%20consulta.)
 
-## Nuestros servicios
+30 minutos, por videollamada y sin costo.
 
-### Un WhatsApp que contesta solo
+- **Consultas que se pierden** Laura escribió a las 23:41. *Sin responder*
+- **Información desordenada** lista\_precios\_final\_v3.xlsx *De hace 2 meses*
+- **Gestión comercial dispersa** ¿Alguien llamó a Martín? *Nadie lo anotó*
 
-Responde cada consulta en el momento, de día y de noche, y agenda la visita.
+- **Una Sola Lista** Todos tus precios, al día.
 
-WhatsApp con IA: ver más
+  *Torre Ceibo, 2 amb*USD 112.000
 
-### Una agenda de clientes
+  *Patio Lapacho, 2 amb*USD 98.000
 
-Junta todas las consultas y ventas de tu inmobiliaria y le dice a cada vendedor a quién llamar hoy.
+  *Jacarandá Plaza, 3 amb*USD 135.000
+- **Próximo Paso (CRM)** Cada cliente, con su próximo paso.
 
-Próximo Paso (CRM): ver más
+  10:00*Llamar a Martín*
 
-### Tus precios de pozo, juntos
+  11:00*Visita con Laura*
+- [**WhatsApp con IA** Contesta solo y agenda la visita.](https://cmpsolutions.info/whatsapp-con-ia/)
 
-Las listas de todas tus desarrolladoras en una sola, al día y comparables. También para loteos.
-
-Una Sola Lista: ver más
-
-### También hacemos
-
-- **Redes y anuncios.** Tu Instagram y tus avisos al día, con videos con IA.
-- **Seguimiento de alquileres.** Aviso antes de cada vencimiento, ajuste o renovación.
-- **Diagnóstico.** Miramos cómo trabaja tu equipo y te decimos dónde se pierden ventas.
-
-## ¿Qué te sirve a vos ?
-
-Tocá el área que querés mejorar.
-
-**Tu inmobiliaria**
-
-### Todas las listas, comparables y al día.
-
-[Una Sola Lista](https://cmpsolutions.info/#usl)[Agenda de clientes (CRM)](https://cmpsolutions.info/#crm)[WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia)
-
-### Cada lote con su precio y disponibilidad.
-
-Una Sola Lista para loteos [WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia)
-
-### Cada consulta, seguida hasta la visita.
-
-[WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia)[Agenda de clientes (CRM)](https://cmpsolutions.info/#crm)
-
-### Vencimientos, ajustes y renovaciones, con aviso.
-
-Seguimiento de alquileres [Agenda de clientes (CRM)](https://cmpsolutions.info/#crm)
-
-### Cada inquilino, contestado y seguido.
-
-[WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia)[Agenda de clientes (CRM)](https://cmpsolutions.info/#crm)
-
-## Tu WhatsApp contesta solo, a cualquier hora
-
-Se llama **WhatsApp con IA** . Si alguien pregunta un domingo a las 23:41, le responde en el momento, antes de que le escriba a otra inmobiliaria.
-
-- Contesta precios, cuotas y disponibilidad.
-- Pregunta presupuesto, zona y forma de pago, y agenda la visita.
-- Le avisa al vendedor y deja anotada la conversación.
-
-[Más sobre el WhatsApp con IA](https://cmpsolutions.info/whatsapp-con-ia/)
-
-## Cada vendedor sabe a quién llamar hoy
-
-Es una agenda de clientes (CRM) que armamos según cómo vende tu equipo: usados, loteos, pozo o alquileres . Se llama **Próximo Paso** , porque cada cliente tiene anotado qué sigue y cuándo .
-
-- Las consultas de tus anuncios, tu web y los portales entran solas.
-- Tu vendedor abre la agenda y ve sus llamados y visitas del día.
-- Vos ves las consultas, las ventas y la actividad de cada vendedor.
-
-[Más sobre la agenda de clientes (CRM)](https://cmpsolutions.info/crm-inmobiliario/)
-
-## Funciona con lo que ya usás
-
-Conectamos las herramientas que tu equipo ya tiene.
-
-- WhatsApp
-- Instagram
-- Facebook
-- Google Ads
-- Google Calendar
-- Google Meet
-- Calendly
-- Google Sheets
-- Portales inmobiliarios
-- Tu web
+Ejemplos con datos ficticios
 
 ## Todos tus precios de pozo, en una sola lista
 
@@ -115,7 +50,90 @@ Se llama **Una Sola Lista** . Cada desarrolladora te manda la suya en Excel, PDF
 
 [Más sobre Una Sola Lista](https://cmpsolutions.info/listas-de-precios-de-pozo/)
 
-**Esto es una muestra, con datos ficticios.** La que armamos para vos tiene más funciones.
+Próximo Paso (CRM)
+
+## Cada vendedor sabe a quién llamar hoy
+
+Es el CRM que armamos según cómo vende tu equipo: usados, loteos, pozo o alquileres. Se llama así porque cada cliente tiene anotado qué sigue y cuándo.
+
+- Las consultas de tus anuncios, tu web y los portales entran solas.
+- Tu vendedor abre la agenda y ve sus llamados y visitas del día.
+- Vos ves las consultas, las ventas y la actividad de cada vendedor.
+
+[Más sobre Próximo Paso](https://cmpsolutions.info/crm-inmobiliario/)
+
+WhatsApp con IA · así llegó Laura
+
+## Tu WhatsApp contesta solo, a cualquier hora
+
+Si alguien pregunta un domingo a las 23:41, le responde en el momento, antes de que le escriba a otra inmobiliaria.
+
+- Contesta precios, cuotas y disponibilidad.
+- Pregunta presupuesto, zona y forma de pago, y agenda la visita.
+- Le avisa al vendedor y deja anotada la conversación.
+
+[Más sobre el WhatsApp con IA](https://cmpsolutions.info/whatsapp-con-ia/)
+
+## ¿Qué te sirve a vos ?
+
+Tocá el área de tu inmobiliaria que querés mejorar.
+
+Tu inmobiliaria
+
+### Pozo: Todas las listas, comparables y al día.
+
+Te sirve
+
+- [Una Sola Lista](https://cmpsolutions.info/#usl)
+- [Próximo Paso](https://cmpsolutions.info/#crm)
+- [WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia)
+
+### Loteos: Cada lote con su precio y disponibilidad.
+
+Te sirve
+
+- Una Sola Lista para loteos
+- [WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia)
+
+### Usados: Cada consulta, seguida hasta la visita.
+
+Te sirve
+
+- [WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia)
+- [Próximo Paso](https://cmpsolutions.info/#crm)
+
+### Alquileres: Cada inquilino, contestado y seguido.
+
+Te sirve
+
+- [WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia)
+- [Próximo Paso](https://cmpsolutions.info/#crm)
+
+### Administración: Vencimientos, ajustes y renovaciones, con aviso.
+
+Te sirve
+
+- Seguimiento de alquileres
+- [Próximo Paso](https://cmpsolutions.info/#crm)
+
+### También hacemos
+
+- **Redes y anuncios** Tu Instagram y tus avisos al día, con videos con IA.
+- **Seguimiento de alquileres** Aviso antes de cada vencimiento, ajuste o renovación.
+- **Diagnóstico** Miramos cómo trabaja tu equipo y te decimos dónde se pierden ventas.
+
+### Funciona con lo que ya usás
+
+- WhatsApp
+- Instagram
+- Facebook
+- Google Ads
+- Google Calendar
+- Google Meet
+- Calendly
+- Google Sheets
+- Portales inmobiliarios
+- Tu web
 
 ## En 30 días , tu equipo lo está usando
 
@@ -141,7 +159,7 @@ Hay tres planes, con pago mensual o anual. Los precios están a la vista: no hac
 
 [Mirá los planes y precios](https://cmpsolutions.info/precios/)
 
-30días
+**30** días
 
 Garantía de 30 días
 
@@ -151,23 +169,23 @@ Si pagaste el año, también te devolvemos el abono. El pago mensual no tiene pe
 
 ## Preguntas frecuentes
 
-¿Me sirve si vendo usados o trabajo alquileres?*+*
+¿Me sirve si vendo usados o trabajo alquileres?
 
-Sí. El WhatsApp con IA y la agenda de clientes (CRM) sirven para venta, compra y alquiler. Una Sola Lista es para quien vende pozo o loteos.
+Sí. El WhatsApp con IA y Próximo Paso (CRM) sirven para venta, compra y alquiler. Una Sola Lista es para quien vende pozo o loteos.
 
-Ya uso un CRM o Excel. ¿Tengo que cambiar?*+*
+Ya uso un CRM o Excel. ¿Tengo que cambiar?
 
 No. Una Sola Lista se contrata sola y la usás sin cambiar tu CRM actual. Las desarrolladoras te siguen mandando sus listas como siempre.
 
-¿Cuánto trabajo le lleva a mi equipo?*+*
+¿Cuánto trabajo le lleva a mi equipo?
 
 Poco: contarnos cómo trabajan, mandar lo que tengan y una capacitación por videollamada de 1 hora. La carga y el control los hacemos nosotros.
 
-¿Qué hacen con mis datos?*+*
+¿Qué hacen con mis datos?
 
 Los usamos solo para armar tu sistema y no los compartimos con nadie. Van separados de los de cualquier otro cliente, y cada persona de tu equipo entra con su mail.
 
-¿Qué pasa si me doy de baja?*+*
+¿Qué pasa si me doy de baja?
 
 En el pago mensual no hay permanencia: avisás con 30 días. El anual cubre 12 meses y al terminar elegís si renovás. En los dos casos te llevás tus datos en Excel.
 
@@ -179,15 +197,15 @@ URL: https://cmpsolutions.info/precios/
 
 ## Planes y precios para tu inmobiliaria
 
-Pagás un abono y, una sola vez, la instalación y la capacitación.
+Pagás un abono y, una sola vez, la instalación y la capacitación. Todos los planes se arman a tu medida.
 
-## Tres planes, todos armados a medida
+## Tres planes, armados a medida
 
 Con el pago anual, 2 meses son gratis.
 
 ### Una Sola Lista
 
-Para vender pozo con los precios al día.
+Para vender pozo y loteos con los precios al día.
 
 **USD 208/mes** USD 2.500 por año
 
@@ -199,7 +217,9 @@ Para vender pozo con los precios al día.
 
 [Consultar](https://cmpsolutions.info/#form)
 
-### Una Sola Lista + agenda de clientes (CRM)
+Recomendado
+
+### Una Sola Lista + Próximo Paso (CRM)
 
 Para que además no se pierda ningún cliente.
 
@@ -208,10 +228,10 @@ Para que además no se pierda ningún cliente.
 **+ USD 1.000** de instalación y capacitación, una sola vez
 
 - Todo lo de Una Sola Lista
-- Agenda para hasta 5 vendedores
+- Próximo Paso para hasta 5 vendedores
 - Panel para ver cómo va cada uno
 
-[Consultar](https://cmpsolutions.info/#form)
+ [Consultar](https://cmpsolutions.info/#form)
 
 ### Integral
 
@@ -229,7 +249,7 @@ Instalación y capacitación según el alcance
 
 **WhatsApp con IA, usados y alquileres:** te pasamos un precio a medida.
 
-30días
+**30** días
 
 Garantía de 30 días
 
@@ -237,7 +257,7 @@ Garantía de 30 días
 
 Si pagaste el año, también te devolvemos el abono. El pago mensual no tiene permanencia.
 
-Precios en dólares, sin impuestos. Desarrolladora adicional: USD 25 por mes. Vendedor adicional en la agenda: USD 15 por mes.
+Precios en dólares, sin impuestos. Desarrolladora adicional: USD 25 por mes. Vendedor adicional en Próximo Paso: USD 15 por mes.
 
 ## Preguntas sobre los precios
 
@@ -245,7 +265,7 @@ Precios en dólares, sin impuestos. Desarrolladora adicional: USD 25 por mes. Ve
 
 Sí. Se contrata sola y la usás sin cambiar tu CRM actual.
 
-¿Puedo contratar solo la agenda de clientes (CRM)?*+*
+¿Puedo contratar solo Próximo Paso (CRM)?*+*
 
 Si vendés pozo, viene junto con Una Sola Lista. Si trabajás usados o alquileres, te pasamos un precio a medida.
 
@@ -259,17 +279,11 @@ Armamos el sistema, cargamos y controlamos tus datos y capacitamos a tu equipo p
 
 ¿Cuántas personas y desarrolladoras incluye?*+*
 
-Hasta 5 desarrolladoras y hasta 5 vendedores. Cada desarrolladora adicional cuesta USD 25 por mes y cada vendedor adicional en la agenda, USD 15 por mes.
+Hasta 5 desarrolladoras y hasta 5 vendedores. Cada desarrolladora adicional cuesta USD 25 por mes y cada vendedor adicional en Próximo Paso, USD 15 por mes.
 
 ¿Qué pasa si me doy de baja?*+*
 
 En el pago mensual no hay permanencia: avisás con 30 días. El anual cubre 12 meses y al terminar elegís si renovás. En los dos casos te llevás tus datos en Excel.
-
-## ¿No sabés qué plan te sirve ?
-
-En una reunión de 30 minutos, por videollamada y sin costo, te decimos qué te conviene y cuánto te sale.
-
-[Agendá una reunión sin costo](https://cmpsolutions.info/#form)
 
 ---
 
@@ -277,13 +291,13 @@ En una reunión de 30 minutos, por videollamada y sin costo, te decimos qué te 
 
 URL: https://cmpsolutions.info/crm-inmobiliario/
 
-Agenda de clientes · Próximo Paso
+Próximo Paso (CRM)
 
 ## CRM inmobiliario para controlar todas tus ventas, con WhatsApp
 
-Próximo Paso es la agenda de clientes (CRM) que armamos a medida para inmobiliarias de Argentina, vendas usados, loteos o pozo, o trabajes alquileres. Las consultas de Meta Ads, Google Ads, tu web y los portales entran solas. Cada vendedor ve a quién llamar hoy y le escribe al cliente desde su WhatsApp, con plantillas. Vos ves consultas, ventas y actividad de cada uno en un panel.
+Próximo Paso es el CRM que armamos a medida para inmobiliarias de Argentina, vendas usados, loteos o pozo, o trabajes alquileres. Las consultas de Meta Ads, Google Ads, tu web y los portales entran solas. Cada vendedor ve a quién llamar hoy y le escribe al cliente desde su WhatsApp, con plantillas. Vos ves consultas, ventas y actividad de cada uno en un panel.
 
-[Agendá una reunión](https://cmpsolutions.info/#form)
+[Elegí día y horario](https://cmpsolutions.info/#form)
 [Ver precios](https://cmpsolutions.info/precios/)
 
 - Integrado con Meta Ads y Google Ads
@@ -370,9 +384,9 @@ En 30 días, y casi todo el trabajo lo hacemos nosotros.
 
 ## ¿Cuánto cuesta?
 
-Depende de qué vendas. Para pozo, la agenda viene en un plan junto con Una Sola Lista. Para usados y alquileres, te pasamos un precio a medida. Todos los planes tienen garantía de 30 días.
+Depende de qué vendas. Para pozo, Próximo Paso viene en un plan junto con Una Sola Lista. Para usados y alquileres, te pasamos un precio a medida. Todos los planes tienen garantía de 30 días.
 
-[Mirá los planes y precios](https://cmpsolutions.info/precios/)[Agendá una reunión](https://cmpsolutions.info/#form)
+[Mirá los planes y precios](https://cmpsolutions.info/precios/)[Elegí día y horario](https://cmpsolutions.info/#form)
 
 ## Preguntas frecuentes
 
@@ -417,7 +431,7 @@ Una Sola Lista
 Cada desarrolladora manda su lista con su formato, su moneda y su forma de ajustar. Acá te mostramos cómo dejarlas comparables, con una plantilla de Excel gratis, y cómo lo resolvemos para inmobiliarias y comercializadoras de Argentina con Una Sola Lista. También la adaptamos a loteos.
 
 [Bajar la plantilla gratis](https://cmpsolutions.info/listas-de-precios-de-pozo/#plantilla)
-[Agendá una reunión](https://cmpsolutions.info/#form)
+[Elegí día y horario](https://cmpsolutions.info/#form)
 
 *Ejemplo: Ejemplo con datos ficticios: con USD 30.000 de anticipo y USD 1.600 de cuota entran 4 de 8 unidades.*
 
@@ -493,7 +507,7 @@ Es gratis: dejanos tu nombre y tu WhatsApp y la descargás al instante. Funciona
 
 No pudimos guardar tus datos, pero la plantilla es tuya igual. Si querés que te contactemos, [escribinos por WhatsApp](https://wa.me/5491158714730).
 
-[Descargar la plantilla (Excel)](https://cmpsolutions.info/plantilla-listas-de-precios-de-pozo.xlsx)[Agendá una reunión](https://cmpsolutions.info/#form)
+[Descargar la plantilla (Excel)](https://cmpsolutions.info/plantilla-listas-de-precios-de-pozo.xlsx)[Elegí día y horario](https://cmpsolutions.info/#form)
 
 ## ¿Planilla o Una Sola Lista?
 
@@ -513,9 +527,9 @@ La plantilla sirve si tenés pocas desarrolladoras y tiempo para cargar cada lis
 
 Es el sistema que armamos a medida para inmobiliarias y comercializadoras de Argentina que venden pozo de 3 o más desarrolladoras. Junta las listas de precios de todas tus desarrolladoras en una sola base, comparable y al día. Si vendés loteos, la adaptamos: cada lote con su precio y su disponibilidad. Podés [probar la demo con datos ficticios](https://cmpsolutions.info/#usl) en la página principal.
 
-[Mirá los planes y precios](https://cmpsolutions.info/precios/)[Agendá una reunión](https://cmpsolutions.info/#form)
+[Mirá los planes y precios](https://cmpsolutions.info/precios/)[Elegí día y horario](https://cmpsolutions.info/#form)
 
-¿También necesitás ordenar el seguimiento de tus clientes? Mirá el [CRM inmobiliario](https://cmpsolutions.info/crm-inmobiliario/) que viene en el plan Una Sola Lista + agenda de clientes (CRM). Y Una Sola Lista es la base del [WhatsApp con IA](https://cmpsolutions.info/whatsapp-con-ia/): de ahí saca los precios, las cuotas y la disponibilidad para responder las consultas a cualquier hora.
+¿También necesitás ordenar el seguimiento de tus clientes? Mirá el [CRM inmobiliario](https://cmpsolutions.info/crm-inmobiliario/) que viene en el plan Una Sola Lista + Próximo Paso (CRM). Y Una Sola Lista es la base del [WhatsApp con IA](https://cmpsolutions.info/whatsapp-con-ia/): de ahí saca los precios, las cuotas y la disponibilidad para responder las consultas a cualquier hora.
 
 ## Preguntas frecuentes
 
@@ -569,7 +583,7 @@ WhatsApp con IA Nuevo
 
 Es el módulo de WhatsApp con IA de nuestro CRM para inmobiliarias de Argentina. Contesta las consultas a cualquier hora con los precios, las cuotas y la disponibilidad de tus listas, califica al interesado, agenda la visita y le pasa la consulta al vendedor que corresponde, con la conversación en el CRM.
 
-[Agendá una reunión](https://cmpsolutions.info/#form)
+[Elegí día y horario](https://cmpsolutions.info/#form)
 [Hablemos por WhatsApp](https://wa.me/5491158714730?text=Hola%2C%20me%20interesa%20el%20WhatsApp%20con%20IA%20de%20CMP%20Solutions.)
 
 - Responde 24/7
@@ -671,7 +685,7 @@ Comparación
 
 Qué es Tokko Broker, cuánto cuesta y en qué se diferencia de CMP Solutions si tu inmobiliaria vende pozo de varias desarrolladoras. Con datos de su web y de su centro de ayuda al 29/11/2026, y sin opiniones.
 
-[Agendá una reunión](https://cmpsolutions.info/#form)
+[Elegí día y horario](https://cmpsolutions.info/#form)
 [Ver diferencias](https://cmpsolutions.info/alternativa-a-tokko-broker/#diferencias)
 
 Por **Equipo CMP Solutions** Datos verificados al 29 de noviembre de 2026
