@@ -1,56 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Al sumar o cambiar una nota: agregar o actualizar su <url> y su <lastmod>. -->
+<!-- Al sumar o cambiar una nota: agregar o actualizar su <url> y su <lastmod>.
+     2026-12-05: rediseño Urban Daylight (menú, pie, botones y diseño nuevos en todas las páginas). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://cmpsolutions.info/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/precios/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/crm-inmobiliario/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/listas-de-precios-de-pozo/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/whatsapp-con-ia/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/alternativa-a-tokko-broker/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/blog/comprar-en-pozo-riesgos/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/blog/credito-hipotecario-vs-financiacion-desarrollador/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/blog/como-vender-departamentos-en-pozo/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/blog/hipoteca-divisible/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/blog/mejor-crm-para-inmobiliarias-argentina/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://cmpsolutions.info/privacidad.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>
