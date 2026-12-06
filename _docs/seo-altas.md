@@ -2,7 +2,9 @@
 
 Todo lo técnico ya está en el sitio (metas, canonical, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt`).
 
-**Después del rediseño (06/12/2026):** de las 13 URLs del sitemap, 12 están indexadas y `/precios/` (nueva del 04/12) Google todavía no la conocía. Todas las indexadas se rastrearon por última vez entre el 26/11 y el 01/12, o sea que Google tenía guardada la web anterior. Se reenvió el sitemap (con `lastmod` del 05/12 en todas las páginas), se avisó a Bing por IndexNow de las 13. Falta pedir indexación a mano (Search Console → Inspección de URLs) de `/precios/`, la home y las páginas de producto. Revisar con el MCP (`estado_indexacion`) a la semana: `/precios/` tiene que figurar indexada y el último rastreo de cada página, posterior al 05/12.
+**Después del rediseño (06/12/2026):** de las 13 URLs del sitemap, 12 están indexadas y `/precios/` (nueva del 04/12) Google todavía no la conocía. Todas las indexadas se rastrearon por última vez entre el 26/11 y el 01/12, o sea que Google tenía guardada la web anterior. Se reenvió el sitemap (con `lastmod` del 05/12 en todas las páginas), se avisó a Bing por IndexNow de las 13 y se pidió indexación a mano (Search Console → Inspección de URLs) de `/precios/`, la home, las cuatro páginas de producto y el blog. Las notas del blog no se pidieron: su texto no cambió y las cubre el sitemap.
+
+El informe de indexación de Search Console (actualizado al 29/11) muestra además una URL `/mes</span></div>` con 404: es un pedazo del texto de la tabla de ejemplo que Google leyó como link. El 404 es la respuesta correcta y no perjudica. Revisar con el MCP (`estado_indexacion`) a la semana: `/precios/` tiene que figurar indexada y el último rastreo de cada página, posterior al 05/12.
 
 **Estado al 29/11/2026:** pasos 1 a 4 hechos.
 - Dominio `cmpsolutions.info` conectado a GitHub Pages, con HTTPS (24/11).
