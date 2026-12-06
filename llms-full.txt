@@ -2,11 +2,11 @@
 
 > CMP Solutions es una empresa de software inmobiliario de Buenos Aires, Argentina. Arma soluciones a medida para inmobiliarias: WhatsApp con IA, Próximo Paso (un CRM a medida) y Una Sola Lista (las listas de precios de varias desarrolladoras en una sola, comparable y al día).
 
-Texto de las páginas de https://cmpsolutions.info/, al 05/12/2026. El índice corto está en https://cmpsolutions.info/llms.txt. Si algo no coincide, vale lo que dice cada página.
+Texto de las páginas de https://cmpsolutions.info/, al 06/12/2026. El índice corto está en https://cmpsolutions.info/llms.txt. Si algo no coincide, vale lo que dice cada página.
 
 ---
 
-# CMP Solutions | Listas de pozo, CRM y WhatsApp con IA para inmobiliarias
+# CRM y WhatsApp con IA para inmobiliarias | CMP Solutions
 
 URL: https://cmpsolutions.info/
 
@@ -40,9 +40,9 @@ Lo que tu inmobiliaria necesita a tu medida.
 
 Ejemplos con datos ficticios
 
-## Todos tus precios de pozo, en una sola lista
+## Todos tus precios de pozo, en Una Sola Lista
 
-Se llama **Una Sola Lista** . Cada desarrolladora te manda la suya en Excel, PDF o foto, y nosotros las pasamos a una que se puede comparar. También la adaptamos a loteos.
+Cada desarrolladora te manda la suya en Excel, PDF o foto, y nosotros las pasamos a una que se puede comparar. También la adaptamos a loteos.
 
 - Ponés cuánto puede pagar tu cliente y ves qué unidades entran.
 - Te avisa cuando una lista quedó vieja y hay que pedirla.
@@ -287,7 +287,7 @@ En el pago mensual no hay permanencia: avisás con 30 días. El anual cubre 12 m
 
 ---
 
-# CRM inmobiliario a medida con WhatsApp, para Argentina
+# CRM inmobiliario: que ningún cliente quede sin seguimiento
 
 URL: https://cmpsolutions.info/crm-inmobiliario/
 
@@ -420,7 +420,7 @@ Te los llevás en Excel. En el mensual no hay permanencia: avisás con 30 días.
 
 ---
 
-# Listas de precios de pozo: cómo comparar varias desarrolladoras
+# Listas de precios de pozo: cómo compararlas (Excel gratis)
 
 URL: https://cmpsolutions.info/listas-de-precios-de-pozo/
 
