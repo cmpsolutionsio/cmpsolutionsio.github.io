@@ -119,6 +119,19 @@ tr.entra th{box-shadow:inset 4px 0 0 var(--turquesa)}
 .cmp tbody th{min-width:170px}
 .cmp td small{white-space:nowrap}
 .cmp .st{margin-bottom:2px}
+/* La planilla de ejemplo de Una Sola Lista (#ejemplo), con el estilo de la demo de la home: letra del sistema, encabezado claro,
+   las que entran en verde agua. En el celular sigue siendo planilla: la unidad queda fija y el resto se desliza (Lucas, 2026-12-06). */
+#ejemplo table{min-width:640px;font:400 14.5px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+#ejemplo thead th{background:#fff;color:#5B7083;font-size:12.5px;font-weight:600;border-bottom:1.5px solid #C9D9DD;vertical-align:bottom;white-space:nowrap;border-radius:0}
+#ejemplo tbody th,#ejemplo td{border-top:1px solid #E6EEF0}
+#ejemplo tbody th{font-weight:600;color:var(--marino);background:#fff}
+#ejemplo tbody th small,#ejemplo td small{font-size:12.5px;color:#5B7083}
+#ejemplo td.n{color:var(--marino)}
+#ejemplo td.n:nth-of-type(1){font-weight:600}
+#ejemplo tr.entra,#ejemplo tr.entra th{background:#F2FAF8}
+#ejemplo tr.entra th{box-shadow:inset 3px 0 0 var(--turquesa)}
+#ejemplo .st{padding:1px 8px;font-size:12.5px;font-weight:600}
+#ejemplo caption{font-family:var(--letra)}
 
 /* Listas numeradas, funciones y pasos */
 .check{list-style:none;padding:0 !important;counter-reset:c}
@@ -332,6 +345,20 @@ tr.entra th{box-shadow:inset 4px 0 0 var(--turquesa)}
   table.stack.cmp tbody th{grid-column:1/-1;min-width:0;padding-left:8px}
   table.stack.cmp td{padding:0}
   .cmp th:first-child{padding-left:8px}
+  /* La planilla de ejemplo no se apila: queda como planilla, con la unidad fija a la izquierda */
+  #ejemplo table.stack{min-width:600px;font-size:13.5px}
+  #ejemplo table.stack thead{display:table-header-group}
+  #ejemplo table.stack tr{display:table-row;padding:0}
+  #ejemplo table.stack tbody th,#ejemplo table.stack td{display:table-cell;padding:10px 9px;border-top:1px solid #E6EEF0;white-space:nowrap}
+  #ejemplo table.stack td{text-align:right}
+  #ejemplo table.stack td:last-child{text-align:left}
+  #ejemplo table.stack td::before{content:none}
+  #ejemplo table.stack tbody th,#ejemplo thead th:first-child{position:sticky;left:0;z-index:1;width:132px;min-width:132px;max-width:132px;padding-left:12px;white-space:normal;font-size:13.5px;box-shadow:inset 3px 0 0 transparent,6px 0 8px -6px rgba(16,38,61,.18)}
+  #ejemplo thead th:first-child{background:#fff}
+  #ejemplo table.stack tr.entra th{box-shadow:inset 3px 0 0 var(--turquesa),6px 0 8px -6px rgba(16,38,61,.18)}
+  #ejemplo thead th{padding:9px}
+  #ejemplo table.stack tbody th small{display:none}
+  #ejemplo caption{position:sticky;left:0;max-width:calc(100vw - 42px);box-sizing:border-box}
   .dl{grid-template-columns:minmax(0,1fr);padding:22px}
   .dl-ico{width:52px}
   #pl-f .btn{align-self:stretch}
