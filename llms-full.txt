@@ -54,7 +54,7 @@ Próximo Paso (CRM)
 
 ## Cada vendedor sabe a quién llamar hoy
 
-Es el CRM que armamos según cómo vende tu equipo: usados, loteos, pozo o alquileres. Se llama así porque cada cliente tiene anotado qué sigue y cuándo.
+Es el CRM que armamos según cómo vende tu equipo: usados, loteos, pozo o alquileres. Cada cliente queda con su Próximo Paso anotado: qué sigue y cuándo.
 
 - Las consultas de tus anuncios, tu web y los portales entran solas.
 - Tu vendedor abre la agenda y ve sus llamados y visitas del día.
@@ -62,7 +62,7 @@ Es el CRM que armamos según cómo vende tu equipo: usados, loteos, pozo o alqui
 
 [Más sobre Próximo Paso](https://cmpsolutions.info/crm-inmobiliario/)
 
-WhatsApp con IA · así llegó Laura
+WhatsApp con IA
 
 ## Tu WhatsApp contesta solo, a cualquier hora
 
@@ -135,21 +135,15 @@ Te sirve
 - Portales inmobiliarios
 - Tu web
 
-## En 30 días , tu equipo lo está usando
+## En menos de una semana , tu equipo ya lo está usando
 
-1. Semana 1
-
-   ### Nos contás cómo trabajan
+1. ### Nos contás cómo trabajan
 
    Y nos mandás tus planillas, listas o fichas como las tengas.
-2. Semanas 2 y 3
-
-   ### Lo armamos nosotros
+2. ### Lo armamos nosotros
 
    Cargamos todo y lo ajustamos a cómo vende tu equipo.
-3. Semana 4
-
-   ### Le enseñamos a tu equipo
+3. ### Le enseñamos a tu equipo
 
    Y corregimos lo que aparezca con los primeros clientes.
 
@@ -370,15 +364,15 @@ Podés empezar solo con [Una Sola Lista](https://cmpsolutions.info/listas-de-pre
 
 ## ¿Cómo se arma?
 
-En 30 días, y casi todo el trabajo lo hacemos nosotros.
+En menos de una semana, y casi todo el trabajo lo hacemos nosotros.
 
-1. 1 Semana 1 **Nos contás cómo vende tu equipo**
+1. 1 **Nos contás cómo vende tu equipo**
 
    Etapas de venta, qué anotan de cada cliente y quién atiende cada consulta. Y nos pasás tus listas como te llegan.
-2. 2 Semanas 2 y 3 **Lo armamos a tu medida**
+2. 2 **Lo armamos a tu medida**
 
    Pasamos las listas a una sola, controlamos cada número y configuramos el CRM según cómo vende tu equipo.
-3. 3 Semana 4 **Tu equipo vende**
+3. 3 **Tu equipo vende**
 
    Capacitamos al equipo y corregimos lo que aparezca con los primeros compradores.
 
@@ -412,7 +406,7 @@ Hasta 5, y se pueden sumar más. El detalle está en [Precios](https://cmpsoluti
 
 ¿Cuánto tarda en estar funcionando?*+*
 
-30 días. La primera semana nos contás cómo vende tu equipo y nos pasás las listas, en las dos siguientes lo armamos y en la cuarta capacitamos al equipo.
+En menos de una semana. Nos contás cómo vende tu equipo y nos pasás las listas, lo armamos nosotros y capacitamos al equipo.
 
 ¿Qué pasa con mis datos si me doy de baja?*+*
 
@@ -462,7 +456,7 @@ Ocho datos por unidad. Son las columnas de la [plantilla](https://cmpsolutions.i
 
 Ocho unidades de cinco desarrolladoras, en el mismo formato. Es el ejemplo que trae la plantilla Datos ficticios
 
-Desarrolladoras, desarrollos y precios inventados, en dólares. Cuota: (precio − anticipo) ÷ cantidad de cuotas. Las cuotas que ajustan por CAC se pagan en pesos; acá están pasadas a dólares para poder compararlas. En amarillo, las que le entran a un comprador con USD 30.000 de anticipo y USD 1.600 por mes.
+Desarrolladoras, desarrollos y precios inventados, en dólares. Cuota: (precio − anticipo) ÷ cantidad de cuotas. Las cuotas que ajustan por CAC se pagan en pesos; acá están pasadas a dólares para poder compararlas. En verde, las que le entran a un comprador con USD 30.000 de anticipo y USD 1.600 por mes.
 
 | Unidad | Precio | USD/m² | Anticipo | Cuota y ajuste | Lista |
 | --- | --- | --- | --- | --- | --- |

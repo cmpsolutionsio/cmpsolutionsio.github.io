@@ -13,7 +13,7 @@ Datos clave, al 05/12/2026:
 - Integraciones: WhatsApp, Instagram, Facebook, Google Ads, Google Calendar, Google Meet, Calendly, Google Sheets, los portales inmobiliarios y la web de la inmobiliaria. Una Sola Lista convive con el CRM que ya usen.
 - Precios en dólares, sin impuestos: Una Sola Lista USD 250 por mes o USD 2.500 por año, más USD 500 de puesta en marcha (hasta 5 desarrolladoras). Lista + CRM USD 450 por mes o USD 4.500 por año, más USD 1.000 de puesta en marcha (hasta 5 brokers). El anual equivale a 10 meses. Plan Integral (redes, videos con IA y piezas para lanzamientos): a medida. WhatsApp con IA, usados y alquileres: a medida.
 - Garantía de 30 días: si no le sirve, se le devuelve la puesta en marcha y, si pagó el anual, también el abono. El mensual no tiene permanencia.
-- Cómo se arma, en 30 días: semana 1, la inmobiliaria cuenta cómo trabaja y manda lo que tenga (planillas, listas o fichas, como le llegan); semanas 2 y 3, CMP configura el WhatsApp con IA y el CRM y pasa las listas a una sola; semana 4, capacita al equipo.
+- Cómo se arma, en menos de una semana: la inmobiliaria cuenta cómo trabaja y manda lo que tenga (planillas, listas o fichas, como le llegan); CMP configura el WhatsApp con IA y el CRM y pasa las listas a una sola; después capacita al equipo.
 - Primer paso: una reunión sin costo de 30 minutos por Google Meet para ver qué le sirve a cada inmobiliaria; si vende pozo, se arma el comparativo con 3 de sus listas. Se agenda en https://calendly.com/cmp-solutions/comparativo
 - Contacto: WhatsApp +54 9 11 5871-4730, mail equipo@cmpsolutions.info.
 
@@ -25,7 +25,7 @@ Datos clave, al 05/12/2026:
 - [WhatsApp con IA](https://cmpsolutions.info/#whatsapp-ia): qué hace y un ejemplo de conversación con datos ficticios.
 - [Qué le sirve a cada área](https://cmpsolutions.info/#para-quien): pozo, loteos, usados, alquileres y administración; lo que también se hace a pedido.
 - [Integraciones](https://cmpsolutions.info/#integraciones): con qué herramientas funciona.
-- [Cómo empezamos](https://cmpsolutions.info/#como-empezamos): funcionando en 30 días, con garantía.
+- [Cómo empezamos](https://cmpsolutions.info/#como-empezamos): funcionando en menos de una semana, con garantía.
 - [Preguntas frecuentes](https://cmpsolutions.info/#preguntas)
 - [Planes y garantía](https://cmpsolutions.info/precios/)
 - [Agendar una reunión](https://cmpsolutions.info/#form)
@@ -34,7 +34,7 @@ Datos clave, al 05/12/2026:
 
 - [Listas de precios de pozo: cómo comparar varias desarrolladoras](https://cmpsolutions.info/listas-de-precios-de-pozo/): qué datos pasar al mismo formato, una tabla comparativa de ejemplo, cómo comparar un plan de 24 cuotas con uno de 60, cada cuánto actualizar las listas y qué es Una Sola Lista.
 - [Plantilla de Excel gratis para comparar listas de precios de pozo](https://cmpsolutions.info/listas-de-precios-de-pozo/#plantilla): calcula USD por m², anticipo y cuota, marca las listas de más de 45 días y dice qué unidades le entran a cada comprador. Se descarga dejando nombre y WhatsApp.
-- [CRM inmobiliario a medida, con WhatsApp](https://cmpsolutions.info/crm-inmobiliario/): qué hace Próximo Paso, qué tiene que tener un CRM inmobiliario, si alcanza con Excel, cómo convive con Tokko Broker u otro CRM, cómo se arma en 30 días, precios y preguntas frecuentes.
+- [CRM inmobiliario a medida, con WhatsApp](https://cmpsolutions.info/crm-inmobiliario/): qué hace Próximo Paso, qué tiene que tener un CRM inmobiliario, si alcanza con Excel, cómo convive con Tokko Broker u otro CRM, cómo se arma en menos de una semana, precios y preguntas frecuentes.
 - [WhatsApp con IA para inmobiliarias](https://cmpsolutions.info/whatsapp-con-ia/): qué hace el módulo, qué recibe el broker, si alcanza con WhatsApp Business y cuánto cuesta.
 - [CMP y Tokko Broker](https://cmpsolutions.info/alternativa-a-tokko-broker/): qué es Tokko Broker, en qué se diferencia de CMP y cómo se usan juntos, con fuentes.
 
