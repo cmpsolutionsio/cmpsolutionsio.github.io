@@ -93,6 +93,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `clic_cta` | Clic en cualquier link al formulario ("Agendá una reunión"). | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `clic_whatsapp` | Clic en un link a WhatsApp **con número**, es decir, un contacto a CMP: botón flotante, plan Integral, pie o el botón que aparece después del formulario. | `seccion`, y `plan` y `periodo` si está en una tarjeta de plan |
 | `compartir_whatsapp` | Clic en un link a WhatsApp **sin número** (`wa.me/?text=…`): alguien comparte algo con un tercero. | `seccion` |
+| `clic_mail` | Clic en el mail de CMP (`mailto:`), en el pie o en Privacidad. Es un contacto, como `clic_whatsapp`. No manda la dirección. Desde el 06/12/2026. | `seccion` |
 | *(nombre de `data-evento`)* | Clic en un link con `data-evento="nombre"`: se manda ese evento en vez del automático. Hoy: `compartir_nota`, el botón "Mandásela por WhatsApp" de las notas del blog, y `plantilla_descarga`, el botón "Descargar la plantilla (Excel)" de `/listas-de-precios-de-pozo/` (aparece después de dejar los datos). | `seccion` |
 | `clic_nav` | Clic en el menú, el logo, "Garantía de 30 días" o un link a otra página del sitio. | `seccion`, `destino` |
 | `menu_abierto` | Abre el desplegable "Soluciones" del menú (desde el 04/12/2026). | `menu` (`soluciones`) |
@@ -105,9 +106,9 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 |---|---|---|
 | `precios_periodo` | Cambia el selector anual/mensual. Desde el 04/12/2026, en `/precios/`. | `periodo` (`anual` o `mensual`) |
 | `demo_pestana` | Solo en la home anterior al 02/12/2026: cambió de pestaña en la demo de Una Sola Lista. | `pestana` (`filtrar`, `aldia`, `historial`, `compartir`, `mercado`) |
-| `demo_slider` | Suelta un slider de la demo, no en cada paso. | `control` (`anticipo` o `cuota`), `valor` (USD), `resultado` ("Entran 4 de 8") |
+| `demo_slider` | Suelta un slider de la demo, no en cada paso, o toca un filtro (desde el rediseño del 05/12/2026). | `control` (`anticipo`, `cuota`, `ambientes` o `zona`), `valor` (USD, o el filtro: "2 ambientes", "Belgrano"), `resultado` ("Entran 4 de 8") |
 | `demo_boton` | Solo en la home anterior al 02/12/2026: clic en "Imprimir" o "Compartir por WhatsApp" de la demo. | `destino` (`imprimir` o `compartir_por_whatsapp`) |
-| `checklist_visto` | Se abre el popup del checklist. | `motivo` (`mitad_pagina`: se abre solo una vez, al pasar la mitad de la página, en la compu y en el celular) |
+| `checklist_visto` | Se abre el popup del checklist. | `motivo` (`mitad_pagina`: se abre solo una vez, al pasar la mitad de la página, en la compu y en el celular; `pestana_lateral`: lo abre la persona desde la pestaña del costado) |
 | `checklist_error` | Intenta enviar el checklist con un dato mal. | `campo` (`whatsapp`: es el único dato que pide) |
 | `checklist_enviado` | Deja sus datos en el checklist. **Conversión.** | — |
 | `checklist_descarga` | Clic en "Descargar el checklist (PDF)". | — |
@@ -148,6 +149,8 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `barra_movil` | Botón fijo en el celular |
 | `boton_whatsapp` | Botón flotante de WhatsApp, abajo a la derecha |
 | `checklist` | Popup del checklist |
+| `contacto` | Cierre de `/precios/`, con el botón para agendar |
+| `indice` | Índice "En esta página" de las páginas de producto y del blog (desde el 06/12/2026; antes salía vacío en las de producto y como `articulo` en el blog) |
 
 Las secciones con `id` toman ese nombre (con `_` en vez de `-`), salvo las que traduce `NOMBRES` en `analitica.js` (`usl` → `una_sola_lista`, `form` → `formulario`, `preguntas` → `preguntas_frecuentes`). Las secciones sin `id` toman el nombre de su texto chico de arriba (`.eyebrow`). Si el `id` o ese texto cambian, cambia el nombre en GA4: al rediseñar, conservar los `id` o sumarlos a `NOMBRES`.
 
@@ -217,7 +220,7 @@ A GA4 nunca le mandamos nombre, mail ni WhatsApp: lo prohíben los términos de 
    - apagar **Desplazamientos** (el `scroll` repite `scroll_profundidad`);
    - dejar prendido el resto.
 3. **Retención de datos:** Administrar → Recopilación y modificación de datos → Retención de datos → **14 meses**. Viene en 2, y las exploraciones más viejas se pierden.
-4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado`, `plantilla_enviado`, `clic_whatsapp` y `reunion_agendada`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos). `plantilla_enviado` y `reunion_agendada` se marcan con la estrella cuando llegue el primero: GA4 no deja marcar un evento que todavía no recibió. Ningún otro: `close_convert_lead` y `qualify_lead` los crea GA4 solo y no los mandamos; `purchase` viene de fábrica y no se puede sacar. `clic_whatsapp` es interés, no un lead: el lead real se ve en la planilla.
+4. **Eventos clave** (Administrar → Eventos): `form_enviado`, `checklist_enviado`, `plantilla_enviado`, `clic_whatsapp` y `reunion_agendada`, sin valor predeterminado (GA4 propone USD 1 y eso inventa ingresos). `plantilla_enviado` y `reunion_agendada` se marcan con la estrella cuando llegue el primero: GA4 no deja marcar un evento que todavía no recibió. Ningún otro: `close_convert_lead` y `qualify_lead` los crea GA4 solo y no los mandamos; `purchase` viene de fábrica y no se puede sacar. `clic_whatsapp` es interés, no un lead: el lead real se ve en la planilla. `clic_mail` (desde el 06/12/2026) es lo mismo que `clic_whatsapp`: si se lo quiere como evento clave, se marca cuando llegue el primero.
 5. **Dimensiones personalizadas** (Administrar → Definiciones personalizadas → Crear dimensión). Sin esto, los parámetros no aparecen en los informes. Cada una con su nombre exacto:
 
 | Nombre a mostrar | Alcance | Parámetro |

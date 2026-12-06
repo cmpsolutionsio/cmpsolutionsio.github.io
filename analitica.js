@@ -7,7 +7,7 @@
    - secciones vistas
    - scroll
    - tiempo activo
-   - clics a CTA, WhatsApp y links internos
+   - clics a CTA, WhatsApp, mail y links internos
    - preguntas frecuentes
    - pestañas elegidas
    - origen de la visita (UTM)
@@ -94,9 +94,10 @@
     return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 40);
   }
   function seccion(el){
-    var s = el && el.closest ? el.closest('dialog, header.bar, footer, .mob, .wa-flot, section, article') : null;
+    var s = el && el.closest ? el.closest('dialog, header.bar, footer, .mob, .wa-flot, nav.toc, section, article') : null;
     if (!s) return '';
     if (s.classList.contains('wa-flot')) return 'boton_whatsapp';
+    if (s.classList.contains('toc')) return 'indice'; /* "En esta página" de las páginas de producto y del blog */
     if (s.tagName === 'DIALOG') return s.id === 'pop' ? 'checklist' : (slug(s.id) || 'dialogo');
     if (s.tagName === 'HEADER') return 'barra';
     if (s.tagName === 'FOOTER') return 'pie';
@@ -164,6 +165,8 @@
       /* Con número es un contacto a CMP; sin número (wa.me/?text=...) es alguien compartiendo algo con un tercero. */
       track(/wa\.me\/\d|[?&]phone=\d/i.test(href) ? 'clic_whatsapp' : 'compartir_whatsapp', p); return;
     }
+    /* Mail a CMP (pie y Privacidad): es un contacto, como WhatsApp. No se manda la dirección. */
+    if (/^mailto:/i.test(href)) { track('clic_mail', p); return; }
     if (/#form$/.test(href)) { track('clic_cta', p); return; }
     if (href.charAt(0) === '#') { p.destino = href.slice(1) || 'inicio'; track('clic_nav', p); return; }
     try {

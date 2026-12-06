@@ -2,6 +2,8 @@
 
 Todo lo técnico ya está en el sitio (metas, canonical, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt`).
 
+**Después del rediseño (06/12/2026):** de las 13 URLs del sitemap, 12 están indexadas y `/precios/` (nueva del 04/12) Google todavía no la conocía. Todas las indexadas se rastrearon por última vez entre el 26/11 y el 01/12, o sea que Google tenía guardada la web anterior. Se reenvió el sitemap (con `lastmod` del 05/12 en todas las páginas), se avisó a Bing por IndexNow de las 13. Falta pedir indexación a mano (Search Console → Inspección de URLs) de `/precios/`, la home y las páginas de producto. Revisar con el MCP (`estado_indexacion`) a la semana: `/precios/` tiene que figurar indexada y el último rastreo de cada página, posterior al 05/12.
+
 **Estado al 29/11/2026:** pasos 1 a 4 hechos.
 - Dominio `cmpsolutions.info` conectado a GitHub Pages, con HTTPS (24/11).
 - **Search Console:** propiedad `https://cmpsolutions.info/` (prefijo de URL) verificada con el archivo `google25f2aedae9548bcd.html` de la raíz. **No borrar ese archivo.** Propietarios: Pedro, Lucas y Juan, cada uno con su cuenta personal de Google (nunca la de Extendeal). Usuario completo: la cuenta de servicio `gsc-cmp` del MCP. Sitemap enviado. Las 6 URLs del sitemap ya estaban indexadas (Google las rastreó el 25 y 26/11).
