@@ -11,8 +11,8 @@ Datos clave, al 05/12/2026:
 - Una Sola Lista (pozo): todas las listas en una sola base (desarrolladoras, desarrollos y unidades conectados), historial y evolución de precios, aviso de qué lista pedir cuando pasa los 45 días, brochures conectados a cada desarrollo y tablas para imprimir y mandar a los clientes.
 - Otras soluciones a pedido: redes y anuncios (Instagram y avisos al día, con videos con IA), seguimiento de alquileres (vencimientos, ajustes y renovaciones) y diagnóstico de la inmobiliaria (dónde se están perdiendo ventas).
 - Integraciones: WhatsApp, Instagram, Facebook, Google Ads, Google Calendar, Google Meet, Calendly, Google Sheets, los portales inmobiliarios y la web de la inmobiliaria. Una Sola Lista convive con el CRM que ya usen.
-- Precios en dólares, sin impuestos: Una Sola Lista USD 250 por mes o USD 2.500 por año, más USD 500 de puesta en marcha (hasta 5 desarrolladoras). Lista + CRM USD 450 por mes o USD 4.500 por año, más USD 1.000 de puesta en marcha (hasta 5 brokers). El anual equivale a 10 meses. Plan Integral (redes, videos con IA y piezas para lanzamientos): a medida. WhatsApp con IA, usados y alquileres: a medida.
-- Garantía de 30 días: si no le sirve, se le devuelve la puesta en marcha y, si pagó el anual, también el abono. El mensual no tiene permanencia.
+- Precios: a medida, según las soluciones que elija la inmobiliaria, el tamaño de su equipo y la forma de pago (abono mensual o pago único, este último para empresas con varias sucursales o equipo de sistemas propio). La propuesta se pide en https://cmpsolutions.info/precios/ y llega por WhatsApp con los precios.
+- Garantía de 30 días: si no le sirve, se le devuelve la puesta en marcha. El abono mensual no tiene permanencia.
 - Cómo se arma, en menos de una semana: la inmobiliaria cuenta cómo trabaja y manda lo que tenga (planillas, listas o fichas, como le llegan); CMP configura el WhatsApp con IA y el CRM y pasa las listas a una sola; después capacita al equipo.
 - Primer paso: una reunión sin costo de 30 minutos por Google Meet para ver qué le sirve a cada inmobiliaria; si vende pozo, se arma el comparativo con 3 de sus listas. Se agenda en https://calendly.com/cmp-solutions/comparativo
 - Contacto: WhatsApp +54 9 11 5871-4730, mail equipo@cmpsolutions.info.
@@ -27,7 +27,7 @@ Datos clave, al 05/12/2026:
 - [Integraciones](https://cmpsolutions.info/#integraciones): con qué herramientas funciona.
 - [Cómo empezamos](https://cmpsolutions.info/#como-empezamos): funcionando en menos de una semana, con garantía.
 - [Preguntas frecuentes](https://cmpsolutions.info/#preguntas)
-- [Planes y garantía](https://cmpsolutions.info/precios/)
+- [Armá tu propuesta](https://cmpsolutions.info/precios/): elegí las soluciones y te mandamos los precios.
 - [Agendar una reunión](https://cmpsolutions.info/#form)
 
 ## Páginas de cada solución

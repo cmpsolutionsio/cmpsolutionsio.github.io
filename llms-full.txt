@@ -2,7 +2,7 @@
 
 > CMP Solutions es una empresa de software inmobiliario de Buenos Aires, Argentina. Arma soluciones a medida para inmobiliarias: WhatsApp con IA, Próximo Paso (un CRM a medida) y Una Sola Lista (las listas de precios de varias desarrolladoras en una sola, comparable y al día).
 
-Texto de las páginas de https://cmpsolutions.info/, al 06/12/2026. El índice corto está en https://cmpsolutions.info/llms.txt. Si algo no coincide, vale lo que dice cada página.
+Texto de las páginas de https://cmpsolutions.info/, al 15/12/2026. El índice corto está en https://cmpsolutions.info/llms.txt. Si algo no coincide, vale lo que dice cada página.
 
 ---
 
@@ -149,9 +149,9 @@ Te sirve
 
 ## ¿Cuánto cuesta para tu inmobiliaria ?
 
-Hay tres planes, con pago mensual o anual. Los precios están a la vista: no hace falta que dejes tus datos.
+Depende de qué soluciones elijas y del tamaño de tu equipo. Armá tu propuesta en un minuto y te mandamos los precios.
 
-[Mirá los planes y precios](https://cmpsolutions.info/precios/)
+[Armá tu propuesta](https://cmpsolutions.info/precios/)
 
 **30** días
 
@@ -159,7 +159,7 @@ Garantía de 30 días
 
 ### Si no te sirve, te devolvemos la instalación y la capacitación
 
-Si pagaste el año, también te devolvemos el abono. El pago mensual no tiene permanencia.
+El abono mensual no tiene permanencia.
 
 ## Preguntas frecuentes
 
@@ -181,103 +181,43 @@ Los usamos solo para armar tu sistema y no los compartimos con nadie. Van separa
 
 ¿Qué pasa si me doy de baja?
 
-En el pago mensual no hay permanencia: avisás con 30 días. El anual cubre 12 meses y al terminar elegís si renovás. En los dos casos te llevás tus datos en Excel.
+En el abono mensual no hay permanencia: avisás con 30 días y te llevás tus datos en Excel.
 
 ---
 
-# Precios: CRM inmobiliario y listas de pozo | CMP Solutions
+# Precios y propuesta a medida para tu inmobiliaria | CMP Solutions
 
 URL: https://cmpsolutions.info/precios/
 
-## Planes y precios para tu inmobiliaria
+## Armá la propuesta para tu inmobiliaria
 
-Pagás un abono y, una sola vez, la instalación y la capacitación. Todos los planes se arman a tu medida.
-
-## Tres planes, armados a medida
-
-Con el pago anual, 2 meses son gratis.
-
-### Una Sola Lista
-
-Para vender pozo y loteos con los precios al día.
-
-**USD 208/mes** USD 2.500 por año
-
-**+ USD 500** de instalación y capacitación, una sola vez
-
-- Hasta 5 desarrolladoras
-- Historial de precios y aviso de listas viejas
-- Tablas para imprimir y mandar a tus clientes
-
-[Consultar](https://cmpsolutions.info/#form)
-
-Recomendado
-
-### Una Sola Lista + Próximo Paso (CRM)
-
-Para que además no se pierda ningún cliente.
-
-**USD 375/mes** USD 4.500 por año
-
-**+ USD 1.000** de instalación y capacitación, una sola vez
-
-- Todo lo de Una Sola Lista
-- Próximo Paso para hasta 5 vendedores
-- Panel para ver cómo va cada uno
-
- [Consultar](https://cmpsolutions.info/#form)
-
-### Integral
-
-Para que además nos ocupemos de tus redes.
-
-**A medida** Según tu inmobiliaria y tus redes
-
-Instalación y capacitación según el alcance
-
-- Todo lo del plan anterior
-- Manejo de tus redes
-- Videos con IA y piezas para cada lanzamiento
-
-[Consultar](https://cmpsolutions.info/#form)
-
-**WhatsApp con IA, usados y alquileres:** te pasamos un precio a medida.
-
-**30** días
-
-Garantía de 30 días
-
-### Si no te sirve, te devolvemos la instalación y la capacitación
-
-Si pagaste el año, también te devolvemos el abono. El pago mensual no tiene permanencia.
-
-Precios en dólares, sin impuestos. Desarrolladora adicional: USD 25 por mes. Vendedor adicional en Próximo Paso: USD 15 por mes.
+Elegí qué querés resolver y te mandamos los precios, armados a tu medida. Sin compromiso.
 
 ## Preguntas sobre los precios
 
-¿Puedo contratar solo Una Sola Lista?*+*
+¿Por qué no hay precios fijos?*+*
 
-Sí. Se contrata sola y la usás sin cambiar tu CRM actual.
+Porque cada inmobiliaria arma su combinación: qué soluciones usa, cuántos vendedores tiene y cómo prefiere pagar. Con lo que elijas en el armador te mandamos la propuesta con los números, sin compromiso.
 
-¿Puedo contratar solo Próximo Paso (CRM)?*+*
+¿Puedo contratar una sola solución?*+*
 
-Si vendés pozo, viene junto con Una Sola Lista. Si trabajás usados o alquileres, te pasamos un precio a medida.
+Sí. Cada una se contrata sola y después podés sumar otras.
 
-¿Cuánto cuesta el WhatsApp con IA?*+*
+¿Cómo se paga?*+*
 
-Se cotiza a medida, según tu caso. Escribinos por WhatsApp y lo armamos con vos.
+Una Sola Lista, Próximo Paso, WhatsApp con IA y redes se pagan con un abono mensual, más la instalación y la capacitación una sola vez. Los videos y la web se cobran como proyecto, una sola vez.
+
+¿Qué es el pago único?*+*
+
+Es para empresas con varias sucursales o equipo de sistemas propio: en vez de un abono mensual, el sistema se paga una sola vez. Si querés, nos seguimos ocupando de mantenerlo al día con un abono aparte.
 
 ¿Qué incluye la instalación y la capacitación?*+*
 
-Armamos el sistema, cargamos y controlamos tus datos y capacitamos a tu equipo por videollamada. Se paga una sola vez.
-
-¿Cuántas personas y desarrolladoras incluye?*+*
-
-Hasta 5 desarrolladoras y hasta 5 vendedores. Cada desarrolladora adicional cuesta USD 25 por mes y cada vendedor adicional en Próximo Paso, USD 15 por mes.
+Armamos el sistema, cargamos y controlamos tus datos y capacitamos a tu equipo por videollamada.
 
 ¿Qué pasa si me doy de baja?*+*
 
-En el pago mensual no hay permanencia: avisás con 30 días. El anual cubre 12 meses y al terminar elegís si renovás. En los dos casos te llevás tus datos en Excel.
+En el pago mensual no hay permanencia: avisás con 30 días y te llevás tus datos en Excel.
 
 ---
 
@@ -378,9 +318,9 @@ En menos de una semana, y casi todo el trabajo lo hacemos nosotros.
 
 ## ¿Cuánto cuesta?
 
-Depende de qué vendas. Para pozo, Próximo Paso viene en un plan junto con Una Sola Lista. Para usados y alquileres, te pasamos un precio a medida. Todos los planes tienen garantía de 30 días.
+Depende de qué soluciones elijas y del tamaño de tu equipo. Armá tu propuesta y te mandamos los precios. Todo tiene garantía de 30 días.
 
-[Mirá los planes y precios](https://cmpsolutions.info/precios/)[Elegí día y horario](https://cmpsolutions.info/#form)
+[Armá tu propuesta](https://cmpsolutions.info/precios/)[Elegí día y horario](https://cmpsolutions.info/#form)
 
 ## Preguntas frecuentes
 
@@ -398,11 +338,11 @@ Sí. Las consultas de tus campañas de Meta Ads (Facebook e Instagram) y de Goog
 
 ¿Puedo contratar solo el CRM?*+*
 
-Si vendés pozo, viene junto con Una Sola Lista. Si trabajás usados o alquileres, te pasamos un precio a medida. Y si ya tenés un CRM, podés contratar solo Una Sola Lista y seguir usando el tuyo.
+Sí. Próximo Paso se contrata solo, vendas pozo, loteos, usados o alquileres, y después podés sumarle Una Sola Lista o el WhatsApp con IA. Y si ya tenés un CRM, también podés contratar solo Una Sola Lista y seguir usando el tuyo.
 
 ¿Cuántos vendedores incluye?*+*
 
-Hasta 5, y se pueden sumar más. El detalle está en [Precios](https://cmpsolutions.info/precios/).
+Los que tenga tu equipo: el precio depende de cuántos son. [Armá tu propuesta](https://cmpsolutions.info/precios/) y te lo pasamos.
 
 ¿Cuánto tarda en estar funcionando?*+*
 
@@ -515,13 +455,13 @@ La plantilla sirve si tenés pocas desarrolladoras y tiempo para cargar cada lis
 | Historial de precios | Se pierde cuando pisás la lista | Historial y evolución de precios de cada desarrollo |
 | Para mandar al cliente | Filtrás y copiás | Una hoja con tu logo y solo las unidades que le sirven |
 | Brochures | Aparte | Conectados a cada desarrollo |
-| Costo | Gratis | Un abono mensual o anual. [Ver precios](https://cmpsolutions.info/precios/) |
+| Costo | Gratis | A medida, según tu inmobiliaria. [Armá tu propuesta](https://cmpsolutions.info/precios/) |
 
 ## ¿Qué es Una Sola Lista?
 
 Es el sistema que armamos a medida para inmobiliarias y comercializadoras de Argentina que venden pozo de 3 o más desarrolladoras. Junta las listas de precios de todas tus desarrolladoras en una sola base, comparable y al día. Si vendés loteos, la adaptamos: cada lote con su precio y su disponibilidad. Podés [probar la demo con datos ficticios](https://cmpsolutions.info/#usl) en la página principal.
 
-[Mirá los planes y precios](https://cmpsolutions.info/precios/)[Elegí día y horario](https://cmpsolutions.info/#form)
+[Armá tu propuesta](https://cmpsolutions.info/precios/)[Elegí día y horario](https://cmpsolutions.info/#form)
 
 ¿También necesitás ordenar el seguimiento de tus clientes? Mirá el [CRM inmobiliario](https://cmpsolutions.info/crm-inmobiliario/) que viene en el plan Una Sola Lista + Próximo Paso (CRM). Y Una Sola Lista es la base del [WhatsApp con IA](https://cmpsolutions.info/whatsapp-con-ia/): de ahí saca los precios, las cuotas y la disponibilidad para responder las consultas a cualquier hora.
 
@@ -627,7 +567,7 @@ Lo que suma CMP es la conexión con tus datos: la IA contesta con el precio y la
 
 ## ¿Cuánto cuesta?
 
-Se cotiza a medida, según tu caso. Funciona sobre Una Sola Lista y el CRM, que tienen [precios publicados](https://cmpsolutions.info/precios/).
+Se cotiza a medida, según tu caso y las otras soluciones que uses. [Armá tu propuesta](https://cmpsolutions.info/precios/) y te mandamos los precios.
 
 [Pedí tu cotización por WhatsApp](https://wa.me/5491158714730?text=Hola%2C%20quiero%20cotizar%20el%20WhatsApp%20con%20IA%20de%20CMP%20Solutions.)
 
@@ -730,7 +670,7 @@ Tokko Broker: según su web y su centro de ayuda al 29/11/2026. "No aparece" qui
 | WhatsApp | Un número vinculado por QR; crea y asigna consultas. Plan Full | Cada broker desde su WhatsApp, con plantillas, y [WhatsApp con IA](https://cmpsolutions.info/whatsapp-con-ia/) |
 | IA | Buscador de propiedades, textos para Instagram y chatbot web con Cliengo | Responde por WhatsApp 24/7 con tus precios y cuotas, califica, agenda y carga el lead |
 | Difusión en portales y sitio web | Sí | No: CMP no publica en portales ni arma sitios web |
-| Precio | De $64.902 a $610.823 por mes (pesos), sin impuestos nacionales. Los planes se miden en usuarios y propiedades publicadas | Desde USD 250 por mes (dólares; USD 208 en el anual), más puesta en marcha. Los planes se miden en desarrolladoras y brokers. WhatsApp con IA, a medida |
+| Precio | De $64.902 a $610.823 por mes (pesos), sin impuestos nacionales. Los planes se miden en usuarios y propiedades publicadas | A medida, según las soluciones que elijas y el tamaño de tu equipo (en dólares). Abono mensual o pago único. [Armá tu propuesta](https://cmpsolutions.info/precios/) |
 
 ## ¿Cuál conviene?
 

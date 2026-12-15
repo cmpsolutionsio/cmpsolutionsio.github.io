@@ -104,7 +104,7 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 
 | Evento | Cuándo | Parámetros |
 |---|---|---|
-| `precios_periodo` | Cambia el selector anual/mensual. Desde el 04/12/2026, en `/precios/`. | `periodo` (`anual` o `mensual`) |
+| `precios_periodo` | Cambia el selector anual/mensual. Del 04/12/2026 al 15/12/2026, en `/precios/` (ya no existe: lo reemplazó el armador). | `periodo` (`anual` o `mensual`) |
 | `demo_pestana` | Solo en la home anterior al 02/12/2026: cambió de pestaña en la demo de Una Sola Lista. | `pestana` (`filtrar`, `aldia`, `historial`, `compartir`, `mercado`) |
 | `demo_slider` | Suelta un slider de la demo, no en cada paso, o toca un filtro (desde el rediseño del 05/12/2026). | `control` (`anticipo`, `cuota`, `ambientes` o `zona`), `valor` (USD, o el filtro: "2 ambientes", "Belgrano"), `resultado` ("Entran 4 de 8") |
 | `demo_boton` | Solo en la home anterior al 02/12/2026: clic en "Imprimir" o "Compartir por WhatsApp" de la demo. | `destino` (`imprimir` o `compartir_por_whatsapp`) |
@@ -118,8 +118,11 @@ Los nombres van en castellano y en snake_case. Los parámetros vacíos no se man
 | `checklist_cerrado` | Cierra el popup. | `motivo` (`con_datos` o `sin_datos`) |
 | `form_inicio` | Entra por primera vez a un campo del formulario final. | — |
 | `form_error` | Intenta enviar el formulario con un dato faltante. | `campo` (`nombre` o `whatsapp`) |
-| `form_enviado` | Envía el formulario. **Conversión principal.** | `rubro` (qué vende la inmobiliaria; hasta el rediseño de diciembre de 2026 era `desarrolladoras`), y `plan` y `periodo` si antes hizo clic en un plan |
-| `lead_error` | La planilla no confirmó un lead, ni en el reintento. La persona ve un aviso para escribir por WhatsApp. **Si aparece, revisar el Apps Script.** | `origen` (`Formulario` o `Checklist`) |
+| `form_enviado` | Envía el formulario. **Conversión principal.** Desde el 15/12/2026 también lo manda el armador de `/precios/`, con `origen` = `armador`. | `rubro` (qué vende la inmobiliaria; hasta el rediseño de diciembre de 2026 era `desarrolladoras`); en el armador, además, `origen`, `soluciones` (ids separados por coma: `usl`, `crm`, `wa`, `redes`, `videos`, `web`) y `pago` (`mensual`, `unico` o `ver`). Hasta el 15/12/2026, `plan` y `periodo` si antes hizo clic en un plan |
+| `armador_solucion` | Marca una solución en el armador de `/precios/` (desde el 15/12/2026). | `solucion` |
+| `armador_pago` | Cambia la forma de pago en el armador. | `pago` |
+| `armador_datos` | Primer foco en los datos de contacto del armador. Una vez por página. | — |
+| `lead_error` | La planilla no confirmó un lead, ni en el reintento. La persona ve un aviso para escribir por WhatsApp. **Si aparece, revisar el Apps Script.** | `origen` (`Formulario`, `Checklist`, `Plantilla` o `Armador`) |
 | `agenda_abierta` | Se abre la agenda (Calendly o Google) desde cualquier "Agendá una reunión". Solo si `AGENDA_URL` tiene link. | `seccion` (`link` si llegó con `/#form`, por ejemplo desde el blog), y `plan` y `periodo` si está en una tarjeta de plan |
 | `agenda_horario` | Elige día y horario en Calendly. Una vez por página. | — |
 | `reunion_agendada` | Confirma la reunión en Calendly. **Conversión principal** junto con `form_enviado`. | — |
